@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>真题阅读</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+    if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark');
+  </script>
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body class="bg-slate-50 dark:bg-[#0c1222] text-slate-800 dark:text-slate-200 min-h-screen">
+  <nav class="sticky top-0 z-20 backdrop-blur bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-700/50">
+    <div class="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <a href="/" class="text-sm text-slate-500 hover:text-blue-600">← 返回</a>
+        <span id="paper-title" class="font-bold">加载中…</span>
+      </div>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="/wordbook.html" class="hover:text-blue-600">生词本</a>
+        <a href="/log.html" class="hover:text-blue-600">学习日志</a>
+        <a href="/config.html" class="hover:text-blue-600">API配置</a>
+        <button id="theme-toggle" class="px-2 py-1 rounded border border-slate-300 dark:border-slate-600">🌓</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-7xl mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-6">
+    <section>
+      <div id="section-tabs" class="flex flex-wrap gap-2 mb-4"></div>
+      <div id="passage-box" class="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-sm selectable prose-passage"></div>
+      <div id="questions-box" class="mt-6 space-y-4"></div>
+    </section>
+
+    <aside class="lg:sticky lg:top-20 h-fit">
+      <div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="font-bold">AI 辅助面板</h3>
+          <button id="analyze-passage" class="btn btn-ghost text-xs">解析本篇</button>
+        </div>
+        <div class="text-xs text-slate-500 mb-2">在原文中选中长难句后点击下方按钮：</div>
+        <button id="analyze-sentence" class="btn btn-primary w-full mb-3">分析选中长难句</button>
+        <div id="llm-output" class="text-sm whitespace-pre-wrap bg-slate-50 dark:bg-slate-900/50 rounded-lg p-3 min-h-[200px] max-h-[60vh] overflow-auto"></div>
+      </div>
+    </aside>
+  </main>
+
+  <div id="word-popup"></div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/paper.js"></script>
+</body>
+</html>

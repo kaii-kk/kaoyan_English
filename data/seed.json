@@ -1,0 +1,42 @@
+{
+  "papers": [
+    {
+      "id": "sample-2024",
+      "year": 2024,
+      "examType": "english1",
+      "title": "示例文章 · 阅读理解（用于演示划词翻译与长难句解析）",
+      "sourceUrl": "",
+      "pdfUrl": "",
+      "isSample": true,
+      "sections": [
+        {
+          "kind": "reading",
+          "title": "Text 1 (示例)",
+          "passage": "The habit of reading, once considered the foundation of a educated mind, has been steadily displaced by the fragmented consumption of digital content. Scholars who have long studied the cognitive effects of media argue that the shift is not merely a change in medium, but a transformation in the very structure of attention. Where a novel demands that the reader sustain a chain of inference across hundreds of pages, a feed rewards the rapid switching between unrelated fragments, each competing for a few seconds of awareness.\n\nWhat is lost, these scholars contend, is not simply the information contained in books, but the capacity for the prolonged, disciplined thinking that only extended reading can cultivate. The brain, they note, is plastic: repeatedly exercised in one mode, it becomes adept at that mode and correspondingly weaker in others. A generation trained to skim may find the patient interrogation of a difficult text not merely boring, but, in a real sense, unintelligible.\n\nCritics of this view counter that anxiety over reading is perennial and that each generation has mourned the decline of its predecessors' habits. Yet the speed and completeness with which digital media have reorganized daily life is, they concede, without precedent. Whether the loss is permanent or transitional may depend less on technology than on the choices that schools, families, and individuals make about which forms of attention are worth defending.",
+          "questions": [
+            {
+              "stem": "According to the passage, the shift from books to digital feeds is best described as",
+              "options": [
+                "a change in the medium through which information is delivered",
+                "a transformation that alters the structure of attention itself",
+                "an inevitable consequence of technological progress",
+                "a temporary trend that will reverse in time"
+              ],
+              "answer": "B"
+            },
+            {
+              "stem": "The critics' main point is that",
+              "options": [
+                "digital media will eventually replace all books",
+                "concerns about the decline of reading are nothing new",
+                "schools should forbid the use of digital devices",
+                "the brain is not actually plastic"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

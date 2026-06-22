@@ -1,0 +1,64 @@
+import { Router } from 'express';
+import { config } from '../config.js';
+import { readJson, writeJson, today } from '../store/jsonStore.js';
+
+const router = Router();
+
+function all() {
+  return readJson(config.wordbookFile, []);
+}
+
+router.get('/', (req, res) => {
+  const date = req.query.date;
+  let items = all();
+  if (date) items = items.filter((w) => w.date === date);
+  res.json({ words: items });
+});
+
+router.post('/', (req, res) => {
+  const { word, translation, pos, context } = req.body || {};
+  if (!word) return res.status(400).json({ error: 'word required' });
+  const items = all();
+  const date = today();
+  const exists = items.find((w) => w.date === date && w.word.toLowerCase() === word.toLowerCase());
+  if (exists) return res.json({ word: exists, duplicated: true });
+  const entry = {
+    date,
+    word,
+    translation: translation || '',
+    pos: pos || '',
+    context: context || '',
+    createdAt: Date.now(),
+  };
+  items.push(entry);
+  writeJson(config.wordbookFile, items);
+  res.json({ word: entry });
+});
+
+router.delete('/:id', (req, res) => {
+  const items = all().filter((w) => String(w.createdAt) !== req.params.id);
+  writeJson(config.wordbookFile, items);
+  res.json({ ok: true });
+});
+
+router.get('/export', (req, res) => {
+  const date = req.query.date;
+  let items = all();
+  if (date && date !== 'all') items = items.filter((w) => w.date === date);
+  const seen = new Set();
+  const words = [];
+  for (const w of items) {
+    const k = w.word.toLowerCase();
+    if (!seen.has(k)) {
+      seen.add(k);
+      words.push(w.word);
+    }
+  }
+  const text = words.join('\n') + '\n';
+  const fname = `wordbook-${date && date !== 'all' ? date : 'all'}.txt`;
+  res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+  res.setHeader('Content-Disposition', `attachment; filename="${fname}"`);
+  res.send(text);
+});
+
+export default router;

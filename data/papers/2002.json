@@ -1,0 +1,519 @@
+{
+  "id": "2002-1",
+  "year": 2002,
+  "examType": "english1",
+  "title": "2002年考研英语一",
+  "sections": [
+    {
+      "kind": "cloze",
+      "title": "完形填空",
+      "passage": "Comparisons were drawn between the development of television in the 20th century and the diffusion of printing in the 15th and 16th centuries. Yet much had happened __1__. As was discussed before, it was not __2__ the 19th century that the newspaper became the dominant pre-electronic __3__，following in the wake of the pamphlet and the book and in the __4__ of the periodical. It was during the same time that the communications revolution __5__ up, beginning with transport, the railway, and leading __6__ through the telegraph, the telephone, radio, and motion pictures __7__ the 20th century world of the motor car and the air plane. Not everyone sees that Process in __8__. It is important to do so. \n\nIt is generally recognized, __9__, that the introduction of the computer in the early 20th century, __10__ by the invention of the integrated circuit during the 1960s, radically changed the process, __11__ its impact on the media was not immediately __12__. As time went by, computers became smaller and more powerful, and they became \"personal\" too, as well as __13__, with display becoming sharper and storage __14__ increasing. They were thought of, like people, __15__ generations, with the distance between generations much __16__.\n\nIt was within the computer age that the term \"information society\" began to be widely used to describe the __17__ within which we now live. The communications revolution has __18__ both work and leisure and how we think and feel both about place and time, but there have been __19__ view about its economic, political, social and cultural implications. \"Benefits\" have been weighed __20__ \"harmful\" outcomes. And generalizations have proved difficult.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "between",
+            "before",
+            "since",
+            "later"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "after",
+            "by",
+            "during",
+            "until"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "means",
+            "method",
+            "medium",
+            "measure"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "process",
+            "company",
+            "light",
+            "form"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "gathered",
+            "speeded",
+            "worked",
+            "picked"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "on",
+            "out",
+            "over",
+            "off"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "of",
+            "for",
+            "beyond",
+            "into"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "concept",
+            "dimension",
+            "effect",
+            "perspective"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "indeed",
+            "hence",
+            "however",
+            "therefore"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "brought",
+            "followed",
+            "stimulated",
+            "characterized"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "unless",
+            "since",
+            "lest",
+            "although"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "apparent",
+            "desirable",
+            "negative",
+            "plausible"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 13,
+          "stem": "",
+          "options": [
+            "institutional",
+            "universal",
+            "fundamental",
+            "instrumental"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 14,
+          "stem": "",
+          "options": [
+            "ability",
+            "capability",
+            "capacity",
+            "faculty"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 15,
+          "stem": "",
+          "options": [
+            "by means of",
+            "in terms of",
+            "with regard to",
+            "in line with"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 16,
+          "stem": "",
+          "options": [
+            "deeper",
+            "fewer",
+            "nearer",
+            "smaller"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 17,
+          "stem": "",
+          "options": [
+            "context",
+            "range",
+            "scope",
+            "territory"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "regarded",
+            "impressed",
+            "influenced",
+            "effected"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "competitive",
+            "controversial",
+            "distracting",
+            "irrational"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "above",
+            "upon",
+            "against",
+            "with"
+          ],
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "阅读理解 Part A",
+      "subtexts": [
+        {
+          "title": "Text 1",
+          "passage": "If you intend using humor in your talk to make people smile, you must know how to identify shared experiences and problems. Your humor must be relevant to the audience and should help to show them that you are one of them or that you understand their situation and are in sympathy with their point of view. Depending on whom you are addressing, the problems will be different. If you are talking to a group of managers, you may refer to the disorganized methods of their secretaries; alternatively if you are addressing secretaries, you may want to comment on their disorganized bosses. \n\nHere is an example, which I heard at a nurses’ convention, of a story which works well because the audience all shared the same view of doctors. A man arrives in heaven and is being shown around by St. Peter. He sees wonderful accommodations, beautiful gardens, sunny weather, and so on. Everyone is very peaceful, polite and friendly until, waiting in a line for lunch, the new arrival is suddenly pushed aside by a man in a white coat, who rushes to the head of the line, grabs his food and stomps over to a table by himself. \"Who is that?\" the new arrival asked St. Peter. \"Oh, that’s God,\" came the reply, \"but sometimes he thinks he’s a doctor.\" \n\nIf you are part of the group which you are addressing, you will be in a position to know the experiences and problems which are common to all of you and it’ll be appropriate for you to make a passing remark about the inedible canteen food or the chairman’s notorious bad taste in ties. With other audiences you mustn’t attempt to cut in with humor as they will resent an outsider making disparaging remarks about their canteen or their chairman. You will be on safer ground if you stick to scapegoats like the Post Office or the telephone system. \n\nIf you feel awkward being humorous, you must practice so that it becomes more natural. Include a few casual and apparently off-the-cuff remarks which you can deliver in a relaxed and unforced manner. Often it’s the delivery which causes the audience to smile, so speak slowly and remember that a raised eyebrow or an unbelieving look may help to show that you are making a light-hearted remark. \n\nLook for the humor. It often comes from the unexpected. A twist on a familiar quote \"If at first you don’t succeed, give up\" or a play on words or on a situation. Search for exaggeration and understatement. Look at your talk and pick out a few words or sentences which you can turn about and inject with humor.",
+          "questions": [
+            {
+              "num": 21,
+              "stem": "To make your humor work, you should",
+              "options": [
+                "take advantage of different kinds of audience",
+                "make fun of the disorganized people",
+                "address different problems to different people",
+                "show sympathy for your listeners"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 22,
+              "stem": "The joke about doctors implies that, in the eyes of nurses, they are",
+              "options": [
+                "impolite to new arrivals",
+                "very conscious of their godlike role",
+                "entitled to some privileges",
+                "very busy even during lunch hours"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 23,
+              "stem": "It can be inferred from the text that public services",
+              "options": [
+                "have benefited many people",
+                "are the focus of public attention",
+                "are an inappropriate subject for humor",
+                "have often been the laughing stock"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 24,
+              "stem": "To achieve the desired result, humorous stories should be delivered",
+              "options": [
+                "in well-worded language",
+                "as awkwardly as possible",
+                "in exaggerated statements",
+                "as casually as possible"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 25,
+              "stem": "The best title for the text may be",
+              "options": [
+                "Use Humor Effectively",
+                "Various Kinds of Humor",
+                "Add Humor to Speech",
+                "Different Humor Strategies"
+              ],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "title": "Text 2",
+          "passage": "Since the dawn of human ingenuity, people have devised ever more cunning tools to cope with work that is dangerous, boring, burdensome, or just plain nasty. That compulsion has resulted in robotics—the science of conferring various human capabilities on machines. And if scientists have yet to create the mechanical version of science fiction, they have begun to come close. \n\nAs a result, the modern world is increasingly populated by intelligent gizmos whose presence we barely notice but whose universal existence has removed much human labor. Our factories hum to the rhythm of robot assembly arms. Our banking is done at automated teller terminals that thank us with mechanical politeness for the transaction. Our subway trains are controlled by tireless robot-drivers. And thanks to the continual miniaturization of electronics and micro-mechanics, there are already robot systems that can perform some kinds of brain and bone surgery with submillimeter accuracy— far greater precision than highly skilled physicians can achieve with their hands alone. \n\nBut if robots are to reach the next stage of laborsaving utility, they will have to operate with less human supervision and be able to make at least a few decisions for themselves—goals that pose a real challenge. \"While we know how to tell a robot to handle a specific error,\" says Dave Lavery, manager of a robotics program at NASA, \"we can't yet give a robot enough 'common sense' to reliably interact with a dynamic world.\" \n\nIndeed the quest for true artificial intelligence has produced very mixed results. Despite a spell of initial optimism in the 1960s and 1970s when it appeared that transistor circuits and microprocessors might be able to copy the action of the human brain by the year 2010, researchers lately have begun to extend that forecast by decades if not centuries. \n\nWhat they found, in attempting to model thought, is that the human brain's roughly one hundred billion nerve cells are much more talented — and human perception far more complicated — than previously imagined. They have built robots that can recognize the error of a machine panel by a fraction of a millimeter in a controlled factory environment. But the human mind can glimpse a rapidly changing scene and immediately disregard the 98 percent that is irrelevant, instantaneously focusing on the monkey at the side of a winding forest road or the single suspicious face in a big crowd. The most advanced computer systems on Earth can't approach that kind of ability, and neuroscientists still don’t know quite how we do it.",
+          "questions": [
+            {
+              "num": 26,
+              "stem": "Human ingenuity was initially demonstrated in",
+              "options": [
+                "the use of machines to produce science fiction.",
+                "the wide use of machines in manufacturing industry.",
+                "the invention of tools for difficult and dangerous work.",
+                "the elite's cunning tackling of dangerous and boring work."
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 27,
+              "stem": "The word \"gizmos\" (line 1, paragraph 2) most probably means",
+              "options": [
+                "programs",
+                "experts",
+                "devices",
+                "creatures"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 28,
+              "stem": "According to the text, what is beyond man's ability now is to design a robot that can",
+              "options": [
+                "fulfill delicate tasks like performing brain surgery.",
+                "interact with human beings verbally.",
+                "have a little common sense.",
+                "respond independently to a changing world."
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 29,
+              "stem": "Besides reducing human labor, robots can also",
+              "options": [
+                "make a few decisions for themselves.",
+                "deal with some errors with human intervention.",
+                "improve factory environments.",
+                "cultivate human creativity."
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 30,
+              "stem": "The author uses the example of a monkey to argue that robots are",
+              "options": [
+                "expected to copy human brain in internal structure.",
+                "able to perceive abnormalities immediately.",
+                "far less able than human brain in focusing on relevant information.",
+                "best used in a controlled environment."
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "title": "Text 3",
+          "passage": "Could the bad old days of economic decline be about to return? Since OPEC agreed to supply-cuts in March, the price of crude oil has jumped to almost $26 a barrel, up from less than $10 last December. This near-tripling of oil prices calls up scary memories of the 1973 oil shock, when prices quadrupled, and 1979-1980, when they also almost tripled. Both previous shocks resulted in double-digit inflation and global economic decline. So where are the headlines warning of gloom and doom this time? \n\nThe oil price was given another push up this week when Iraq suspended oil exports. Strengthening economic growth, at the same time as winter grips the northern hemisphere, could push the price higher still in the short term. \n\nYet there are good reasons to expect the economic consequences now to be less severe than in the 1970s. In most countries the cost of crude oil now accounts for a smaller share of the price of petrol than it did in the 1970s. In Europe, taxes account for up to four-fifths of the retail price, so even quite big changes in the price of crude have a more muted effect on pump prices than in the past. \n\nRich economies are also less dependent on oil than they were, and so less sensitive to swings in the oil price. Energy conservation, a shift to other fuels and a decline in the importance of heavy, energy-intensive industries have reduced oil consumption. Software, consultancy and mobile telephones use far less oil than steel or car production. For each dollar of GDP (in constant prices) rich economies now use nearly 50% less oil than in 1973. The OECD estimates in its latest Economic Outlook that, if oil prices averaged $22 a barrel for a full year, compared with $13 in 1998, this would increase the oil import bill in rich economies by only 0.25-0.5% of GDP. That is less than one-quarter of the income loss in 1974 or 1980. On the other hand, oil-importing emerging economies—to which heavy industry has shifted — have become more energy-intensive, and so could be more seriously squeezed. \n\nOne more reason not to lose sleep over the rise in oil prices is that, unlike the rises in the 1970s, it has not occurred against the background of general commodity-price inflation and global excess demand. A sizable portion of the world is only just emerging from economic decline. The Economist's commodity price index is broadly unchanging from a year ago. In 1973 commodity prices jumped by 70%, and in 1979 by almost 30%.",
+          "questions": [
+            {
+              "num": 31,
+              "stem": "The main reason for the latest rise of oil price is",
+              "options": [
+                "global inflation.",
+                "reduction in supply.",
+                "fast growth in economy.",
+                "Iraq's suspension of exports."
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 32,
+              "stem": "It can be inferred from the text that the retail price of petrol will go up dramatically if_",
+              "options": [
+                "price of crude rises.",
+                "commodity prices rise.",
+                "consumption rises.",
+                "oil taxes rise."
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 33,
+              "stem": "The estimates in Economic Outlook show that in rich countries",
+              "options": [
+                "heavy industry becomes more energy-intensive.",
+                "income loss mainly results from fluctuating crude oil prices.",
+                "manufacturing industry has been seriously squeezed.",
+                "oil price changes have no significant impact on GDP."
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 34,
+              "stem": "We can draw a conclusion from the text that",
+              "options": [
+                "oil-price shocks are less shocking now.",
+                "inflation seems irrelevant to oil-price shocks.",
+                "energy conservation can keep down the oil prices.",
+                "the price rise of crude leads to the shrinking of heavy industry."
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 35,
+              "stem": "From the text we can see that the writer seems",
+              "options": [
+                "optimistic.",
+                "sensitive.",
+                "gloomy.",
+                "scared"
+              ],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "title": "Text 4",
+          "passage": "The Supreme Court's decisions on physician-assisted suicide carry important implications for how medicine seeks to relieve dying patients of pain and suffering. \n\nAlthough it ruled that there is no constitutional right to physician-assisted suicide, the Court in effect supported the medical principle of \"double effect\", a centuries-old moral principle holding that an action having two effects — a good one that is intended and a harmful one that is foreseen—is permissible if the actor intends only the good effect. \n\nDoctors have used that principle in recent years to justify using high doses of morphine to control terminally ill patients' pain, even though increasing dosages will eventually kill the patient. \n\nNancy Dubler, director of Montefiore Medical Center, contends that the principle will shield doctors who \"until now have very, very strongly insisted that they could not give patients sufficient medication to control their pain if that might hasten death\". \n\nGeorge Annas, chair of the health law department at Boston University, maintains that, as long as a doctor prescribes a drug for a legitimate medical purpose, the doctor has done nothing illegal even if the patient uses the drug to hasten death. \"It's like surgery,\" he says. \"We don't call those deaths homicides because the doctors didn't intend to kill their patients, although they risked their death. If you're a physician, you can risk your patient's suicide as long as you don't intend their suicide.\" \n\nOn another level, many in the medical community acknowledge that the assisted-suicide debate has been fueled in part by the despair of patients for whom modern medicine has prolonged the physical agony of dying. \n\nJust three weeks before the Court's ruling on physician-assisted suicide, the National Academy of Science (NAS) released a two-volume report, Approaching Death: Improving Care at the End of Life. It identifies the undertreatment of pain and the aggressive use of \"ineffectual and forced medical procedures that may prolong and even dishonor the period of dying\" as the twin problems of end-of-life care. \n\nThe profession is taking steps to require young doctors to train in hospices, to test knowledge of aggressive pain management therapies, to develop a Medicare billing code for hospital-based care, and to develop new standards for assessing and treating pain at the end of life. \n\nAnnas says lawyers can play a key role in insisting that these well-meaning medical initiatives translate into better care. \"Large numbers of physicians seem unconcerned with the pain their patients are needlessly and predictably suffering\", to the extent that it constitutes \"systematic patient abuse\". He says medical licensing boards \"must make it clear...that painful deaths are presumptively ones that are incompetently managed and should result in license suspension\".",
+          "questions": [
+            {
+              "num": 36,
+              "stem": "From the first three paragraphs, we learn that",
+              "options": [
+                "doctors used to increase drug dosages to control their patients' pain",
+                "it is still illegal for doctors to help the dying end their lives",
+                "the Supreme Court strongly opposes physician-assisted suicide",
+                "patients have no constitutional right to commit suicide"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 37,
+              "stem": "Which of the following statements its true according to the text?",
+              "options": [
+                "Doctors will be held guilty if they risk their patients' death.",
+                "Modern medicine has assisted terminally ill patients in painless recovery.",
+                "The Court ruled that high-dosage pain-relieving medication can be prescribed.",
+                "A doctor's medication is no longer justified by his intentions."
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 38,
+              "stem": "According to the NAS's report, one of the problems in end-of-life care is",
+              "options": [
+                "prolonged medical procedures",
+                "inadequate treatment of pain",
+                "systematic drug abuse",
+                "insufficient hospital care"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 39,
+              "stem": "Which of the following best defines the word \"aggressive\" (line 3, paragraph 7)?",
+              "options": [
+                "Bold.",
+                "Harmful.",
+                "Careless.",
+                "Desperate"
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 40,
+              "stem": "George Annas would probably agree that doctors should be punished if they",
+              "options": [
+                "manage their patients incompetently",
+                "give patients more medicine than needed",
+                "reduce drug dosages for their patients",
+                "prolong the needless suffering of the patients"
+              ],
+              "answer": "D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "translation",
+      "title": "翻译",
+      "passage": "Almost all our major problems involve human behavior, and they cannot be solved by physical and biological technology alone. What is needed is a technology of behavior, but we have been slow to develop the science from which such a technology might be drawn.（41）One difficulty is that almost all of what is called behavioral science continues to trace behavior to states of mind, feelings, traits of character, human nature, and so on. Physics and biology once followed similar practices and advanced only when they discarded them. （42）The behavioral sciences have been slow to change partly because the explanatory items often seem to be directly observed and partly because other kinds of explanations have been hard to find. The environment is obviously important, but its role has remained obscure. It does not push or pull, it selects, and this function is difficult to discover and analyze.（43）The role of natural selection in evolution was formulated only a little more than a hundred years ago, and the selective role of the environment in shaping and maintaining the behavior of the individual is only beginning to be recognized and studied. As the interaction between organism and environment has come to be understood, however, effects once assigned to states of mind, feelings, and traits are beginning to be traced to accessible conditions, and a technology of behavior may therefore become available. It will not solve our problems, however, until it replaces traditional prescientific views, and these are strongly entrenched. Freedom and dignity illustrate the difficulty. （44）They are the possessions of the autonomous（self-governing）man of traditional theory, and they are essential to practices in which a person is held responsible for his conduct and given credit for his achievements. A scientific analysis shifts both the responsibility and the achievement to the environment. It also raises questions concerning \"values\". Who will use a technology and to what ends? （45）Until these issues are resolved, a technology of behavior will continue to be rejected, and with it possibly the only way to solve our problems.",
+      "questions": [
+        {
+          "num": 41,
+          "stem": "One difficulty is that almost all of what is called behavioral science continues to trace behavior to states of mind, feelings, traits of character, human nature, and so on."
+        },
+        {
+          "num": 42,
+          "stem": "The behavioral sciences have been slow to change partly because the explanatory items often seem to be directly observed and partly because other kinds of explanations have been hard to find."
+        },
+        {
+          "num": 43,
+          "stem": "The role of natural selection in evolution was formulated only a little more than a hundred years ago, and the selective role of the environment in shaping and maintaining the behavior of the individual is only beginning to be recognized and studied."
+        },
+        {
+          "num": 44,
+          "stem": "They are the possessions of the autonomous (self-governing) man of traditional theory, and they are essential to practices in which a person is held responsible for his conduct and given credit for his achievements."
+        },
+        {
+          "num": 45,
+          "stem": "Until these issues are resolved, a technology of behavior will continue to be rejected, and with it possibly the only way to solve our problems."
+        }
+      ]
+    },
+    {
+      "kind": "writing_b",
+      "title": "写作 B（大作文）",
+      "prompt": "Study the following picture carefully and write an essay entitled \"Cultures National and International\".\n\nIn the essay you should\n1) describe the picture and interpret its meaning, and\n2) give your comment on the phenomenon.\n\nYou should write about 200 words neatly on ANSWER SHEET 2. (20 points)\n\nThe picture shows an American girl in traditional Chinese costume."
+    }
+  ],
+  "sourceUrl": "https://pastpapers.cn/paper/2002",
+  "pdfUrl": null
+}

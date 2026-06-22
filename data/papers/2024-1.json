@@ -1,0 +1,601 @@
+{
+  "id": "2024-1",
+  "year": 2024,
+  "examType": "english1",
+  "title": "2024年考研英语一",
+  "sections": [
+    {
+      "kind": "cloze",
+      "title": "完形填空",
+      "passage": "There's nothing more welcoming than a door opening for you. __1__ the need to be touched to open or close, automatic doors are essential in __2__ disabled access to buildings and helping provide general __3__ to commercial buildings. \n\nSelf-sliding doors began to emerge as a commercial product in 1960 after being invented six years __4__ by Americans Dee Horton and Lew Hewitl. They __5__ as a novelty feature, but as their use has grown, their __6__ have extended within our technologically advanced world. Particularly __7__ in busy locations or during times of emergency, the doors __8__ crowd management by reducing the obstacles put in people's way. \n\n__9__ making access both in and out of buildings easier for people, the difference in the way many of these doors open helps reduce the total area __10__ by them. Automatic doors often open to the side, with the panels sliding across one another. Replacing swing doors, these __11__ smaller buildings to maximise the usable space inside without having to __12__ the way for a large, sticking-out door. There are many different types of automatic door, with each __13__ specific signals to tell them when to open. __14__ these methods differ, the main __15__ remain the same. \n\nEach automatic door system __16__ the light, sound weight or movement in their vicinity as a signal to open. Sensor types are chosen to __17__ the different environments they are needed in __18__, a busy street might not __19__ a motion-sensored door, as it would constantly be opening for passers-by. A pressure sensitive mat would be more __20__ to limit the surveyed area.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "Through",
+            "Despite",
+            "Besides",
+            "Without"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "revealing",
+            "demanding",
+            "improving",
+            "tracing"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "experience",
+            "convenience",
+            "guidance",
+            "reference"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "previously",
+            "temporarily",
+            "successively",
+            "eventually"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "held on",
+            "started out",
+            "settled down",
+            "went by"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "relations",
+            "volumes",
+            "benefits",
+            "sources"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "useful",
+            "simple",
+            "flexible",
+            "stable"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "call for",
+            "yield to",
+            "insist on",
+            "act as"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "As well as",
+            "In terms of",
+            "Thanks to",
+            "Rather than"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "connected",
+            "shared",
+            "represented",
+            "occupied"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "allow",
+            "expect",
+            "require",
+            "direct"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "adopt",
+            "lead",
+            "clear",
+            "change"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 13,
+          "stem": "",
+          "options": [
+            "adapting to",
+            "deriving from",
+            "relying on",
+            "pointing at"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 14,
+          "stem": "",
+          "options": [
+            "Once",
+            "Since",
+            "Unless",
+            "Although"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 15,
+          "stem": "",
+          "options": [
+            "records",
+            "positions",
+            "principles",
+            "reasons"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 16,
+          "stem": "",
+          "options": [
+            "controls",
+            "analyses",
+            "produces",
+            "mixes"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 17,
+          "stem": "",
+          "options": [
+            "decorate",
+            "compare",
+            "protect",
+            "complement"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "In conclusion",
+            "By contrast",
+            "For example",
+            "Above all"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "identify",
+            "suit",
+            "secure",
+            "include"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "appropriate",
+            "obvious",
+            "impressive",
+            "delicate"
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "阅读理解 Part A",
+      "subtexts": [
+        {
+          "title": "Text 1",
+          "passage": "Nearly 2000 years ago, as the Romans began to pull out of Scotland, they left behind a curious treasure: 10 tons of nails, nearly a million of the things. The nail hoard was discovered in 1960 in a four-metre-deep pit covered by two metres of gravel. \n\nWhy had the Romans buried a million nails? The likely explanation is that the withdrawal was rushed, and they didn't want the local Caledonians getting their hands on 10 tons of weapon-grade iron. The Romans buried the nails so deep that they would not be discovered for almost two millennia. \n\nLater civilisations would value the skilled blacksmith's labour in a nail even more than the raw material. As Roma Agrawal explains in her new delightful book Nuts and Bolts, early 17th-century Virginians would sometimes burn down their homes if they were planning to relocate. This was an attempt to recover the valuable nails, which could be reused after sifting the ashes. The idea that one might burn down an entire house just to reclaim the nails underlines how scarce, costly and valuable the simple-seeming technology was. \n\nThe price of nails fell by 90% between the late 1700s and mid-1900s, as economist Daniel Sichel points out in a research paper. According to Sichel, although the falling price of nails was driven partly by cheaper iron and cheaper energy, most of the credit goes to nail manufactures who simply found more efficient ways to turn steel into nails. \n\nNails themselves have changed over the years, but Sichel studied them because they haven't changed much. Roman lamps and Roman chariots are very different from LED strips and sports cars, but Roman nails are still clearly nails. It would be absurd to try to track the changing price of sports cars since 1695, but to ask the same question of nails makes perfect sense. \n\nI make no apology for being obsessed by a particular feature of these objects: their price. I am an economist, after all. After writing two books about the history of inventions, one thing I've learnt is that while it is the enchantingly sophisticated technologies that get all the hype, it's the cheap technologies that change the world. \n\nThe Gutenberg printing press transformed civilisation not by changing the nature of writing but by changing its cost-and it would have achieved little without a parallel collapse in the price of surfaces to write on, thanks to an often-overlooked technology called paper. Solar panels had few niche uses until they became cheap; now they are transforming the global energy system.",
+          "questions": [
+            {
+              "num": 21,
+              "stem": "The Romans buried the nails probably for the sake of ____.",
+              "options": [
+                "saving them for future use",
+                "keeping them from rusting",
+                "letting them grow in value",
+                "hiding them from the locals"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 22,
+              "stem": "The example of early 17th-century Virginians is used to ____.",
+              "options": [
+                "highlight the thriftiness of early American colonists",
+                "illustrate the high status of blacksmiths in that period",
+                "contrast the attitudes of different civilisations toward nails",
+                "show the preciousness of nail-making technology at that time"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 23,
+              "stem": "What played the major role in lowering the price of nails after the late 1700s?",
+              "options": [
+                "Increased productivity.",
+                "Wider use of new energies.",
+                "Fiercer market competition.",
+                "Reduced cost of raw materials."
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 24,
+              "stem": "It can be learned from Paragraph 5 that nails ____.",
+              "options": [
+                "have undergone many technological improvements",
+                "have remained basically the same since Roman times",
+                "are less studied than other everyday products",
+                "are one of the world's most significant inventions"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 25,
+              "stem": "Which of the following best summarises the last two paragraphs?",
+              "options": [
+                "Cheap technologies bring about revolutionary change.",
+                "Technological innovation is integral to economic success.",
+                "Technology defines people's understanding of the world.",
+                "Sophisticated technologies develop from small inventions."
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "title": "Text 2",
+          "passage": "Parenting tips obtained from hunter-gatherers in Africa may be the key to bringing up more contented children, researchers have suggested. The idea is based on studies of communities such as the Kung of Botswana, where each child is cared for by many adults. Kung children as young as four will help to look after younger ones and \"baby-wearing\", in which infants are carried in slings, is considered the norm. \n\nAccording to Dr Nikhil Chaudhary, an evolutionary anthropologist at Cambridge University, these practices, Known as alloparenting, could lead to less anxiety for children and parents. \n\nDr Annie Swanepoel, a child psychiatrist, believes that there are ways to incorporate them into western life. In Germany, one scheme has paired an old people's home with a nursery. The residents help to look after the children, an arrangement akin to alloparenting. Another measure could be encouraging friendships between children indifferent school years to mirror the unsupervised mixed-age playgroups in hunter-gatherer communities. \n\nIn a paper published in the Journal of Child Psychology and Psychiatry, researchers said that the western nuclear family was a recent invention which family broke with evolutionary history. This abrupt shift to an \"intensive mothering narrative\", which suggests that mothers should manage childcare alone, was likely to have been harmful. \"Such narratives can lead to maternal exhaustion and have dangerous consequences,\" they wrote. \n\nBy contrast, in hunter-gatherer societies adults other than the parents can provide almost half of a child's care. One previous study looked at the Efé people of the Democratic Republic of Congo. It found that infants had an average of 14 alloparents a day by the time they were 18 weeks old and were passed between caregivers eight times an hour. \n\nChaudhary said that parents now had less childcare support from family and social networks than during most of humans' evolutionary history, but introducing additional caregivers could reduce stress and maternal depression, which could have a \"knock-on\" benefit to a child's wellbeing. An infant born to a hunter-gatherer society could have more than ten caregivers - this contrasts starkly to nursery settings in the UK where regulations call for a ratio of one carer to four children aged two to three. \n\nWhile hunter-gatherer children learnt from observation and imitation in mixed-age playgroups, researchers said that western \"instructive teaching\", where pupils are asked to sit still, may contribute to conditions such as attention deficit hyperactivity disorder. Chaudhary said that Britain should explore the possibility that older siblings helping their parents \"might also enhance their own social development.\"",
+          "questions": [
+            {
+              "num": 26,
+              "stem": "According to the first two paragraph, alloparenting refers to the practice of ____.",
+              "options": [
+                "sharing child care among community members",
+                "assigning babies to specific adult caregivers",
+                "teaching parenting details to older children",
+                "carrying infants around by their parent"
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 27,
+              "stem": "The scheme in Germany is mentioned to illustrate ____.",
+              "options": [
+                "an attempt to facilitate intergenerational communication",
+                "an approach to integrating alloparenting into western culture",
+                "the conventional parenting style in western culture",
+                "the differences between western African ways of living"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 28,
+              "stem": "According to Paragraph 4, the \"intensive mothering narrative\" ____.",
+              "options": [
+                "alleviate parenting pressure",
+                "considerate family relationships",
+                "results in the child-centered family",
+                "departs from the course of evolution"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 29,
+              "stem": "According to paragraph 6, what can we learn about nursery in the UK?",
+              "options": [
+                "They tend to fall short of official requirements.",
+                "They have difficulty finding enough caregivers.",
+                "They ought to improve their carer-to-child ratio.",
+                "They should try to prevent parental depression."
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 30,
+              "stem": "Which of the following would be the best title?",
+              "options": [
+                "Instructive teaching: a dilemma for anxious parents",
+                "For a happier family, learn from the hunter-gatherers",
+                "Mix-aged playgroup, a better choice for lonely children",
+                "Tracing the history of parenting: from Africa to Europe"
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "title": "Text 3",
+          "passage": "Rutkowski is a Polish digital artist who uses classical painting styles to create dreamy fantasy landscapes. He has made illustrations for games such as Sony's Horizon Forbidden West, Ubisoft's Anno, Dungeons & Dragons, and Magic: The Gathering. And he's become a sudden hit in the new world of text-to-image AI generation. \n\nHis distinctive style is now one of the most commonly used prompts in the new open-source AI art generator Stable Diffusion, which was launched late last month. The tool, along with other popular image-generation AI models, allows anyone to create impressive images based on text prompts. For example, type in \"Wizard with sword and a glowing orb of magic fire fights a fierce dragon Greg Rutkowski,\" and the system will produce something that looks not a million miles away from works in Rutkowski’s style. \n\nBut these open-source programs are built by scraping images from the Internet, often without permission and proper attribution to artists. As a result, they are raising tricky questions about ethics and copyright. And artists like Rutkowski have had enough. \n\nAccording to the website Lexica, which tracks over 10 million images and prompts generated by Stable Diffusion, Rutkowski's name has been used as a prompt around 93,000 times. Some of the world's most famous artists, such as Michelangelo, Pablo Picasso, and Leonardo da Vinci, brought up around 2,000 prompts each or less. Rutkowski's name also features as a prompt thousands of times in the Discord of another text-to-image generator, Midjourney. Rutkowski was initially surprised but thought it might be a good way to reach new audiences. Then he tried searching for his name to see if a piece he had worked on had been published. The online search brought back work that had his name attached to it but wasn't his. \n\n\"It's been just a month. What about in a year? I probably won't be able to find my work out there because [the internet] will be flooded with AI art,\" Rutkowski says. \"That's concerning.\" \n\n\"There is a coalition growing within artist industries to figure out how to tackle or mitigate this,\" says Ortiz. The group is in its early days of mobilization, which could involve pushing for new policies or regulation. One suggestion is that AI models could be trained on images in the public domain, and AI companies could forge partnerships with museums and artists, Ortiz says.",
+          "questions": [
+            {
+              "num": 31,
+              "stem": "What can be learned about Rutkowski from the first two paragraphs?",
+              "options": [
+                "He is enthusiastic about AI generation painting.",
+                "He is popular with the users of an AI art generator.",
+                "He attracts admiration from other illustrators.",
+                "He specializes in classical painting digitalization."
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 32,
+              "stem": "The problem with open-source AI art generators is that they ____.",
+              "options": [
+                "lack flexibility in responding to prompts",
+                "produce artworks in unpredictable styles",
+                "make unauthorized use of online images",
+                "collect user information without consent"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 33,
+              "stem": "After searching online, Rutkowski found ____.",
+              "options": [
+                "a unique way to reach audiences",
+                "a new method to identify AI images",
+                "AI-generated work bearing his name",
+                "heated disputes regarding his copyright"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 34,
+              "stem": "According to Ortiz, AI companies are advised to ____.",
+              "options": [
+                "campaign for new policies or regulations",
+                "offer their services to public institutions",
+                "strengthen their relationships with AI users",
+                "adopt a different strategy for AI model training"
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 35,
+              "stem": "What is the text mainly about?",
+              "options": [
+                "Artists' responses to Al art generation.",
+                "AI's expanded role in artistic creation.",
+                "Privacy issues in the application of Al.",
+                "Opposing views on AI development."
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "title": "Text 4",
+          "passage": "The miracle of the Chesapeake Bay lies not in its depths, but in the complexity of its natural construction, the interaction of fresh and saline water and the mix of land and water. The shallows provide homes for hundreds of species while storing floodwaters, filtering pollutants from water, and protecting nearby communities from potentially destructive storm surges. \n\nAll this was put at great risk late last month, when the US Supreme Court issued a ruling in an Idaho case that provides the EPA far less authority to regulate wetlands and waterways. Specifically, a 5-4 majority decided that wetlands protected by the EPA under it Clean Water Act authority must have a \"continuous surface connection\" to bodies of water. This narrowing of the regulatory scope was a victory for builders, mining operators and other commercial interests often at odds with environmental rules. And it carries \"significant repercussions for water quality and flood control throughout the US,\" as Justice Brett Kavanaugh observed. \n\nIn Maryland, the good news is that there are many state laws in place that provide wetlands protections. But that's a very shortsighted view, particularly when it comes to the Chesapeake Bay. The reality is that water and the pollutants that so often come with it, don't respect state boundaries. The Chesapeake draws from a 64000-square-mile watershed that extends to Virginia, Pennsylvania, New York, West Virginia, the District of Columbia and Delaware. Will those jurisdictions extend the same protections now denied under Sackett V. EPA? Perhaps some, but all? That seems unlikely. \n\nIt is too easy, and misleading, to see such court rulings as merely standing up for the rights of land owners when the consequences can be so dire for their neighbors. And it's reminder that they EPA's involvement in the Chesapeake Bay program has long been crucial as the means to transcend the influence of deep-pocketed special interests in neighboring states. Pennsylvania farmers, to use one telling example, aren't thinking about next year 's blue crab harvest in Maryland when they decide whether to spread animal waste on their fields,yet the runoff into nearby creeks can have enormous impacts downstream. \n\nAnd so we would also call on state lawmakers from Richmond to Albany to consider reviewing their own wetlands protections and see for themselves the enormous stakes involved. We can't offer them a trip to the Chesapeake Bay model. It's been gone since the 1980s but perhaps a visit to Blackwater National Wildlife Refuge in Dorchester County where American bald eagles fly over tidal marshes so shallow you could not paddle a boat across them but teaming with aquatic life. It's worth the scenic drive.",
+          "questions": [
+            {
+              "num": 36,
+              "stem": "The Chesapeake Bay is described in Paragraph 1 as ____.",
+              "options": [
+                "a value natural environment",
+                "a controversial conservation area",
+                "a place with commercial potential",
+                "a headache for nearby communities"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 37,
+              "stem": "The U.S. Supreme Court's ruling in the Idaho case ____.",
+              "options": [
+                "reinforces water pollution control",
+                "weakens the EPA's regulatory power",
+                "will end conflicts among local residents",
+                "may face opposition from mining operators"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 38,
+              "stem": "How does the author feel about the future of the Chesapeake Bay?",
+              "options": [
+                "Worried.",
+                "Puzzled.",
+                "Relieved.",
+                "Encouraged."
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 39,
+              "stem": "What can be inferred about the EPA's involvement in the Chesapeake Bay Program?",
+              "options": [
+                "It has restored the balance among neighboring jurisdictions.",
+                "It has triggered a radical reform in commercial fisheries.",
+                "It has set a fine example of respecting state authorities.",
+                "It has ensured the coordination of protection efforts."
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 40,
+              "stem": "The author holds that the state lawmakers should ____.",
+              "options": [
+                "be cautious about the influence of landowners",
+                "attach due importance to wetlands protections",
+                "recognize the need to expand wildlife refuges",
+                "improve the wellbeing of endangered species"
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "newtype",
+      "title": "新题型",
+      "passage": "Hannah: Simply, there are people in Nigeria who cannot travel to the Smithsonian Institution to see that part of their history and culture represented by the Benin Bronzes. These should be available to them as part of their cultural heritage and history and as a source of national pride. There is no good reason that these artifacts should be beyond the ordinary reach of the educational objectives or inspiration of the generations to which they were left. They serve no purpose in a museum in the United States or elsewhere except as curious objects. They cannot be compared to works of art produced for sale which can be passed from hand to hand and place to place by purchase.\n\nBuck: We know very exact reproductions of artwork can be and are regularly produced. Perhaps museums and governments might explore some role for the use of nearly exact reproductions as a means of resolving issues relating to returning works of art and antiquities. The context of any exhibit is more important to me than whether the object being displayed is 2,000 years old or 2 months old. In many cases the experts have a hard time agreeing on what is the real object and what is a forgery. Again, the story an exhibit is trying to tell is what matters. The monetary value of the objects on display is a distant second place in importance.\n\nSara: When visiting the Baltimore Museum of Art, I came across a magnificent 15th-century Chinese sculpture. It inspired me to learn more about the culture that it represented. Artifacts in museums have the power to inspire, and perhaps spark that need to learn and understand the nature of their creators. Having said that, I do feel that whatever artifacts find their way to public museums should, in fact, be sanctioned as having been obtained on loan, legally purchased, or obtained by treaty. Stealing artifacts from other peoples' cultures is obscene; it robs not only the physical objects, but the dignity and spirit of their creators.\n\nVictor: Ancient art that is displaced in foreign countries should be returned...（缺失）\n\nJulia: To those of you in the comments section, by all means, who are having strong feeling about artifacts being removed from cities in the US and Britain, I would ask you to consider...（缺失）",
+      "questions": [
+        {
+          "num": 41,
+          "stem": "Which statement best summarizes Hannah's comment?",
+          "options": [
+            "It is clear that countries of origin have never been compensated for stolen artifacts.",
+            "It is a flawed line of reasoning to argue against returning artifacts to their countries of origin.",
+            "Museum visitor can still learn as much from artifacts copies after the originals are returned.",
+            "Reproductions, even if perfectly made, cannot take the place of the authentic objects.",
+            "The real value of artifacts can only be recognized in their countries of origin rather than anywhere else.",
+            "Ways to get artifacts from other countries must be decent and lawful.",
+            "Concern over security is no excuse for refusing to return artifacts to their countries of origin."
+          ],
+          "answer": "E"
+        },
+        {
+          "num": 42,
+          "stem": "Which statement best summarizes Buck's comment?",
+          "options": [
+            "It is clear that countries of origin have never been compensated for stolen artifacts.",
+            "It is a flawed line of reasoning to argue against returning artifacts to their countries of origin.",
+            "Museum visitor can still learn as much from artifacts copies after the originals are returned.",
+            "Reproductions, even if perfectly made, cannot take the place of the authentic objects.",
+            "The real value of artifacts can only be recognized in their countries of origin rather than anywhere else.",
+            "Ways to get artifacts from other countries must be decent and lawful.",
+            "Concern over security is no excuse for refusing to return artifacts to their countries of origin."
+          ],
+          "answer": "F"
+        },
+        {
+          "num": 43,
+          "stem": "Which statement best summarizes Sara's comment?",
+          "options": [
+            "It is clear that countries of origin have never been compensated for stolen artifacts.",
+            "It is a flawed line of reasoning to argue against returning artifacts to their countries of origin.",
+            "Museum visitor can still learn as much from artifacts copies after the originals are returned.",
+            "Reproductions, even if perfectly made, cannot take the place of the authentic objects.",
+            "The real value of artifacts can only be recognized in their countries of origin rather than anywhere else.",
+            "Ways to get artifacts from other countries must be decent and lawful.",
+            "Concern over security is no excuse for refusing to return artifacts to their countries of origin."
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 44,
+          "stem": "Which statement best summarizes Victor's comment?",
+          "options": [
+            "It is clear that countries of origin have never been compensated for stolen artifacts.",
+            "It is a flawed line of reasoning to argue against returning artifacts to their countries of origin.",
+            "Museum visitor can still learn as much from artifacts copies after the originals are returned.",
+            "Reproductions, even if perfectly made, cannot take the place of the authentic objects.",
+            "The real value of artifacts can only be recognized in their countries of origin rather than anywhere else.",
+            "Ways to get artifacts from other countries must be decent and lawful.",
+            "Concern over security is no excuse for refusing to return artifacts to their countries of origin."
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 45,
+          "stem": "Which statement best summarizes Julia's comment?",
+          "options": [
+            "It is clear that countries of origin have never been compensated for stolen artifacts.",
+            "It is a flawed line of reasoning to argue against returning artifacts to their countries of origin.",
+            "Museum visitor can still learn as much from artifacts copies after the originals are returned.",
+            "Reproductions, even if perfectly made, cannot take the place of the authentic objects.",
+            "The real value of artifacts can only be recognized in their countries of origin rather than anywhere else.",
+            "Ways to get artifacts from other countries must be decent and lawful.",
+            "Concern over security is no excuse for refusing to return artifacts to their countries of origin."
+          ],
+          "answer": "G"
+        }
+      ]
+    },
+    {
+      "kind": "translation",
+      "title": "翻译",
+      "passage": "They sometimes travel more than sixty miles to find food or water, and are very good at working out where other elephants are—even when they are out of sight. Using tracking devices, researchers have shown that they have \"remarkable spatial acuity\", when finding their way to waterholes, they headed off in exactly the right direction, on one occasion from a distance of roughly thirty miles. What is more, they almost always seem to choose the nearest water hole. The researchers are convinced that the elephants always know precisely where they are in relation to all the resources they need, and can therefore take shortcuts, as well as following familiar routes. Although the cues used by African elephants for long-distance navigation are not yet understood, smell may well play a part. Elephants are very choosy eaters, but until recently little was known about how they selected their food. One possibility was that they merely used their eyes and tried out the plants they found, but that would probably result in a lot of wasted time and energy, not least because their eyesight is actually not very good. The volatile chemicals produced by plants can be carried a long way, and they are very characteristic: Each plant or tree has its own particular odor signature. What is more, they can be detected even when they are not actually visible. New research suggests that smell is a crucial factor in guiding elephants — and probably other herbivores — to the best food resources. The researchers first established what kinds of plant the elephants preferred either to eat or avoid when foraging freely. They then set up a \"food station\" experiment, in which they gave elephants a series of choices based only on smell. The experiment showed that elephants may well use smell to identify patches of trees that are good to eat, and secondly to assess the quality of the trees within each patch. Free-ranging elephants presumably also use this information to locate their preferred food.",
+      "questions": [
+        {
+          "num": 46,
+          "stem": "They sometimes travel more than sixty miles to find food or water, and are very good at working out where other elephants are—even when they are out of sight."
+        },
+        {
+          "num": 47,
+          "stem": "The researchers are convinced that the elephants always know precisely where they are in relation to all the resources they need, and can therefore take shortcuts, as well as following familiar routes."
+        },
+        {
+          "num": 48,
+          "stem": "One possibility was that they merely used their eyes and tried out the plants they found, but that would probably result in a lot of wasted time and energy, not least because their eyesight is actually not very good."
+        },
+        {
+          "num": 49,
+          "stem": "The volatile chemicals produced by plants can be carried a long way, and they are very characteristic: Each plant or tree has its own particular odor signature."
+        },
+        {
+          "num": 50,
+          "stem": "The experiment showed that elephants may well use smell to identify patches of trees that are good to eat, and secondly to assess the quality of the trees within each patch."
+        }
+      ]
+    },
+    {
+      "kind": "writing_a",
+      "title": "写作 A（小作文）",
+      "prompt": "Read the following email from a student. Write a reply.\n\nDear Li Ming,\n\nI've got a class assignment to make an oral report on an ancient Chinese scientist. I am not sure how to prepare for it. Could you give me some advice? Thanks for your help.\n\nYours,\n\nPaul\n\nWrite your letter in no less than 100 words. Don't sign your own name at the end of the letter. Use \"Li Ming\" instead."
+    },
+    {
+      "kind": "writing_b",
+      "title": "写作 B（大作文）",
+      "prompt": "Write an essay of 160-200 words based on the pictures below. In your essay, you should 1) describe the picture briefly, 2) interpret the implied meaning, and 3) give your comments.\n\n两张图：图一背景信息：在市民健身区两个人在跑，两个人在散步，有一个男生说：“家门口新建的公园真不错。”图二为柱状图：标题为“某个城市公园数量”，横坐标是年份，分别是2020、2021、2022年，纵坐标分别是406、532、670。"
+    }
+  ],
+  "sourceUrl": "https://pastpapers.cn/paper/2024-1",
+  "pdfUrl": null
+}

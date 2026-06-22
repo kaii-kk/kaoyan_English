@@ -1,0 +1,54 @@
+@echo off
+cd /d "%~dp0"
+set PORT=8741
+
+echo ============================================
+echo   English Study Site - One-Click Start
+echo   Port: %PORT%
+echo ============================================
+echo.
+
+where node >nul 2>nul
+if errorlevel 1 goto :nonode
+
+if not exist "server\node_modules" (
+  echo [1/3] Installing server dependencies...
+  pushd server
+  call npm install --no-audit --no-fund
+  popd
+)
+if exist "server\node_modules" echo [1/3] Server dependencies ready
+
+if not exist "data\papers.json" (
+  echo [2/3] No paper data found. Running scraper, about 1 min...
+  if not exist "scraper\node_modules" (
+    pushd scraper
+    call npm install --no-audit --no-fund
+    popd
+  )
+  pushd scraper
+  call node scrape.mjs
+  popd
+)
+if exist "data\papers.json" echo [2/3] Paper data ready
+
+echo [3/3] Starting server...
+echo.
+echo   URL:      http://localhost:%PORT%
+echo   Config:   http://localhost:%PORT%/config.html
+echo   Close the popped-up server window to stop.
+echo.
+
+start "EnglishStudyServer" /D "%~dp0server" cmd /c node index.js
+ping -n 3 127.0.0.1 >nul
+start "" http://localhost:%PORT%
+
+echo Done. This window can be closed.
+ping -n 4 127.0.0.1 >nul
+exit /b
+
+:nonode
+echo [ERROR] Node.js not found. Install Node 18+ from https://nodejs.org
+echo.
+pause
+exit /b 1

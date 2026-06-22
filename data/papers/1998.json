@@ -1,0 +1,415 @@
+{
+  "sections": [
+    {
+      "kind": "cloze",
+      "title": "Use of English",
+      "passage": "Until recently most historians spoke very critically of the Industrial Revolution. They __1__ that in the long run industrialization greatly raised the standard of living for the __2__ man. But they insisted that its __3__ results during the period from 1750 to 1850 were widespread poverty and misery for the __4__ of the English population. __5__ contrast, they saw in the preceding hundred years from 1650 to 1750, when England was still a __6__ agricultural country, a period of great abundance and prosperity.\n\nThis view, __7__, is generally thought to be wrong. Specialists __8__ history and economics, have __9__ two things: that the period from 1650 to 1750 was __10__ by great poverty, and that industrialization certainly did not worsen and may have actually improved the conditions for the majority of the populace.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "Reading Comprehension Part A",
+      "subtexts": [
+        {
+          "title": "Text 1",
+          "passage": "Few creations of big technology capture the imagination like giant dams. Perhaps it is humankind's long suffering at the mercy of flood and drought that makes the idea of forcing the waters to do our bidding so fascinating. But to be fascinated is also, sometimes, to be blind. Several giant dam projects threaten to do more harm than good.\n\nThe lesson from dams is that big is not always beautiful. It doesn't help that building a big, powerful dam has become a symbol of achievement for nations and people striving to assert themselves. Egypt's leadership in the Arab world was cemented by the Aswan High Dam. Turkey's bid for First World status includes the giant Ataturk Dam.\n\nBut big dams tend not to work as intended. The Aswan Dam, for example, stopped the Nile flooding but deprived Egypt of the fertile silt that floods left -- all in return for a giant reservoir of disease which is now so full of silt that it barely generates electricity.\n\nAnd yet, the myth of controlling the waters persists. This week, in the heart of civilized Europe, Slovaks and Hungarians stopped just short of sending in the troops in their contention over a dam on the Danube. The huge complex will probably have all the usual problems of big dams. But Slovakia is bidding for independence from the Czechs, and now needs a dam to prove itself.\n\nMeanwhile, in India, the World Bank has given the go-ahead to the even more wrong-headed Narmada Dam. And the bank has done this even though its advisors say the dam will cause hardship for the powerless and environmental destruction. The benefits are for the powerful, but they are far from guaranteed.\n\nProper, scientific study of the impacts of dams and of the cost and benefits of controlling water can help to resolve these conflicts. Hydroelectric power and flood control and irrigation are possible without building monster dams. But when you are dealing with myths, it is hard to be either proper, or scientific. It is time that the world learned the lessons of Aswan. You don't need a dam to be saved.",
+          "questions": [
+            {
+              "num": 11,
+              "stem": "The third sentence of Paragraph 1 implies that",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 12,
+              "stem": "In Paragraph 5, \"the powerless\" probably refers to",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 13,
+              "stem": "What is the myth concerning giant dams?",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 14,
+              "stem": "What the author tries to suggest may best be interpreted as",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "title": "Text 2",
+          "passage": "Well, no gain without pain, they say. But what about pain without gain? Everywhere you go in America, you hear tales of corporate revival. What is harder to establish is whether the productivity revolution that businessmen assume they are presiding over is for real.\n\nThe official statistics are mildly discouraging. They show that, if you lump manufacturing and services together, productivity has grown on average by 1.2% since 1987. That is somewhat faster than the average during the previous decade. And since 1991, productivity has increased by about 2% a year, which is more than twice the 1978-87 average. The trouble is that part of the recent acceleration is due to the usual rebound that occurs at this point in a business cycle, and so is not conclusive evidence of a revival in the underlying trend. There is, as Robert Rubin, the treasury secretary, says, a \"disjunction\" between the mass of business anecdote that points to a leap in productivity and the picture reflected by the statistics.\n\nSome of this can be easily explained. New ways of organizing the workplace -- all that re-engineering and downsizing -- are only one contribution to the overall productivity of an economy, which is driven by many other factors such as joint investment in equipment and machinery, new technology, and investment in education and training. Moreover, most of the changes that companies make are intended to keep them profitable, and this need not always mean increasing productivity: switching to new markets or improving quality can matter just as much.\n\nTwo other explanations are more speculative. First, some of the business restructuring of recent years may have been ineptly done. Second, even if it was well done, it may have spread much less widely than people suppose.\n\nLeonard Schlesinger, a Harvard academic and former chief executive of Au Bong Pain, a rapidly growing chain of bakery cafes, says that much \"re-engineering\" has been crude. In many cases, he believes, the loss of revenue has been greater than the reductions in cost. His colleague, Michael Beer, says that far too many companies have applied re-engineering in a mechanistic fashion, chopping out costs without giving sufficient thought to long-term profitability. BBDO's Al Rosenshine is blunter. He dismisses a lot of the work of re-engineering consultants as mere rubbish -- \"the worst sort of ambulance chasing.\"",
+          "questions": [
+            {
+              "num": 15,
+              "stem": "According to the author, the American economic situation is",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 16,
+              "stem": "The official statistics on productivity growth",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 17,
+              "stem": "The author raises the question \"what about pain without gain?\" because",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 18,
+              "stem": "Which of the following statements is NOT mentioned in the passage?",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "title": "Text 3",
+          "passage": "Science has long had an uneasy relationship with other aspects of culture. Think of Gallileo's 17th-century trial for his rebelling belief before the Catholic Church or poet William Blake's harsh remarks against the mechanistic worldview of Isaac Newton. The schism between science and the humanities has, if anything, deepened in this century.\n\nUntil recently, the scientific community was so powerful that it could afford to ignore its critics -- but no longer. As funding for science has declined, scientists have attacked \"anti-science\" in several books, notably Higher Superstition, by Paul R. Gross, a biologist at the University of Virginia, and Norman Levitt, a mathematician at Rutgers University; and The Demon-Haunted World, by Carl Sagan of Cornell University.\n\nDefenders of science have also voiced their concerns at meetings such as \"The Flight from Science and Reason,\" held in New York City in 1995, and \"Science in the Age of (Mis) information,\" which assembled last June near Buffalo.\n\nAnti-science clearly means different things to different people. Gross and Levitt find fault primarily with sociologists, philosophers and other academics who have questioned science's objectivity. Sagan is more concerned with those who believe in ghosts, creationism and other phenomena that contradict the scientific worldview.\n\nA survey of news stories in 1996 reveals that the anti-science tag has been attached to many other groups as well, from authorities who advocated the elimination of the last remaining stocks of smallpox virus to Republicans who advocated decreased funding for basic research.\n\nFew would dispute that the term applies to the Unabomber, whose manifesto, published in 1995, scorns science and longs for return to a pre-technological utopia. But surely that does not mean environmentalists concerned about uncontrolled industrial growth are anti-science, as an essay in US News & World Report last May seemed to suggest.\n\nThe environmentalists, inevitably, respond to such critics. The true enemies of science, argues Paul Ehrlich of Stanford University, a pioneer of environmental studies, are those who question the evidence supporting global warming, the depletion of the ozone layer and other consequences of industrial growth.\n\nIndeed, some observers fear that the anti-science epithet is in danger of becoming meaningless. \"The term 'anti-science' can lump together too many, quite different things,\" notes Harvard University philosopher Gerald Holton in his 1993 work Science and Anti-Science. \"They have in common only one thing that they tend to annoy or threaten those who regard themselves as more enlightened.\"",
+          "questions": [
+            {
+              "num": 19,
+              "stem": "The word \"schism\" (Line 3, Paragraph 1) in the context probably means",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 20,
+              "stem": "Paragraphs 2 and 3 are written to",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 21,
+              "stem": "Which of the following is true according to the passage?",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 22,
+              "stem": "The author's attitude toward the issue of \"science vs. anti-science\" is",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "title": "Text 4",
+          "passage": "Emerging from the 1980 census is the picture of a nation developing more and more regional competition, as population growth in the Northeast and Midwest reaches a near standstill.\n\nThis development -- and its strong implications for US politics and economy in years ahead -- has enthroned the South as America's most densely populated region for the first time in the history of the nation's head counting.\n\nAltogether, the US population rose in the 1970s by 23.2 million people -- numerically the third-largest growth ever recorded in a single decade. Even so, that gain adds up to only 11.4 percent, lowest in American annual records except for the Depression years.\n\nAmericans have been migrating south and west in larger numbers since World War II, and the pattern still prevails.\n\nThree sun-belt states -- Florida, Texas and California -- together had nearly 10 million more people in 1980 than a decade earlier. Among large cities, San Diego moved from 14th to 8th and San Antonio from 15th to 10th -- with Cleveland and Washington. D. C., dropping out of the top 10.\n\nNot all that shift can be attributed to the movement out of the snow belt, census officials say. Nonstop waves of immigrants played a role, too -- and so did bigger crops of babies as yesterday's \"baby boom\" generation reached its child bearing years.\n\nMoreover, demographers see the continuing shift south and west as joined by a related but newer phenomenon: More and more, Americans apparently are looking not just for places with more jobs but with fewer people, too. Some instances\n\n•Regionally, the Rocky Mountain states reported the most rapid growth rate -- 37. 1 percent since 1970 in a vast area with only 5 percent of the US population.\n\n• Among states, Nevada and Arizona grew fastest of all: 63.5 and 53. 1 percent respectively. Except for Florida and Texas, the top 10 in rate of growth is composed of Western states with 7 .5 million people -- about 9 per square mile.\n\nThe flight from overcrowdedness affects the migration from snow belt to more bearable climates.\n\nNowhere do 1980 census statistics dramatize more the American search for spacious living than in the Far West. There, California added 3.7 million to its population in the 1970s, more than any other state.\n\nIn that decade, however, large numbers also migrated from California, mostly to other parts of the West. Often they chose -- and still are choosing -- somewhat colder climates such as Oregon, Idaho and Alaska in order to escape smog, crime and other plagues of urbanization in the Golden State.\n\nAs a result, California's growth rate dropped during the 1970s, to 18.5 percent -- little more than two thirds the 1960s' growth figure and considerably below that of other Western states.",
+          "questions": [
+            {
+              "num": 23,
+              "stem": "Discerned from the perplexing picture of population growth the 1980 census provided, America in 1970s --",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 24,
+              "stem": "The census distinguished itself from previous studies on population movement in that",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 25,
+              "stem": "We can see from the available statistics that",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 26,
+              "stem": "The word \"demographers\" (Line 1, Paragraph 7) most probably means",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "title": "Text 5",
+          "passage": "Scattered around the globe are more than 100 small regions of isolated volcanic activity known to geologists as hot spots. Unlike most of the world's volcanoes, they are not always found at the boundaries of the great drifting plates that make up the earth's surface; on the contrary, many of them lie deep in the interior of a plate. Most of the hot spots move only slowly, and in some cases the movement of the plates past them has left trails of dead volcanoes. The hot spots and their volcanic trails are milestones that mark the passage of the plates.\n\nThat the plates are moving is now beyond dispute. Africa and South America, for example, are moving away from each other as new material is injected into the sea floor between them. The complementary coastlines and certain geological features that seem to span the ocean are reminders of where the two continents were once joined. The relative motion of the plates carrying these continents has been constructed in detail, but the motion of one plate with respect to another cannot readily be translated into motion with respect to the earth's interior. It is not possible to determine whether both continents are moving in opposite directions or whether one continent is stationary and the other is drifting away from it. Hot spots, anchored in the deeper layers of the earth, provide the measuring instruments needed to resolve the question. From an analysis of the hot-spot population it appears that the African plate is stationary and that it has not moved during the past 30 million years.\n\nThe significance of hot spots is not confined to their role as a frame of reference. It now appears that they also have an important influence on the geophysical processes that propel the plates across the globe. When a continental plate come to rest over a hot spot, the material rising from deeper layers creates a broad dome. As the dome grows, it develops deep fissures (cracks); in at least a few cases the continent may break entirely along some of these fissures, so that the hot spot initiates the formation of a new ocean. Thus just as earlier theories have explained the mobility of the continents, so hot spots may explain their mutability (inconstancy).",
+          "questions": [
+            {
+              "num": 27,
+              "stem": "The author believes that",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 28,
+              "stem": "That Africa and South America were once joined can be deduced from the fact that",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 29,
+              "stem": "The hot spot theory may prove useful in explaining",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 30,
+              "stem": "The passage is mainly about",
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "translation",
+      "title": "Part B Translation",
+      "passage": "They were, by far, the largest and most distant objects that scientists had ever detected: a strip of enormous cosmic clouds some 15 billion light-years from earth. (31) But even more important, it was the farthest that scientists had been able to look into the past, for what they were seeing were the patterns and structures that existed 15 billion years ago. That was just about the moment that the universe was born. What the researchers found was at once both amazing and expected: the US National Aeronautics and Space Administration's Cosmic Background Explorer satellite -- Cobe -- had discovered landmark evidence that the universe did in fact begin with the primeval explosion that has become known as the Big Bang (the theory that the universe originated in an explosion from a single mass of energy).\n\n(32) The existence of the giant clouds was virtually required for the Big Bang, first put forward in the 1920s, to maintain its reign as the dominant explanation of the cosmos. According to the theory, the universe burst into being as a submicroscopic, unimaginably dense knot of pure energy that flew outward in all directions, emitting radiation as it went, condensing into particles and then into atoms of gas. Over billions of years, the gas was compressed by gravity into galaxies, stars, plants and eventually, even humans.\n\nCobe is designed to see just the biggest structures, but astronomers would like to see much smaller hot spots as well, the seeds of local objects like clusters and superclusters of galaxies. They shouldn't have long to wait. (33) Astrophysicists working with ground-based detectors at the South Pole and balloon-borne instruments are closing in on such structures, and may report their findings soon.\n\n(34) If the small hot spots look as expected, that will be a triumph for yet another scientific idea, a refinement of the Big Bang called the inflationary universe theory. Inflation says that very early on, the universe expanded in size by more than a trillion trillion trillion trillion fold in much less than a second, propelled by a sort of antigravity. (35) Odd though it sounds, cosmic inflation is a scientifically plausible consequence of some respected ideas in elementary particle physics, and many astrophysicists have been convinced for the better part of a decade that it is true.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "But even more important, it was the farthest that scientists had been able to look into the past, for what they were seeing were the patterns and structures that existed 15 billion years ago."
+        },
+        {
+          "num": 32,
+          "stem": "The existence of the giant clouds was virtually required for the Big Bang, first put forward in the 1920s, to maintain its reign as the dominant explanation of the cosmos."
+        },
+        {
+          "num": 33,
+          "stem": "Astrophysicists working with ground-based detectors at the South Pole and balloon-borne instruments are closing in on such structures, and may report their findings soon."
+        },
+        {
+          "num": 34,
+          "stem": "If the small hot spots look as expected, that will be a triumph for yet another scientific idea, a refinement of the Big Bang called the inflationary universe theory."
+        },
+        {
+          "num": 35,
+          "stem": "Odd though it sounds, cosmic inflation is a scientifically plausible consequence of some respected ideas in elementary particle physics, and many astrophysicists have been convinced for the better part of a decade that it is true."
+        }
+      ]
+    },
+    {
+      "kind": "writing_a",
+      "title": "Section III Writing",
+      "prompt": "A. Study the following cartoon carefully and write an essay in no less than 150 words.\nB. Your essay must be written clearly on the ANSWER SHEET 2. (15 points)\nC. Your essay should meet the requirements below:\n1. Write out the messages conveyed by the cartoon.\n2. Give your comments.\n\n(Cartoon titled \"如此承诺\" / \"Such Promises\" depicting promises made by various businesses/industries that are not kept.)"
+    }
+  ],
+  "id": "1998",
+  "year": 1998,
+  "examType": "unified",
+  "title": "1998年考研英语（统考）",
+  "sourceUrl": "https://pastpapers.cn/paper/1998",
+  "pdfUrl": null
+}

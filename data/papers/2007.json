@@ -1,0 +1,601 @@
+{
+  "id": "2007-1",
+  "year": 2007,
+  "examType": "english1",
+  "title": "2007年考研英语一",
+  "sections": [
+    {
+      "kind": "cloze",
+      "title": "完形填空",
+      "passage": "By 1830 the former Spanish and Portuguese colonies had become independent nations. The roughly 20 million __1__ of these nations looked __2__ to the future. Born in the crisis of the old regime and Iberian colonialism, many of the leaders of independence __3__ the ideals of representative government, careers __4__ to talent, freedom of commerce and trade, the __5__ to private property, and a belief in the individual as the basis of society. __6__ there was a belief that the new nations should be sovereign and independent states, large enough to be economically viable and integrated by a __7__ set of laws.\n\nOn the issue of __8__ of religion and the position of the Church, __9__ there was less agreement __10__ the leadership. Roman Catholicism had been the state religion and the only one __11__ by the Spanish crown. __12__ most leaders sought to maintain Catholicism __13__ the official religion of the new states, some sought to end the __14__ of other faiths. The defense of the Church became a rallying __15__ for the conservative forces.\n\nThe ideals of the early leaders of independence were often egalitarian, valuing equality of everything. Bolivar had received aid from Haiti and had __16__ in return to abolish slavery in the areas he liberated. By 1854 slavery had been abolished everywhere except Spain's __17__ colonies. Early promises to end Indian tribute and taxes on people of mixed origin came much __18__ because the new nations still needed the revenue such policies __19__. Egalitarian sentiments were often tempered by fears that the mass of the population was __20__ self-rule and democracy.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "A. natives",
+            "B. inhabitants",
+            "C. peoples",
+            "D. individuals"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "A. confusedly",
+            "B. cheerfully",
+            "C. worriedly",
+            "D. hopefully"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "A. shared",
+            "B. forgot",
+            "C. attained",
+            "D. rejected"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "A. related",
+            "B. close",
+            "C. open",
+            "D. devoted"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "A. access",
+            "B. succession",
+            "C. right",
+            "D. return"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "A. Presumably",
+            "B. Incidentally",
+            "C. Obviously",
+            "D. Generally"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "A. unique",
+            "B. common",
+            "C. particular",
+            "D. typical"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "A. freedom",
+            "B. origin",
+            "C. impact",
+            "D. reform"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "A. therefore",
+            "B. however",
+            "C. indeed",
+            "D. moreover"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "A. with",
+            "B. about",
+            "C. among",
+            "D. by"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "A. allowed",
+            "B. preached",
+            "C. granted",
+            "D. funded"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "A. Since",
+            "B. If",
+            "C. Unless",
+            "D. While"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 13,
+          "stem": "",
+          "options": [
+            "A. as",
+            "B. for",
+            "C. under",
+            "D. against"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 14,
+          "stem": "",
+          "options": [
+            "A. spread",
+            "B. interference",
+            "C. exclusion",
+            "D. influence"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 15,
+          "stem": "",
+          "options": [
+            "A. support",
+            "B. cry",
+            "C. plea",
+            "D. wish"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 16,
+          "stem": "",
+          "options": [
+            "A. urged",
+            "B. intended",
+            "C. expected",
+            "D. promised"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 17,
+          "stem": "",
+          "options": [
+            "A. controlling",
+            "B. former",
+            "C. remaining",
+            "D. original"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "A. slower",
+            "B. faster",
+            "C. easier",
+            "D. tougher"
+          ],
+          "answer": "A"
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "A. created",
+            "B. produced",
+            "C. contributed",
+            "D. preferred"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "A. puzzled by",
+            "B. hostile to",
+            "C. pessimistic about",
+            "D. unprepared for"
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "阅读理解 Part A",
+      "subtexts": [
+        {
+          "title": "Text 1",
+          "passage": "If you were to examine the birth certificates of every soccer player in 2006's World Cup tournament, you would most likely find a noteworthy quirk: elite soccer players are more likely to have been born in the earlier months of the year than in the later months. If you then examined the European national youth teams that feed the World Cup and professional ranks, you would find this strange phenomenon to be even more pronounced.\n\nWhat might account for this strange phenomenon? Here are a few guesses: a) certain astrological signs confer superior soccer skills; b) winter-born babies tend to have higher oxygen capacity, which increases soccer stamina; c) soccer-mad parents are more likely to conceive children in springtime, at the annual peak of soccer mania; d) none of the above.\n\nAnders Ericsson, a 58-year-old psychology professor at Florida State University, says he believes strongly in \"none of the above.\" Ericsson grew up in Sweden, and studied nuclear engineering until he realized he would have more opportunity to conduct his own research if he switched to psychology. His first experiment, nearly 30 years ago, involved memory: training a person to hear and then repeat a random series of numbers. \"With the first subject, after about 20 hours of training, his digit span had risen from 7 to 20,\" Ericsson recalls. \"He kept improving, and after about 200 hours of training he had risen to over 80 numbers.\"\n\nThis success, coupled with later research showing that memory itself is not genetically determined, led Ericsson to conclude that the act of memorizing is more of a cognitive exercise than an intuitive one. In other words, whatever inborn differences two people may exhibit in their abilities to memorize, those differences are swamped by how well each person \"encodes\" the information. And the best way to learn how to encode information meaningfully, Ericsson determined, was a process known as deliberate practice. Deliberate practice entails more than simply repeating a task. Rather, it involves setting specific goals, obtaining immediate feedback and concentrating as much on technique as on outcome.\n\nEricsson and his colleagues have thus taken to studying expert performers in a wide range of pursuits, including soccer. They gather all the data they can, not just performance statistics and biographical details but also the results of their own laboratory experiments with high achievers. Their work makes a rather startling assertion: the trait we commonly call talent is highly overrated. Or, put another way, expert performers – whether in memory or surgery, ballet or computer programming– are nearly always made, not born.",
+          "questions": [
+            {
+              "num": 21,
+              "stem": "The birthday phenomenon found among soccer players is mentioned to",
+              "options": [
+                "A. stress the importance of professional training.",
+                "B. spotlight the soccer superstars in the World Cup.",
+                "C. introduce the topic of what makes expert performance.",
+                "D. explain why some soccer teams play better than others."
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 22,
+              "stem": "The word \"mania\" (Line 4, Paragraph 2) most probably means",
+              "options": [
+                "A. fun.",
+                "B. craze.",
+                "C. hysteria.",
+                "D. excitement."
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 23,
+              "stem": "According to Ericsson, good memory",
+              "options": [
+                "A. depends on meaningful processing of information.",
+                "B. results from intuitive rather than cognitive exercises.",
+                "C. is determined by genetic rather than psychological factors.",
+                "D. requires immediate feedback and a high degree of concentration."
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 24,
+              "stem": "Ericsson and his colleagues believe that",
+              "options": [
+                "A. talent is a dominating factor for professional success.",
+                "B. biographical data provide the key to excellent performance.",
+                "C. the role of talent tends to be overlooked.",
+                "D. high achievers owe their success mostly to nurture."
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 25,
+              "stem": "Which of the following proverbs is closest to the message the text tries to convey?",
+              "options": [
+                "A. \"Faith will move mountains.\"",
+                "B. \"One reaps what one sows.\"",
+                "C. \"Practice makes perfect.\"",
+                "D. \"Like father, like son.\""
+              ],
+              "answer": "C"
+            }
+          ]
+        },
+        {
+          "title": "Text 2",
+          "passage": "For the past several years, the Sunday newspaper supplement Parade has featured a column called \"Ask Marilyn.\" People are invited to query Marilyn vos Savant, who at age 10 had tested at a mental level of someone about 23 years old; that gave her an IQ of 228 – the highest score ever recorded. IQ tests ask you to complete verbal and visual analogies, to envision paper after it has been folded and cut, and to deduce numerical sequences, among other similar tasks. So it is a bit confusing when vos Savant fields such queries from the average Joe (whose IQ is 100) as, What's the difference between love and fondness? Or what is the nature of luck and coincidence? It's not obvious how the capacity to visualize objects and to figure out numerical patterns suits one to answer questions that have eluded some of the best poets and philosophers.\n\nClearly, intelligence encompasses more than a score on a test. Just what does it mean to be smart? How much of intelligence can be specified, and how much can we learn about it from neurology, genetics, computer science and other fields?\n\nThe defining term of intelligence in humans still seems to be the IQ score, even though IQ tests are not given as often as they used to be. The test comes primarily in two forms: the Stanford-Binet Intelligence Scale and the Wechsler Intelligence Scales (both come in adult and children's version). Generally costing several hundred dollars, they are usually given only by psychologists, although variations of them populate bookstores and the World Wide Web. Superhigh scores like vos Savant's are no longer possible, because scoring is now based on a statistical population distribution among age peers, rather than simply dividing the mental age by the chronological age and multiplying by 100. Other standardized tests, such as the Scholastic Assessment Test (SAT) and the Graduate Record Exam (GRE), capture the main aspects of IQ tests.\n\nSuch standardized tests may not assess all the important elements necessary to succeed in school and in life, argues Robert J. Sternberg. In his article \"How Intelligent Is Intelligence Testing?\", Sternberg notes that traditional tests best assess analytical and verbal skills but fail to measure creativity and practical knowledge, components also critical to problem solving and life success. Moreover, IQ tests do not necessarily predict so well once populations or situations change. Research has found that IQ predicted leadership skills when the tests were given under low-stress conditions, but under high-stress conditions, IQ was negatively correlated with leadership – that is, it predicted the opposite. Anyone who has toiled through SAT will testify that test-taking skill also matters, whether it's knowing when to guess or what questions to skip.",
+          "questions": [
+            {
+              "num": 26,
+              "stem": "Which of the following may be required in an intelligence test?",
+              "options": [
+                "A. Answering philosophical questions.",
+                "B. Folding or cutting paper into different shapes.",
+                "C. Telling the differences between certain concepts.",
+                "D. Choosing words or graphs similar to the given ones."
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 27,
+              "stem": "What can be inferred about intelligence testing from Paragraph 3?",
+              "options": [
+                "A. People no longer use IQ scores as an indicator of intelligence.",
+                "B. More versions of IQ tests are now available on the Internet.",
+                "C. The test contents and formats for adults and children may be different.",
+                "D. Scientists have defined the important elements of human intelligence."
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 28,
+              "stem": "People nowadays can no longer achieve IQ scores as high as vos Savant's because",
+              "options": [
+                "A. the scores are obtained through different computational procedures.",
+                "B. creativity rather than analytical skills is emphasized now.",
+                "C. vos Savant's case is an extreme one that will not repeat.",
+                "D. the defining characteristic of IQ tests has changed."
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 29,
+              "stem": "We can conclude from the last paragraph that",
+              "options": [
+                "A. test scores may not be reliable indicators of one's ability.",
+                "B. IQ scores and SAT results are highly correlated.",
+                "C. testing involves a lot of guesswork.",
+                "D. traditional tests are out of date."
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 30,
+              "stem": "What is the author's attitude towards IQ tests?",
+              "options": [
+                "A. Supportive.",
+                "B. Skeptical.",
+                "C. Impartial.",
+                "D. Biased."
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "title": "Text 3",
+          "passage": "During the past generation, the American middle-class family that once could count on hard work and fair play to keep itself financially secure has been transformed by economic risk and new realities. Now a pink slip, a bad diagnosis, or a disappearing spouse can reduce a family from solidly middle class to newly poor in a few months.\n\nIn just one generation, millions of mothers have gone to work, transforming basic family economics. Scholars, policymakers, and critics of all stripes have debated the social implications of these changes, but few have looked at the side effect: family risk has risen as well. Today's families have budgeted to the limits of their new two-paycheck status. As a result, they have lost the parachute they once had in times of financial setback – a back-up earner (usually Mom) who could go into the workforce if the primary earner got laid off or fell sick. This \"added-worker effect\" could support the safety net offered by unemployment insurance or disability insurance to help families weather bad times. But today, a disruption to family fortunes can no longer be made up with extra income from an otherwise-stay-at-home partner.\n\nDuring the same period, families have been asked to absorb much more risk in their retirement income. Steelworkers, airline employees, and now those in the auto industry are joining millions of families who must worry about interest rates, stock market fluctuation, and the harsh reality that they may outlive their retirement money. For much of the past year, President Bush campaigned to move Social Security to a savings-account model, with retirees trading much or all of their guaranteed payments for payments depending on investment returns. For younger families, the picture is not any better. Both the absolute cost of healthcare and the share of it borne by families have risen – and newly fashionable health-savings plans are spreading from legislative halls to Wal-Mart workers, with much higher deductibles and a large new dose of investment risk for families' future healthcare. Even demographics are working against the middle class family, as the odds of having a weak elderly parent– and all the attendant need for physical and financial assistance – have jumped eightfold in just one generation.\n\nFrom the middle-class family perspective, much of this, understandably, looks far less like an opportunity to exercise more financial responsibility, and a good deal more like a frightening acceleration of the wholesale shift of financial risk onto their already overburdened shoulders. The financial fallout has begun, and the political fallout may not be far behind.",
+          "questions": [
+            {
+              "num": 31,
+              "stem": "Today's double-income families are at greater financial risk in that",
+              "options": [
+                "A. the safety net they used to enjoy has disappeared.",
+                "B. their chances of being laid off have greatly increased.",
+                "C. they are more vulnerable to changes in family economics.",
+                "D. they are deprived of unemployment or disability insurance."
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 32,
+              "stem": "As a result of President Bush's reform, retired people may have",
+              "options": [
+                "A. a higher sense of security.",
+                "B. less secured payments.",
+                "C. less chance to invest.",
+                "D. a guaranteed future."
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 33,
+              "stem": "According to the author, health-savings plans will",
+              "options": [
+                "A. help reduce the cost of healthcare.",
+                "B. popularize among the middle class.",
+                "C. compensate for the reduced pensions.",
+                "D. increase the families' investment risk."
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 34,
+              "stem": "It can be inferred from the last paragraph that",
+              "options": [
+                "A. financial risks tend to outweigh political risks.",
+                "B. the middle class may face greater political challenges.",
+                "C. financial problems may bring about political problems.",
+                "D. financial responsibility is an indicator of political status."
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 35,
+              "stem": "Which of the following is the best title for this text?",
+              "options": [
+                "A. The Middle Class on the Alert",
+                "B. The Middle Class on the Cliff",
+                "C. The Middle Class in Conflict",
+                "D. The Middle Class in Ruins"
+              ],
+              "answer": "B"
+            }
+          ]
+        },
+        {
+          "title": "Text 4",
+          "passage": "It never rains but it pours. Just as bosses and boards have finally sorted out their worst accounting and compliance troubles, and improved their feeble corporation governance, a new problem threatens to earn them – especially in America – the sort of nasty headlines that inevitably lead to heads rolling in the executive suite: data insecurity. Left, until now, to odd, low-level IT staff to put right, and seen as a concern only of data-rich industries such as banking, telecoms and air travel, information protection is now high on the boss's agenda in businesses of every variety.\n\nSeveral massive leakages of customer and employee data this year – from organizations as diverse as Time Warner, the American defense contractor Science Applications International Corp and even the University of California, Berkeley – have left managers hurriedly peering into their intricate IT systems and business processes in search of potential vulnerabilities.\n\n\"Data is becoming an asset which needs to be guarded as much as any other asset,\" says Haim Mendelson of Stanford University's business school. \"The ability to guard customer data is the key to market value, which the board is responsible for on behalf of shareholders\". Indeed, just as there is the concept of Generally Accepted Accounting Principles (GAAP), perhaps it is time for GASP, Generally Accepted Security Practices, suggested Eli Noam of New York's Columbia Business School. \"Setting the proper investment level for security, redundancy, and recovery is a management issue, not a technical one,\" he says.\n\nThe mystery is that this should come as a surprise to any boss. Surely it should be obvious to the dimmest executive that trust, that most valuable of economic assets, is easily destroyed and hugely expensive to restore – and that few things are more likely to destroy trust than a company letting sensitive personal data get into the wrong hands.\n\nThe current state of affairs may have been encouraged – though not justified – by the lack of legal penalty (in America, but not Europe) for data leakage. Until California recently passed a law, American firms did not have to tell anyone, even the victim, when data went astray. That may change fast: lots of proposed data-security legislation is now doing the rounds in Washington, D.C. Meanwhile, the theft of information about some 40 million credit-card accounts in America, disclosed on June 17th, overshadowed a hugely important decision a day earlier by America's Federal Trade Commission (FTC) that puts corporate America on notice that regulators will act if firms fail to provide adequate data security.",
+          "questions": [
+            {
+              "num": 36,
+              "stem": "The statement \"It never rains but it pours\" is used to introduce",
+              "options": [
+                "A. the fierce business competition.",
+                "B. the feeble boss-board relations.",
+                "C. the threat from news reports.",
+                "D. the severity of data leakage."
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 37,
+              "stem": "According to Paragraph 2, some organizations check their systems to find out",
+              "options": [
+                "A. whether there is any weak point.",
+                "B. what sort of data has been stolen.",
+                "C. who is responsible for the leakage.",
+                "D. how the potential spies can be located."
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 38,
+              "stem": "In bringing up the concept of GASP the author is making the point that",
+              "options": [
+                "A. shareholders' interests should be properly attended to.",
+                "B. information protection should be given due attention.",
+                "C. businesses should enhance their level of accounting security.",
+                "D. the market value of customer data should be emphasized."
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 39,
+              "stem": "According to Paragraph 4, what puzzles the author is that some bosses fail to",
+              "options": [
+                "A. see the link between trust and data protection.",
+                "B. perceive the sensitivity of personal data.",
+                "C. realize the high cost of data restoration.",
+                "D. appreciate the economic value of trust."
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 40,
+              "stem": "It can be inferred from Paragraph 5 that",
+              "options": [
+                "A. data leakage is more severe in Europe.",
+                "B. FTC's decision is essential to data security.",
+                "C. California takes the lead in security legislation.",
+                "D. legal penalty is a major solution to data leakage."
+              ],
+              "answer": "D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "newtype",
+      "title": "新题型",
+      "passage": "A. Set a Good Example for Your Kids\nB. Build Your Kids' WorkSkills\nC. Place Time Limits on Leisure Activities\nD. Talk about the Future on a Regular Basis\nE. Help Kids Develop Coping Strategies\nF. Help Your Kids Figure Out Who TheyAre\nG. Build Your Kids' Sense of Responsibility\n\nHow Can a Parent Help?\n\nMothers and fathers can do a lot to ensure a safe landing in early adulthood for their kids. Even if a job's starting salary seems too small to satisfy an emerging adult's need for rapid content, the transition from school to work can be less of a setback if the start-up adult is ready for the move. Here are a few measures, drawn from my book Ready or Not, Here Life Comes, that parents can take to prevent what I call \"work-life unreadiness\":\n\n1. You can start this process when they are 11 or 12. Periodically review their emerging strengths and weaknesses with them and work together on any shortcomings, like difficulty in communicating well or collaborating. Also, identify the kinds of interests they keep coming back to, as these offer clues to the careers that will fit them best.\n\n2. Kids need a range of authentic role models – as opposed to members of their clique, pop stars and vaunted athletes. Have regular dinner-table discussions about people the family knows and how they got where they are. Discuss the joys and downsides of your own career and encourage your kids to form some ideas about their own future. When asked what they want to do, they should be discouraged from saying \"I have no idea.\" They can change their minds 200 times, but having only a foggy view of the future is of little good.\n\n3. Teachers are responsible for teaching kids how to learn; parents should be responsible for teaching them how to work. Assign responsibilities around the house and make sure homework deadlines are met. Encourage teenagers to take a part-time job. Kids need plenty of practice delaying gratification and deploying effective organizational skills, such as managing time and setting priorities.\n\n4. Playing video games encourages immediate content. And hours of watching TV shows with canned laughter only teaches kids to process information in a passive way. At the same time, listening through earphones to the same monotonous beats for long stretches encourages kids to stay inside their bubble instead of pursuing other endeavors. All these activities can prevent the growth of important communication and thinking skills and make it difficult for kids to develop the kind of sustained concentration they will need for most jobs.\n\n5. They should know how to deal with setbacks, stresses and feelings of inadequacy. They should also learn how to solve problems and resolve conflicts, ways to brainstorm and think critically. Discussions at home can help kids practice doing these things and help them apply these skills to everyday life situations.\n\nWhat about the son or daughter who is grown but seems to be struggling and wandering aimlessly through early adulthood? Parents still have a major role to play, but now it is more delicate. They have to be careful not to come across as disappointed in their child. They should exhibit strong interest and respect for whatever currently interests their fledging adult (as naive or ill conceived as it may seem) while becoming a partner in exploring options for the future. Most of all, these new adults must feel that they are respected and supported by a family that appreciates them.",
+      "questions": [
+        {
+          "num": 41,
+          "stem": "Choose a heading from the list A-G that best fits the meaning of the first numbered part (paragraph beginning with 'You can start this process...')",
+          "options": [
+            "A. Set a Good Example for Your Kids",
+            "B. Build Your Kids' WorkSkills",
+            "C. Place Time Limits on Leisure Activities",
+            "D. Talk about the Future on a Regular Basis",
+            "E. Help Kids Develop Coping Strategies",
+            "F. Help Your Kids Figure Out Who TheyAre",
+            "G. Build Your Kids' Sense of Responsibility"
+          ],
+          "answer": "F"
+        },
+        {
+          "num": 42,
+          "stem": "Choose a heading from the list A-G that best fits the meaning of the second numbered part (paragraph beginning with 'Kids need a range of authentic role models...')",
+          "options": [
+            "A. Set a Good Example for Your Kids",
+            "B. Build Your Kids' WorkSkills",
+            "C. Place Time Limits on Leisure Activities",
+            "D. Talk about the Future on a Regular Basis",
+            "E. Help Kids Develop Coping Strategies",
+            "F. Help Your Kids Figure Out Who TheyAre",
+            "G. Build Your Kids' Sense of Responsibility"
+          ],
+          "answer": "D"
+        },
+        {
+          "num": 43,
+          "stem": "Choose a heading from the list A-G that best fits the meaning of the third numbered part (paragraph beginning with 'Teachers are responsible...')",
+          "options": [
+            "A. Set a Good Example for Your Kids",
+            "B. Build Your Kids' WorkSkills",
+            "C. Place Time Limits on Leisure Activities",
+            "D. Talk about the Future on a Regular Basis",
+            "E. Help Kids Develop Coping Strategies",
+            "F. Help Your Kids Figure Out Who TheyAre",
+            "G. Build Your Kids' Sense of Responsibility"
+          ],
+          "answer": "B"
+        },
+        {
+          "num": 44,
+          "stem": "Choose a heading from the list A-G that best fits the meaning of the fourth numbered part (paragraph beginning with 'Playing video games...')",
+          "options": [
+            "A. Set a Good Example for Your Kids",
+            "B. Build Your Kids' WorkSkills",
+            "C. Place Time Limits on Leisure Activities",
+            "D. Talk about the Future on a Regular Basis",
+            "E. Help Kids Develop Coping Strategies",
+            "F. Help Your Kids Figure Out Who TheyAre",
+            "G. Build Your Kids' Sense of Responsibility"
+          ],
+          "answer": "C"
+        },
+        {
+          "num": 45,
+          "stem": "Choose a heading from the list A-G that best fits the meaning of the fifth numbered part (paragraph beginning with 'They should know how to deal with setbacks...')",
+          "options": [
+            "A. Set a Good Example for Your Kids",
+            "B. Build Your Kids' WorkSkills",
+            "C. Place Time Limits on Leisure Activities",
+            "D. Talk about the Future on a Regular Basis",
+            "E. Help Kids Develop Coping Strategies",
+            "F. Help Your Kids Figure Out Who TheyAre",
+            "G. Build Your Kids' Sense of Responsibility"
+          ],
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "kind": "translation",
+      "title": "翻译",
+      "passage": "The study of law has been recognized for centuries as a basic intellectual discipline in European universities. However, only in recent years has it become a feature of undergraduate programs in Canadian universities. (46) Traditionally, legal learning has been viewed in such institutions as the special preserve of lawyers, rather than a necessary part of the intellectual equipment of an educated person. Happily, the older and more continental view of legal education is establishing itself in a number of Canadian universities and some have even begun to offer undergraduate degrees in law.\n\nIf the study of law is beginning to establish itself as part and parcel of a general education, its aims and methods should appeal directly to journalism educators. Law is a discipline which encourages responsible judgment. On the one hand, it provides opportunities to analyze such ideas as justice, democracy and freedom. (47) On the other, it links these concepts to everyday realities in a manner which is parallel to the links journalists forge on a daily basis as they cover and comment on the news. For example, notions of evidence and fact, of basic rights and public interest are at work in the process of journalistic judgment and production just as in courts of law. Sharpening judgment by absorbing and reflecting on law is a desirable component of a journalist's intellectual preparation for his or her career.\n\n(48) But the idea that the journalist must understand the law more profoundly than an ordinary citizen rests on an understanding of the established conventions and special responsibilities of the news media. Politics or, more broadly, the functioning of the state, is a major subject for journalists. The better informed they are about the way the state works, the better their reporting will be. (49) In fact, it is difficult to see how journalists who do not have a clear grasp of the basic features of the Canadian Constitution can do a competent job on political stories.\n\nFurthermore, the legal system and the events which occur within it are primary subjects for journalists. While the quality of legal journalism varies greatly, there is an undue reliance amongst many journalists on interpretations supplied to them by lawyers. (50) While comment and reaction from lawyers may enhance stories, it is preferable for journalists to rely on their own notions of significance and make their own judgments. These can only come from a well-grounded understanding of the legal system.",
+      "questions": [
+        {
+          "num": 46,
+          "stem": "Traditionally, legal learning has been viewed in such institutions as the special preserve of lawyers, rather than a necessary part of the intellectual equipment of an educated person."
+        },
+        {
+          "num": 47,
+          "stem": "On the other, it links these concepts to everyday realities in a manner which is parallel to the links journalists forge on a daily basis as they cover and comment on the news."
+        },
+        {
+          "num": 48,
+          "stem": "But the idea that the journalist must understand the law more profoundly than an ordinary citizen rests on an understanding of the established conventions and special responsibilities of the news media."
+        },
+        {
+          "num": 49,
+          "stem": "In fact, it is difficult to see how journalists who do not have a clear grasp of the basic features of the Canadian Constitution can do a competent job on political stories."
+        },
+        {
+          "num": 50,
+          "stem": "While comment and reaction from lawyers may enhance stories, it is preferable for journalists to rely on their own notions of significance and make their own judgments."
+        }
+      ]
+    },
+    {
+      "kind": "writing_a",
+      "title": "写作 A（小作文）",
+      "prompt": "Write a letter to your university library, making suggestions for improving its service. You should write about 100 words on ANSWER SHEET 2. Do not sign your own name at the end of the letter. Use \"Li Ming\" instead. Do not write the address. (10 points)"
+    },
+    {
+      "kind": "writing_b",
+      "title": "写作 B（大作文）",
+      "prompt": "Write an essay of 160-200 words based on the following drawing. In your essay, you should 1) describe the drawing briefly, 2) explain its intended meaning, and then 3) support your view with an example/examples. You should write neatly on ANSWER SHEET 2. (20 points)"
+    }
+  ],
+  "sourceUrl": "https://pastpapers.cn/paper/2007",
+  "pdfUrl": null
+}

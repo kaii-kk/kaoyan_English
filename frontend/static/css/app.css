@@ -1,0 +1,184 @@
+:root { color-scheme: light dark; }
+
+/* ===== 全局深色模式背景升级 ===== */
+body.dark { background: #0c1222; color: #cbd5e1; }
+body.dark .bg-slate-50 { background: #0c1222; }
+body.dark nav { background: rgba(15, 23, 42, 0.9); border-color: #1e293b; }
+body.dark .bg-white { background: #162032; }
+body.dark .bg-slate-800 { background: #162032; }
+
+/* ===== 下拉选择框深色适配 ===== */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' fill='none' stroke='%2394a3b8' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 30px;
+}
+body.dark select {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  border-color: #334155;
+}
+body.dark select option {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+/* 防止 select 下拉列表在某些系统上白色背景 */
+@media (prefers-color-scheme: dark) {
+  select option { background: #1e293b; color: #e2e8f0; }
+}
+
+/* ===== input 深色适配 ===== */
+body.dark input:not([type="checkbox"]):not([type="radio"]) {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #334155;
+}
+body.dark input::placeholder { color: #64748b; }
+
+/* ===== textarea 深色适配 ===== */
+body.dark textarea {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #334155;
+}
+
+/* ===== API Key 已配置状态指示 ===== */
+.key-configured {
+  border-color: #22c55e !important;
+  box-shadow: 0 0 0 1px rgba(34,197,94,0.15);
+}
+.key-status-badge {
+  display: inline-block;
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #dcfce7;
+  color: #166534;
+}
+body.dark .key-status-badge {
+  background: #052e16;
+  color: #4ade80;
+}
+
+/* ===== 阅读理解划词/弹层 ===== */
+.prose-passage p { margin: 0.6em 0; text-indent: 2em; line-height: 1.9; }
+.selectable { user-select: text; cursor: text; }
+
+#word-popup {
+  position: absolute;
+  z-index: 50;
+  max-width: 340px;
+  display: none;
+  background: white;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.2);
+  padding: 12px 14px;
+  font-size: 14px;
+}
+body.dark #word-popup {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #475569;
+  box-shadow: 0 8px 24px rgba(0,0,0,.5);
+}
+#word-popup .w-head {
+  font-weight: 600;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+#word-popup .w-phonetic { font-size: 12px; color: #6366f1; font-style: italic; }
+#word-popup .w-pos { font-size: 12px; color: #64748b; }
+#word-popup .w-trs {
+  margin-top: 6px;
+  max-height: 200px;
+  overflow: auto;
+}
+#word-popup .w-trs div {
+  padding: 3px 0;
+  border-bottom: 1px dashed #e2e8f0;
+}
+body.dark #word-popup .w-trs div { border-color: #334155; }
+#word-popup .w-examples {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #64748b;
+  font-style: italic;
+}
+#word-popup .w-source { font-size: 10px; color: #94a3b8; margin-top: 6px; }
+#word-popup .w-actions { margin-top: 8px; display: flex; gap: 6px; }
+#word-popup .w-actions button {
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background: #f1f5f9;
+  cursor: pointer;
+}
+body.dark #word-popup .w-actions button {
+  background: #334155;
+  border-color: #475569;
+  color: #e2e8f0;
+}
+
+/* ===== 按钮 ===== */
+.btn { padding: 6px 14px; border-radius: 8px; font-size: 13px; cursor: pointer; border: 1px solid transparent; transition: all 0.15s; }
+.btn-primary { background: #2563eb; color: white; }
+.btn-primary:hover { background: #1d4ed8; }
+.btn-ghost { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+body.dark .btn-ghost { background: #1e293b; color: #cbd5e1; border-color: #475569; }
+body.dark .btn-ghost:hover { background: #334155; }
+
+/* ===== section 标签 ===== */
+.sec-btn, .st-btn {
+  transition: all 0.15s;
+}
+body.dark .sec-btn:not(.bg-blue-600),
+body.dark .st-btn:not(.bg-blue-600) {
+  background: #1e293b;
+  border-color: #334155;
+  color: #94a3b8;
+}
+body.dark .sec-btn:not(.bg-blue-600):hover,
+body.dark .st-btn:not(.bg-blue-600):hover {
+  background: #334155;
+  color: #e2e8f0;
+}
+
+/* ===== 卡片增强 ===== */
+body.dark .shadow-sm { box-shadow: 0 1px 3px rgba(0,0,0,.3); }
+
+/* ===== 首页卡片 ===== */
+body.dark a[class*="border-l-4"] {
+  background: #162032;
+  box-shadow: 0 1px 3px rgba(0,0,0,.3);
+}
+body.dark a[class*="border-l-4"]:hover {
+  background: #1e293b;
+}
+
+/* ===== Provider 网格按钮 ===== */
+#provider-grid button {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+#provider-grid button:hover {
+  transform: translateY(-1px);
+}
+body.dark #provider-grid button:hover {
+  background: #334155 !important;
+}
+
+/* ===== API Key 输入框图标按钮 ===== */
+#toggle-key, .ms-toggle {
+  transition: color 0.15s;
+}
+#toggle-key:hover, .ms-toggle:hover {
+  color: #3b82f6 !important;
+}

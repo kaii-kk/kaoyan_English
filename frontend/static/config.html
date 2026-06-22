@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LLM 配置</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+    if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark');
+  </script>
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body class="bg-slate-50 dark:bg-[#0c1222] text-slate-800 dark:text-slate-200 min-h-screen">
+  <nav class="sticky top-0 z-20 backdrop-blur bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-700/50">
+    <div class="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <a href="/" class="text-sm text-slate-500 hover:text-blue-500">&larr; 返回</a>
+        <span class="font-bold text-slate-800 dark:text-slate-100">LLM & 词典配置</span>
+      </div>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="/" class="hover:text-blue-500">真题</a>
+        <a href="/wordbook.html" class="hover:text-blue-500">生词本</a>
+        <a href="/log.html" class="hover:text-blue-500">学习日志</a>
+        <button id="theme-toggle" class="px-2 py-1 rounded border border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300">&#x1F313;</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-4xl mx-auto px-4 py-8 space-y-6">
+
+    <!-- 初次进入：未配置任何 Provider 的引导 -->
+    <section id="empty-state" class="bg-white dark:bg-[#162032] rounded-xl p-12 shadow-sm border border-slate-200 dark:border-slate-700/50 text-center hidden">
+      <div class="text-5xl mb-4">🔑</div>
+      <h2 class="font-bold text-lg mb-2 text-slate-900 dark:text-slate-100">配置大模型</h2>
+      <p class="text-sm text-slate-500 dark:text-slate-400 mb-5">选择 Provider 填写 API Key 后即可使用 AI 解析阅读和长难句</p>
+      <button id="empty-add-btn" class="btn btn-primary">选择 Provider</button>
+    </section>
+
+    <!-- 已配置的 Provider 卡片 -->
+    <section id="configured-providers" class="hidden">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="font-bold text-lg text-slate-900 dark:text-slate-100">当前配置</h2>
+        <button id="toggle-add" class="text-xs px-3 py-1.5 rounded-lg bg-blue-500 hover:bg-blue-600 text-white">+ 添加 / 切换</button>
+      </div>
+      <div id="configured-list" class="space-y-3"></div>
+    </section>
+
+    <!-- 添加 / 编辑 Provider 面板 -->
+    <section id="add-provider-panel" class="hidden bg-white dark:bg-[#162032] rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-700/50">
+      <div class="flex items-center justify-between mb-5">
+        <h2 class="font-bold text-lg text-slate-900 dark:text-slate-100" id="add-panel-title">添加 Provider</h2>
+        <button id="hide-add" class="text-sm text-slate-500 hover:text-slate-300">取消</button>
+      </div>
+
+      <div class="mb-5">
+        <div class="flex items-center justify-between mb-2">
+          <label class="block text-xs font-medium text-slate-600 dark:text-slate-300">可用 Provider</label>
+          <input id="provider-search" type="text" placeholder="搜索..." class="text-xs px-2 py-1 rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 w-32" />
+        </div>
+        <div id="provider-grid" class="grid grid-cols-[repeat(auto-fill,minmax(140px,1fr))] gap-2"></div>
+      </div>
+
+      <div class="space-y-4 pt-4 border-t border-slate-200 dark:border-slate-700/50">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Provider 名称</label>
+            <input id="llm-name" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-sm" placeholder="如 我的 DeepSeek" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Base URL</label>
+            <input id="llm-base" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-sm font-mono" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+            API Key
+            <span id="llm-key-badge" class="key-status-badge ml-2 hidden">已配置</span>
+          </label>
+          <div class="relative">
+            <input id="llm-key" type="password" autocomplete="off" class="w-full px-3 py-2 pr-10 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 text-sm font-mono" placeholder="留空不修改已保存的 Key" />
+            <button type="button" id="toggle-key" class="absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400 hover:text-blue-500 transition-colors">
+              <span id="llm-toggle-icons">
+                <svg class="eye-open w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                <svg class="eye-closed w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Model</label>
+          <div class="flex gap-2">
+            <select id="llm-model-select" class="flex-1 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-sm"></select>
+            <input id="llm-model" class="flex-1 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-sm hidden" placeholder="手动输入模型名" />
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 pt-2">
+          <button id="save-llm" class="btn btn-primary">保存配置</button>
+          <button id="test-llm" class="btn btn-ghost">测试连通</button>
+          <button id="cancel-edit" class="btn btn-ghost hidden">取消</button>
+          <span id="llm-msg" class="text-xs"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 词典配置 -->
+    <section class="bg-white dark:bg-[#162032] rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-700/50">
+      <h2 class="font-bold text-lg text-slate-900 dark:text-slate-100 mb-1">词典源（划词翻译）</h2>
+      <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">默认使用有道词典，可选填微软 Key 增强</p>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mb-4 text-xs" id="dict-status"></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-slate-200 dark:border-slate-700/50">
+        <div>
+          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+            微软 Translator Key
+            <span id="ms-key-badge" class="key-status-badge ml-2 hidden">已配置</span>
+          </label>
+          <div class="relative">
+            <input id="ms-key" type="password" autocomplete="off" class="w-full px-3 py-2 pr-10 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 text-sm font-mono" placeholder="留空不修改" />
+            <button type="button" class="ms-toggle absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400 hover:text-blue-500 transition-colors">
+              <span id="ms-toggle-icons">
+                <svg class="eye-open w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                <svg class="eye-closed w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Region</label>
+          <input id="ms-region" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-sm" placeholder="eastasia" />
+        </div>
+      </div>
+      <div class="flex items-center gap-2 pt-4">
+        <button id="save-dict" class="btn btn-primary">保存</button>
+        <span id="dict-msg" class="text-xs"></span>
+      </div>
+    </section>
+
+    <p class="text-xs text-slate-400 dark:text-slate-500">配置持久化到 <code class="bg-slate-100 dark:bg-slate-800 px-1 py-0.5 rounded">data/config.json</code>，运行时即时生效。</p>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/config.js"></script>
+</body>
+</html>

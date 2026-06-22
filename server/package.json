@@ -1,0 +1,13 @@
+{
+  "name": "english-study-server",
+  "version": "1.0.0",
+  "description": "考研英语学习网站 - 后端服务",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
