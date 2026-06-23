@@ -65,6 +65,51 @@ cd server && npm install && npm start       # http://localhost:8741
 
 打开 `/config.html` 配置 LLM 和词典 Key。
 
+## Docker 部署
+
+运行时仅依赖 Node.js，可一键容器化。镜像使用国内加速源（阿里云）；scraper（Python 工具链）不进入镜像，只在宿主机上跑一次生成 `data/papers.json`，再随数据卷挂入容器。
+
+### 一键启动
+
+```bash
+# 1. 首次准备数据（仅一次，需要 Python 3.10+）
+python3 scraper/scrape.py    # 或 git pull 已包含 data/ 的 release 直接跳过
+
+# 2. 启动
+docker compose up -d
+
+# 3. 打开 http://localhost:8741
+```
+
+`./data` 目录通过 volume 挂载到容器的 `/app/data`，配置 / 生词本 / 学习日志都会持久化到宿主机。
+
+### 自定义镜像源
+
+Dockerfile 默认使用阿里云镜像。如需切回官方源：
+
+```dockerfile
+# 把 FROM 行改为
+FROM node:20-alpine
+```
+
+两处（deps 阶段与 runtime 阶段）都要改。
+
+### 常用命令
+
+```bash
+docker compose logs -f app         # 跟踪日志
+docker compose restart app         # 重启
+docker compose down                # 停止并保留数据卷
+docker compose down -v             # 停止并删除数据卷（谨慎！）
+docker compose up -d --build       # 重新构建镜像后启动
+```
+
+### 平台备注
+
+- **Windows 11 + Docker Desktop**：WSL2 后端，volume 性能良好。
+- **Linux 服务器**：直接装 Docker Engine 即可。
+- **群晖 / 威联通 NAS**：使用 Container Manager 或 docker-compose 插件，注意 `TZ=Asia/Shanghai` 容器时区已设置。
+
 ## LLM 配置
 
 9 个内置 Provider（OpenAI 兼容格式）：DeepSeek / OpenAI / Moonshot / 智谱 AI / 通义千问 / 腾讯混元 / MiniMax / 百川 / 自定义。

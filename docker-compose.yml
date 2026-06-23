@@ -1,0 +1,33 @@
+# 考研英语学习网站 — Docker Compose
+# 用法：
+#   1. 准备数据：本地运行 scraper 一次（或从已有 data/ 目录复制）
+#      - python3 scraper/scrape.py
+#   2. 启动：
+#      - docker compose up -d
+#   3. 打开浏览器：http://localhost:8741
+#
+# 数据持久化：./data 挂载到容器 /app/data，配置 / 生词本 / 学习日志
+# 会持久到宿主机当前目录的 data/ 目录下。
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: english-study:latest
+    container_name: english-study
+    restart: unless-stopped
+    ports:
+      - "8741:8741"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - PORT=8741
+      - TZ=Asia/Shanghai
+      - NODE_ENV=production
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8741/api/status"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
