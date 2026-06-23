@@ -102,10 +102,6 @@ export function saveConfig({ llm, msTranslator }) {
       config.llm.baseUrl = String(llm.baseUrl).replace(/\/$/, '');
       override.llm.baseUrl = config.llm.baseUrl;
     }
-    if (llm.apiKey !== undefined) {
-      config.llm.apiKey = llm.apiKey || '';
-      override.llm.apiKey = config.llm.apiKey;
-    }
     if (llm.model !== undefined) {
       config.llm.model = llm.model || '';
       override.llm.model = config.llm.model;
@@ -122,13 +118,20 @@ export function saveConfig({ llm, msTranslator }) {
     }
   }
 
-  // Provider 多配置管理：如果请求包含完整 provider 信息（含 apiKey），则保存到 providers 数组
-  if (llm && llm.id && llm.apiKey) {
+  // Provider 多配置管理：基于 llm.id 解析 API key 并同步 savedProviders
+  // 关键修复：之前只在 llm.apiKey 存在时才更新 savedProviders，导致编辑非激活 provider
+  // 时不重传 key → 沿用全局 config.llm.apiKey（上一个 active provider 的 key）→ 跨 provider 串 key
+  // 现在统一以 llm.id 为锚点：请求体新输入 > 已存 key > 全局兜底
+  if (llm && llm.id) {
+    const existing = savedProviders.find(p => p.id === llm.id);
+    const apiKey = (typeof llm.apiKey === 'string' && llm.apiKey)
+      ? llm.apiKey
+      : (existing?.apiKey || config.llm.apiKey || '');
     const providerData = {
       id: llm.id,
       name: llm.name || llm.id,
       baseUrl: config.llm.baseUrl,
-      apiKey: config.llm.apiKey,
+      apiKey,
       model: config.llm.model,
       updatedAt: Date.now(),
     };
@@ -136,6 +139,13 @@ export function saveConfig({ llm, msTranslator }) {
     if (idx >= 0) savedProviders[idx] = providerData;
     else savedProviders.push(providerData);
     override.providers = savedProviders;
+    // 同步全局（这个 provider 现在是 active）
+    config.llm.apiKey = apiKey;
+    override.llm.apiKey = apiKey;
+  } else if (llm && typeof llm.apiKey === 'string' && llm.apiKey) {
+    // 兼容无 id 的简单保存：直接覆盖全局 key
+    config.llm.apiKey = llm.apiKey;
+    override.llm.apiKey = config.llm.apiKey;
   }
 
   fs.mkdirSync(path.dirname(config.configFile), { recursive: true });

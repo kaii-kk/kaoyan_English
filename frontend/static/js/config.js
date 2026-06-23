@@ -103,17 +103,7 @@ function fillForm(p) {
   baseInput.classList.remove('opacity-60', 'bg-slate-50', 'dark:bg-slate-900/50');
   // 同步 model 下拉
   const preset = presets[p.id];
-  const modelSel = document.getElementById('llm-model-select');
-  const modelInput = document.getElementById('llm-model');
-  if (preset && preset.models.length) {
-    modelSel.innerHTML = preset.models.map(m => `<option value="${m}">${m}</option>`).join('');
-    if (preset.models.includes(p.model)) modelSel.value = p.model;
-    modelSel.classList.remove('hidden');
-    modelInput.classList.add('hidden');
-  } else {
-    modelSel.classList.add('hidden');
-    modelInput.classList.remove('hidden');
-  }
+  applyModelSelect(preset, p.model);
 }
 
 function hideAddPanel() {
@@ -164,16 +154,40 @@ function onProviderSelect(key) {
   baseInput.classList.toggle('opacity-60', key !== 'custom');
   baseInput.classList.toggle('bg-slate-50', key !== 'custom');
   baseInput.classList.toggle('dark:bg-slate-900/50', key !== 'custom');
+  // 选择新 provider 时默认选中该 provider 的第一个模型（或进入自定义）
+  applyModelSelect(preset, preset.models[0] || '');
+}
+
+// 通用：刷新 model 下拉，附带"+ 自定义模型..."选项
+// currentModel: 当前要回填的模型 id（可能不在 preset 中）
+function applyModelSelect(preset, currentModel) {
   const modelSel = document.getElementById('llm-model-select');
   const modelInput = document.getElementById('llm-model');
-  if (preset.models.length) {
-    modelSel.innerHTML = preset.models.map(m => `<option value="${m}">${m}</option>`).join('');
-    modelSel.value = preset.models[0];
-    modelSel.classList.remove('hidden');
-    modelInput.classList.add('hidden');
+  const hasList = preset && preset.models && preset.models.length;
+
+  if (hasList) {
+    // 在选项末尾追加"+ 自定义模型..."哨兵
+    const opts = preset.models
+      .map(m => `<option value="${m}">${m}</option>`)
+      .join('');
+    modelSel.innerHTML = opts + '<option value="__custom__">+ 自定义模型...</option>';
+    // 回填：若 currentModel 在列表中，定位到它；否则切到自定义并把值同步到输入框
+    if (preset.models.includes(currentModel)) {
+      modelSel.value = currentModel;
+      modelSel.classList.remove('hidden');
+      modelInput.classList.add('hidden');
+    } else {
+      modelSel.value = '__custom__';
+      modelInput.value = currentModel || '';
+      modelSel.classList.remove('hidden');
+      modelInput.classList.remove('hidden');
+      modelInput.focus();
+    }
   } else {
+    // 自定义 provider（无预设模型列表）：只显示输入框
     modelSel.classList.add('hidden');
     modelInput.classList.remove('hidden');
+    if (currentModel) modelInput.value = currentModel;
   }
 }
 
@@ -214,7 +228,17 @@ function bindEvents() {
   document.getElementById('empty-add-btn').addEventListener('click', () => showAddPanel(null));
   document.getElementById('provider-search').addEventListener('input', renderProviderGrid);
   document.getElementById('llm-model-select').addEventListener('change', () => {
-    document.getElementById('llm-model').value = document.getElementById('llm-model-select').value;
+    const sel = document.getElementById('llm-model-select');
+    const inp = document.getElementById('llm-model');
+    if (sel.value === '__custom__') {
+      // 切到自定义模式：显示输入框，把现有输入框值保留（用户继续编辑）
+      inp.classList.remove('hidden');
+      inp.focus();
+    } else {
+      // 选中预设模型：同步到输入框，隐藏输入框
+      inp.value = sel.value;
+      inp.classList.add('hidden');
+    }
   });
 
   // 眼睛图标
