@@ -32,22 +32,18 @@ if not exist "data\papers.json" (
 )
 if exist "data\papers.json" echo [2/3] Paper data ready
 
-echo [3/3] Starting server in background (hidden window)...
+echo [3/3] Starting server...
 echo.
-echo   URL:    http://localhost:%PORT%
-echo   Config: http://localhost:%PORT%/config.html
-echo   Logs:   server\server.log
-echo   Stop:   taskkill /F /IM node.exe   (or Task Manager)
+echo   URL:      http://localhost:%PORT%
+echo   Config:   http://localhost:%PORT%/config.html
+echo   Close the popped-up server window to stop.
 echo.
 
-:: 用 wscript 调用 hide-run.vbs 启动 node 进程（窗口样式 0 = 隐藏）
-:: 该方式不会弹出任何额外终端窗口
-wscript "%~dp0hide-run.vbs" "%~dp0server"
-
+start /min "EnglishStudyServer" /D "%~dp0server" cmd /c node index.js
 ping -n 3 127.0.0.1 >nul
 start "" http://localhost:%PORT%
 
-echo Done. Server is running in the background. This window can be closed.
+echo Done. This window can be closed.
 ping -n 4 127.0.0.1 >nul
 exit /b
 
