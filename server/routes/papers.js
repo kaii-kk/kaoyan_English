@@ -40,6 +40,7 @@ router.get('/', (req, res) => {
     examType: p.examType,
     title: p.title,
     sectionCount: (p.sections || []).length,
+    isSample: Boolean(p.isSample),
   }));
   res.json({ papers: list });
 });

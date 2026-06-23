@@ -36,20 +36,43 @@ function render(filter) {
   const root = document.getElementById('catalog');
   let list = allPapers;
   if (filter !== 'all') list = list.filter((p) => p.examType === filter);
-  list = [...list].sort((a, b) => b.year - a.year || a.examType.localeCompare(b.examType));
+  // 真卷在前（按年份倒序、卷种字典序），示例卷统一排到末尾
+  list = [...list].sort((a, b) => {
+    const sa = a.isSample ? 1 : 0;
+    const sb = b.isSample ? 1 : 0;
+    if (sa !== sb) return sa - sb;
+    return b.year - a.year || a.examType.localeCompare(b.examType);
+  });
   if (!list.length) {
     root.innerHTML = '<div class="col-span-full text-slate-400 text-sm">暂无数据。请先运行 scraper/scrape.py 生成 data/papers.json。</div>';
     return;
   }
+  // 示例卡视觉降级：虚线左边框、透明度、悬停不放大
+  const sampleCls = 'block rounded-xl bg-white dark:bg-slate-800 border-l-4 border-dashed border-slate-300 dark:border-slate-600 shadow-sm transition p-4 opacity-70 hover:opacity-100 hover:bg-slate-50 dark:hover:bg-slate-800/70';
   root.innerHTML = list
     .map(
-      (p) => `
-    <a href="/paper.html?id=${encodeURIComponent(p.id)}"
-       class="block rounded-xl bg-white dark:bg-slate-800 border-l-4 ${TYPE_COLOR[p.examType] || ''} shadow-sm hover:shadow-md transition p-4">
-      <div class="text-xl font-bold">${p.year}</div>
+      (p) => {
+        const isSample = p.isSample;
+        const typeBorder = isSample ? '' : (TYPE_COLOR[p.examType] || '');
+        const cardCls = isSample
+          ? sampleCls
+          : `block rounded-xl bg-white dark:bg-slate-800 border-l-4 ${typeBorder} shadow-sm hover:shadow-md transition p-4`;
+        const badge = isSample
+          ? '<span class="ml-1 inline-block px-1.5 py-0.5 text-[10px] font-semibold rounded bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300 align-middle">示例</span>'
+          : '';
+        const sectionLabel = isSample
+          ? `${p.sectionCount} 个分区 · 示例`
+          : `${p.sectionCount} 个分区`;
+        return `
+    <a href="/paper.html?id=${encodeURIComponent(p.id)}" data-sample="${isSample ? '1' : '0'}"
+       class="${cardCls}">
+      <div class="flex items-center justify-between">
+        <div class="text-xl font-bold">${p.year}</div>${badge}
+      </div>
       <div class="text-xs text-slate-500 mt-1">${TYPE_LABEL[p.examType] || p.examType}</div>
-      <div class="text-xs text-slate-400 mt-1">${p.sectionCount} 个分区</div>
-    </a>`
+      <div class="text-xs text-slate-400 mt-1">${sectionLabel}</div>
+    </a>`;
+      }
     )
     .join('');
 }
