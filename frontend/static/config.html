@@ -106,6 +106,76 @@
       </div>
     </section>
 
+    <!-- 提示词模板编辑 -->
+    <section class="bg-white dark:bg-[#162032] rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-700/50">
+      <div class="flex items-center justify-between mb-1">
+        <h2 class="font-bold text-lg text-slate-900 dark:text-slate-100">提示词模板</h2>
+        <span class="text-xs text-slate-500 dark:text-slate-400">自定义后将覆盖默认模板</span>
+      </div>
+      <p class="text-xs text-slate-500 dark:text-slate-400 mb-5">
+        留空表示使用默认模板。可使用 <code class="bg-slate-100 dark:bg-slate-800 px-1 rounded">${变量名}</code> 引用下方列出的变量。
+      </p>
+
+      <div class="space-y-5">
+        <!-- 阅读题解析 -->
+        <div class="border border-slate-200 dark:border-slate-700/50 rounded-lg p-4">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="font-semibold text-slate-800 dark:text-slate-100">阅读题解析</h3>
+              <span class="text-xs text-slate-500 font-mono">analyzeQuestion</span>
+            </div>
+            <button data-prompt-reset="analyzeQuestion" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600">恢复默认</button>
+          </div>
+          <details class="mb-2">
+            <summary class="text-xs text-slate-500 cursor-pointer hover:text-blue-500 select-none">查看默认模板</summary>
+            <pre data-prompt-default="analyzeQuestion" class="mt-2 text-xs bg-slate-50 dark:bg-slate-900/50 rounded p-3 overflow-auto whitespace-pre-wrap text-slate-700 dark:text-slate-300"></pre>
+          </details>
+          <textarea id="prompt-analyzeQuestion" rows="8" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
+          <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="analyzeQuestion"></div>
+        </div>
+
+        <!-- 文章分析 -->
+        <div class="border border-slate-200 dark:border-slate-700/50 rounded-lg p-4">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="font-semibold text-slate-800 dark:text-slate-100">文章分析</h3>
+              <span class="text-xs text-slate-500 font-mono">analyzePassage</span>
+            </div>
+            <button data-prompt-reset="analyzePassage" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600">恢复默认</button>
+          </div>
+          <details class="mb-2">
+            <summary class="text-xs text-slate-500 cursor-pointer hover:text-blue-500 select-none">查看默认模板</summary>
+            <pre data-prompt-default="analyzePassage" class="mt-2 text-xs bg-slate-50 dark:bg-slate-900/50 rounded p-3 overflow-auto whitespace-pre-wrap text-slate-700 dark:text-slate-300"></pre>
+          </details>
+          <textarea id="prompt-analyzePassage" rows="6" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
+          <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="analyzePassage"></div>
+        </div>
+
+        <!-- 长难句解析 -->
+        <div class="border border-slate-200 dark:border-slate-700/50 rounded-lg p-4">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="font-semibold text-slate-800 dark:text-slate-100">长难句解析</h3>
+              <span class="text-xs text-slate-500 font-mono">analyzeSentence</span>
+            </div>
+            <button data-prompt-reset="analyzeSentence" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600">恢复默认</button>
+          </div>
+          <details class="mb-2">
+            <summary class="text-xs text-slate-500 cursor-pointer hover:text-blue-500 select-none">查看默认模板</summary>
+            <pre data-prompt-default="analyzeSentence" class="mt-2 text-xs bg-slate-50 dark:bg-slate-900/50 rounded p-3 overflow-auto whitespace-pre-wrap text-slate-700 dark:text-slate-300"></pre>
+          </details>
+          <textarea id="prompt-analyzeSentence" rows="8" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
+          <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="analyzeSentence"></div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 pt-4 mt-4 border-t border-slate-200 dark:border-slate-700/50">
+        <button id="save-prompts" class="btn btn-primary">保存提示词</button>
+        <button id="reset-all-prompts" class="btn btn-ghost">全部恢复默认</button>
+        <span id="prompts-msg" class="text-xs"></span>
+      </div>
+    </section>
+
     <!-- 词典配置 -->
     <section class="bg-white dark:bg-[#162032] rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-700/50">
       <h2 class="font-bold text-lg text-slate-900 dark:text-slate-100 mb-1">词典源（划词翻译）</h2>

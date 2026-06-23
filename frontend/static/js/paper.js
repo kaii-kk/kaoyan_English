@@ -168,11 +168,33 @@ function bindLLM() {
   document.getElementById('analyze-sentence').addEventListener('click', analyzeSentence);
 }
 
+// 纯文本结构化高亮：先 escapeHtml 再套 <span>，避免 XSS
+function highlightPlainText(escaped) {
+  return escaped
+    // 编号项：1. xxx / 2、 xxx / （3）xxx / (4) xxx
+    .replace(/^(\s*)([1-9][0-9]*[\.、]|[(（][1-9][0-9]*[)）])\s*/gm,
+             '$1<span class="llm-num">$2</span> ')
+    // 中文标签：【句子】【答案】
+    .replace(/(【[^】]+】)/g, '<span class="llm-tag">$1</span>')
+    // 关键短语（防止误伤：词与词之间用全角空格或中文标点隔开时才匹配）
+    .replace(/(参考答案|句子主干|从句与修饰|关键语法点|难词释义|解题思路|干扰项分析|题型判断|文章主旨|段落结构|核心词汇|长难句提示|正确项依据)/g,
+             '<span class="llm-kw">$1</span>')
+    // 残留的 ** / * 强调（吞掉 markdown 符号，转成普通强调样式）
+    .replace(/\*\*([^*\n]{1,40})\*\*/g, '<span class="llm-em">$1</span>')
+    .replace(/(^|[^*])\*([^*\n]{1,40})\*/g, '$1<span class="llm-em">$2</span>');
+}
+
 function setOutput(text, loading) {
   const el = document.getElementById('llm-output');
-  el.innerHTML = loading
-    ? '<span class="text-slate-400">思考中…（首次调用大模型可能需数秒）</span>'
-    : escapeHtml(text);
+  if (loading) {
+    el.innerHTML = '<span class="text-slate-400">思考中…（首次调用大模型可能需数秒）</span>';
+    return;
+  }
+  if (!text) {
+    el.innerHTML = '<span class="text-slate-400">（暂无内容）</span>';
+    return;
+  }
+  el.innerHTML = highlightPlainText(escapeHtml(text));
 }
 
 async function analyzeQuestion(qi) {

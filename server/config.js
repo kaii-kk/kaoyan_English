@@ -49,6 +49,9 @@ export const config = {
 // 已配置的 Provider 列表（脱敏），从 data/config.json 加载
 let savedProviders = [];
 
+// 用户自定义的提示词模板（运行时覆盖默认）
+let customPrompts = { analyzeQuestion: '', analyzePassage: '', analyzeSentence: '' };
+
 // 启动时合并 data/config.json 覆盖项（运行时通过配置页保存的值）
 function loadOverrides() {
   try {
@@ -56,6 +59,11 @@ function loadOverrides() {
     if (data.llm) Object.assign(config.llm, data.llm);
     if (data.msTranslator) Object.assign(config.msTranslator, data.msTranslator);
     if (Array.isArray(data.providers)) savedProviders = data.providers;
+    if (data.prompts && typeof data.prompts === 'object') {
+      if (typeof data.prompts.analyzeQuestion === 'string') customPrompts.analyzeQuestion = data.prompts.analyzeQuestion;
+      if (typeof data.prompts.analyzePassage  === 'string') customPrompts.analyzePassage  = data.prompts.analyzePassage;
+      if (typeof data.prompts.analyzeSentence === 'string') customPrompts.analyzeSentence = data.prompts.analyzeSentence;
+    }
   } catch {
     /* 无覆盖文件，忽略 */
   }
@@ -131,6 +139,8 @@ export function saveConfig({ llm, msTranslator }) {
   }
 
   fs.mkdirSync(path.dirname(config.configFile), { recursive: true });
+  // 保存 LLM / 词典时，不要清空已保存的提示词覆盖
+  override.prompts = customPrompts;
   fs.writeFileSync(config.configFile, JSON.stringify(override, null, 2), 'utf-8');
   return getConfigStatus();
 }
@@ -147,6 +157,9 @@ export function switchProvider(id) {
   const data = (() => { try { return JSON.parse(fs.readFileSync(config.configFile, 'utf-8')); } catch { return {}; } })();
   data.llm = { provider: p.id, baseUrl: p.baseUrl, model: p.model };
   data.providers = savedProviders;
+  if (customPrompts.analyzeQuestion || customPrompts.analyzePassage || customPrompts.analyzeSentence) {
+    data.prompts = customPrompts;
+  }
   fs.writeFileSync(config.configFile, JSON.stringify(data, null, 2), 'utf-8');
   return getConfigStatus();
 }
@@ -164,6 +177,9 @@ export function deleteProvider(id) {
     config.llm.model = first.model;
     config.llm.apiKey = first.apiKey;
     data.llm = { provider: first.id, baseUrl: first.baseUrl, model: first.model };
+  }
+  if (customPrompts.analyzeQuestion || customPrompts.analyzePassage || customPrompts.analyzeSentence) {
+    data.prompts = customPrompts;
   }
   fs.writeFileSync(config.configFile, JSON.stringify(data, null, 2), 'utf-8');
   return getConfigStatus();
@@ -196,3 +212,19 @@ export function getConfigStatus() {
 
 export const hasLLM = () => Boolean(config.llm.apiKey);
 export const hasMsDict = () => Boolean(config.msTranslator.key);
+
+// 保存用户自定义提示词（空字符串视为"使用默认"）
+export function savePrompts(next) {
+  customPrompts = { ...customPrompts, ...next };
+  let data = {};
+  try { data = JSON.parse(fs.readFileSync(config.configFile, 'utf-8')); } catch { /* 首次保存 */ }
+  data.prompts = customPrompts;
+  fs.mkdirSync(path.dirname(config.configFile), { recursive: true });
+  fs.writeFileSync(config.configFile, JSON.stringify(data, null, 2), 'utf-8');
+  return { ok: true };
+}
+
+// 提供给 LLM 路由使用：当前生效的提示词覆盖（空字符串 = 用默认）
+export function getCustomPrompts() {
+  return customPrompts;
+}

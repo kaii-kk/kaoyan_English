@@ -1,6 +1,7 @@
 let presets = {};
 let savedProviders = [];
 let activeProvider = null;
+let promptDefaults = {};
 
 async function init() {
   const pData = await api.get('/api/config/llm-presets');
@@ -8,6 +9,8 @@ async function init() {
   await loadConfig();
   renderUI();
   bindEvents();
+  await loadPrompts();
+  bindPromptEvents();
 }
 
 async function loadConfig() {
@@ -300,6 +303,53 @@ function msg(id, text, ok) {
 
 function escapeHtml(s) {
   return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+// ===== 提示词模板 =====
+
+async function loadPrompts() {
+  const r = await api.get('/api/config/prompts');
+  const prompts = r.prompts || {};
+  for (const [name, info] of Object.entries(prompts)) {
+    promptDefaults[name] = info;
+    const ta = document.getElementById('prompt-' + name);
+    if (ta) ta.value = info.current || '';
+    const defEl = document.querySelector(`[data-prompt-default="${name}"]`);
+    if (defEl) defEl.textContent = info.default || '';
+    const phEl = document.querySelector(`[data-prompt-placeholders="${name}"]`);
+    if (phEl) {
+      phEl.innerHTML = (info.placeholders || [])
+        .map(p => `<span class="chip" title="${escapeHtml(p.desc)}">${'${' + p.name + '}'}</span>`)
+        .join('');
+    }
+  }
+}
+
+function bindPromptEvents() {
+  document.getElementById('save-prompts').addEventListener('click', async () => {
+    const body = { prompts: {} };
+    for (const name of Object.keys(promptDefaults)) {
+      const ta = document.getElementById('prompt-' + name);
+      if (ta) body.prompts[name] = ta.value;
+    }
+    const r = await api.post('/api/config/prompts', body);
+    msg('prompts-msg', r.ok ? '已保存' : (r.error || '失败'), !!r.ok);
+  });
+
+  document.getElementById('reset-all-prompts').addEventListener('click', () => {
+    if (!confirm('确认将所有提示词恢复为默认？未保存的修改会丢失。')) return;
+    for (const name of Object.keys(promptDefaults)) {
+      const ta = document.getElementById('prompt-' + name);
+      if (ta) ta.value = '';
+    }
+  });
+
+  document.querySelectorAll('[data-prompt-reset]').forEach(b => {
+    b.addEventListener('click', () => {
+      const ta = document.getElementById('prompt-' + b.dataset.promptReset);
+      if (ta) ta.value = '';
+    });
+  });
 }
 
 init();

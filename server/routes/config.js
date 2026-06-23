@@ -1,6 +1,7 @@
 import { Router } from 'express';
-import { getConfigStatus, saveConfig, hasLLM, hasMsDict, config, switchProvider, deleteProvider } from '../config.js';
+import { getConfigStatus, saveConfig, hasLLM, hasMsDict, config, switchProvider, deleteProvider, savePrompts, getCustomPrompts } from '../config.js';
 import { LLM_PRESETS } from '../llm/presets.js';
+import { PROMPTS, PROMPT_PLACEHOLDERS, getDefaultPromptText } from '../llm/prompts.js';
 
 const router = Router();
 
@@ -64,6 +65,43 @@ router.post('/test-llm', async (req, res) => {
   } catch (e) {
     res.status(500).json({ error: e.message });
   }
+});
+
+// ===== 提示词模板管理 =====
+
+// GET /api/config/prompts
+// 返回每个提示词的 default（带示例 context 渲染）+ current（用户已保存的覆盖）+ placeholders 文档
+router.get('/prompts', (req, res) => {
+  const overrides = getCustomPrompts();
+  const samples = {
+    analyzeQuestion: { paperTitle: '(示例年份)', passage: '(示例原文)', stem: '(示例题干)', options: ['A', 'B', 'C', 'D'], answer: 'A' },
+    analyzePassage:  { paperTitle: '(示例年份)', passage: '(示例原文)' },
+    analyzeSentence: { sentence: '(示例句子)', passage: '(示例上下文)' },
+  };
+  const out = {};
+  for (const name of Object.keys(PROMPTS)) {
+    out[name] = {
+      default: getDefaultPromptText(name, samples[name]),
+      current: overrides[name] || '',
+      placeholders: PROMPT_PLACEHOLDERS[name] || [],
+    };
+  }
+  res.json({ prompts: out });
+});
+
+// POST /api/config/prompts
+// body: { prompts: { analyzeQuestion?: string, analyzePassage?: string, analyzeSentence?: string } }
+// 字符串 trim 后为空的视为"恢复默认"
+router.post('/prompts', (req, res) => {
+  const body = req.body?.prompts || {};
+  const allowed = new Set(['analyzeQuestion', 'analyzePassage', 'analyzeSentence']);
+  const next = {};
+  for (const [k, v] of Object.entries(body)) {
+    if (!allowed.has(k) || typeof v !== 'string') continue;
+    next[k] = v.trim() ? v : '';
+  }
+  savePrompts(next);
+  res.json({ ok: true, prompts: next });
 });
 
 export default router;

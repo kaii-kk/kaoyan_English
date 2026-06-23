@@ -36,7 +36,8 @@ English/
 │   ├── answers.json     # 客观题答案
 │   └── seed.json        # 示例文章
 ├── docs/                # 文档
-│   └── papers-schema.md # 真题 JSON schema 规范
+│   ├── papers-schema.md # 真题 JSON schema 规范
+│   └── CHANGELOG.md     # 版本更新日志
 ├── start.bat / start.sh # 一键启动脚本
 └── .env.example         # 可选环境变量
 ```
@@ -65,6 +66,18 @@ cd server && npm install && npm start       # http://localhost:8741
 打开 `/config.html` 配置 LLM 和词典 Key。
 
 ## LLM 配置
+
+9 个内置 Provider（OpenAI 兼容格式）：DeepSeek / OpenAI / Moonshot / 智谱 AI / 通义千问 / 腾讯混元 / MiniMax / 百川 / 自定义。
+
+在 `/config.html` 中选择 Provider，填写 API Key 即可启用。未配置时 LLM 走 Mock。
+
+### 提示词模板（v1.1+）
+
+`/config.html` 同时提供"提示词模板"模块，可在线编辑三个 LLM 提示词（阅读题解析 / 文章分析 / 长难句解析），覆盖默认模板。留空即恢复默认；可用 `${变量名}` 引用占位符（chip 可视化）。详见 [CHANGELOG](docs/CHANGELOG.md)。
+
+### LLM 输出渲染
+
+解析结果使用纯文本展示，禁用 Markdown 语法；前端自动高亮编号项（`1.` / `（1）`）、`【标签】`、关键短语与残留的 `**` 强调符号。
 
 9 个内置 Provider（OpenAI 兼容格式）：DeepSeek / OpenAI / Moonshot / 智谱 AI / 通义千问 / 腾讯混元 / MiniMax / 百川 / 自定义。
 

@@ -1,6 +1,6 @@
 {
   "name": "english-study-server",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "考研英语学习网站 - 后端服务",
   "type": "module",
   "scripts": {
