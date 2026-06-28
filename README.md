@@ -1,6 +1,6 @@
 # 考研英语学习网站
 
-本地运行的考研英语备考网站：1998-2025 英语一真题 + 大模型阅读解析 + 划词词典与生词本 + 每日学习日志。
+本地运行的考研英语备考网站：1998-2025 英语一真题 + 大模型阅读解析 + 划词词典与生词本 + 每日学习日志 + **作文辅助（多轮对话）**。
 
 - **后端**：Node.js (Express) + Python 工具链
 - **前端**：原生 HTML + Tailwind CDN
@@ -30,7 +30,9 @@ English/
 │   ├── paper.html       # 真题阅读（划词+LLM面板）
 │   ├── config.html      # LLM & 词典配置
 │   ├── wordbook.html    # 每日生词本 + txt 导出
-│   └── log.html         # 每日学习日志
+│   ├── log.html         # 每日学习日志
+│   ├── essay.html       # 作文辅助（多轮对话）
+│   └── js/essay.js      # 作文辅助前端逻辑
 ├── data/                # JSON 数据
 │   ├── papers.json      # 汇总索引
 │   ├── answers.json     # 客观题答案
@@ -118,7 +120,9 @@ docker compose up -d --build       # 重新构建镜像后启动
 
 ### 提示词模板（v1.1+）
 
-`/config.html` 同时提供"提示词模板"模块，可在线编辑三个 LLM 提示词（阅读题解析 / 文章分析 / 长难句解析），覆盖默认模板。留空即恢复默认；可用 `${变量名}` 引用占位符（chip 可视化）。详见 [CHANGELOG](docs/CHANGELOG.md)。
+`/config.html` 同时提供"提示词模板"模块，可在线编辑 LLM 提示词，覆盖默认模板。留空即恢复默认；可用 `${变量名}` 引用占位符（chip 可视化）。
+
+作文辅助有独立的 3 个结构化提示词（题目解析 / 范文解析 / 润色修改），在 `/config.html` 的作文辅助区域配置。提示词按钮发送时气泡仅显示用户原始输入，完整模板隐式发送给 LLM，支持多轮对话上下文。详见 [CHANGELOG](docs/CHANGELOG.md)。
 
 ### LLM 输出渲染
 
@@ -192,6 +196,7 @@ python merge_papers.py    # 输出每篇的 schema 完整性报告
 | GET | `/api/config` | LLM 配置（脱敏） |
 | GET | `/api/config/llm-presets` | Provider 预设列表 |
 | POST | `/api/config` | 保存配置 |
+| POST | `/api/essay/continue` | 作文多轮对话 |
 | GET | `/api/status` | 服务状态 |
 
 ## 技术栈

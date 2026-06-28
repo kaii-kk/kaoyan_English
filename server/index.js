@@ -8,6 +8,8 @@ import dictRouter from './routes/dict.js';
 import wordbookRouter from './routes/wordbook.js';
 import studylogRouter from './routes/studylog.js';
 import configRouter from './routes/config.js';
+import uploadRouter from './routes/upload.js';
+import essayRouter from './routes/essay.js';
 
 const app = express();
 app.use(express.json({ limit: '2mb' }));
@@ -18,6 +20,8 @@ app.use('/api/dict', dictRouter);
 app.use('/api/wordbook', wordbookRouter);
 app.use('/api/study-log', studylogRouter);
 app.use('/api/config', configRouter);
+app.use('/api/upload', uploadRouter);
+app.use('/api/essay', essayRouter);
 
 app.get('/api/status', (req, res) => {
   const papersExist = fs.existsSync(config.papersFile);
