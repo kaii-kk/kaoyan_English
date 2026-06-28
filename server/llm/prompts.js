@@ -52,7 +52,241 @@ ${ctx.passage ? `【上下文】${ctx.passage}` : ''}
 用中文，结构化呈现。${NO_MARKDOWN_TAIL}`;
 }
 
-export const PROMPTS = { analyzeQuestion, analyzePassage, analyzeSentence };
+function decomposeEssay(ctx) {
+  return `你是一名考研英语作文辅导老师。请分析下面这道作文题。
+【题目】${ctx.topic}
+
+请输出：
+1. 题目类型与主题判断（图表/书信/议论文等）
+2. 写作思路梳理（开头怎么写、中间段观点、结尾如何收束）
+3. 高分常用句式（3-5个，带中文说明）
+4. 高级词汇与短语推荐（5-8个，带中文释义）
+用中文，条理清晰。${NO_MARKDOWN_TAIL}`;
+}
+
+function generateEssay(ctx) {
+  return `你是一名考研英语作文辅导老师。请根据以下题目生成一篇完整的考研英语范文。
+【题目】${ctx.topic}
+${ctx.requirements ? `【写作要求】${ctx.requirements}` : ''}
+
+要求：
+1. 字数约 160-200 词（英语一），结构完整
+2. 包含开头、中间段落、结尾
+3. 使用至少 3 个高级句式
+4. 使用至少 5 个高级词汇或短语
+请直接输出范文正文，不要解释。${NO_MARKDOWN_TAIL}`;
+}
+
+function analyzeEssay(ctx) {
+  return `你是一个英语老师。用户会上传考研英语的范文，请你完成以下任务：
+【范文】
+${ctx.essay}
+
+请输出：
+1. 全文中文翻译（通顺流畅，符合考研标准）
+2. 文章结构分析（开头方式、段落安排、结尾方式）
+3. 亮点词汇与短语（5-8个，说明为何好）
+4. 亮点句式（2-3个，分析其语法结构与表达效果）
+5. 总体评价（优点、可以改进的地方）
+用中文，结构化呈现。${NO_MARKDOWN_TAIL}`;
+}
+
+function extractTopicFromImage() {
+  return `请识别图片中的考研英语作文题目，输出：
+1. 识别出的题目原文（英文或中文）
+2. 题目类型判断（图表/书信/议论文等）
+3. 写作思路梳理（开头、中间段、结尾的建议）
+4. 高分常用句式（3-5个，带中文说明）
+5. 高级词汇与短语推荐（5-8个，带中文释义）
+用中文，条理清晰。${NO_MARKDOWN_TAIL}`;
+}
+
+function extractEssayFromImage() {
+  return `请识别图片中的考研英语范文，输出：
+1. 识别出的范文原文
+2. 全文中文翻译
+3. 文章结构分析（开头方式、段落安排、结尾方式）
+4. 亮点词汇与短语（5-8个，说明为何好）
+5. 亮点句式（2-3个，分析其语法结构与表达效果）
+6. 总体评价（优点、可以改进的地方）
+用中文，结构化呈现。${NO_MARKDOWN_TAIL}`;
+}
+
+// ── 作文辅助专用提示词（结构化输出） ──────────────────────────────────────
+
+function essayAnalyze(ctx) {
+  const hasImage = ctx.hasImage;
+  const hasText = ctx.hasText;
+  const userText = ctx.userText || '';
+
+  let inputSection = '';
+  if (hasImage) {
+    inputSection += '【输入方式】图片识别\n请先将图片中的原始内容完整输出（保持原始排版，不使用 Markdown 格式），然后进行分析。\n';
+  }
+  if (hasText) {
+    inputSection += `【用户输入】\n${userText}\n`;
+  }
+
+  return `角色：考研英语命题分析专家
+任务：分析考研英语作文题目${hasImage ? '（图片输入，需先 OCR 输出原文）' : ''}
+
+${inputSection}
+请严格按照以下结构输出，每个模块用"【模块名】"作为标题：
+
+【原始内容】${hasImage ? '\n（若为图片输入，完整输出图片中的文字内容，保持原始排版）' : '\n（根据用户输入整理出的题目原文）'}
+
+【题目类型】
+- 大类：图表题 / 书信题 / 议论文 / 其他
+- 具体形式：柱状图/饼图/折线图/书信/通知/议论文等
+- 适用考试：英语一 / 英语二
+
+【审题要点】
+1. 核心话题：（一句话概括题目讨论的核心话题）
+2. 关键信息：（列出题目中的关键数据或要点，逐条列出）
+3. 写作要求：（字数/格式/特殊要求）
+
+【写作框架】
+- 第一段（引言段）：（具体建议：如何引入话题、如何描述图表/引出论点）
+- 第二段（主体段）：（具体建议：分几个层次展开、每层写什么）
+- 第三段（结论段）：（具体建议：如何总结、提出建议或展望）
+
+【高分句式】（给出 3-5 个可直接套用的句式，标注适用位置）
+1. [开头段] ...
+2. [主体段] ...
+3. [结论段] ...
+
+【推荐词汇与短语】（给出 5-8 个高分词汇/短语，附中文释义和使用语境）
+1. ...
+2. ...
+
+【常见偏题点】（列出 2-3 个审题容易犯的错误，帮助避坑）
+1. ...
+2. ...
+
+请用中文输出，条理清晰，结构完整。不要使用 Markdown 语法（如 **加粗**、# 标题、- 列表）；用阿拉伯数字编号和【】标签来组织内容。`;
+}
+
+function essayModelEssay(ctx) {
+  const hasImage = ctx.hasImage;
+  const hasText = ctx.hasText;
+  const userText = ctx.userText || '';
+
+  let inputSection = '';
+  if (hasImage) {
+    inputSection += '【输入方式】图片识别\n请先将图片中的原始内容完整输出（保持原始排版，不使用 Markdown 格式），然后进行分析。\n';
+  }
+  if (hasText) {
+    inputSection += `【用户输入】\n${userText}\n`;
+  }
+
+  return `角色：考研英语范文鉴赏专家
+任务：深度解析考研英语范文${hasImage ? '（图片输入，需先 OCR 输出原文）' : ''}
+
+${inputSection}
+请严格按照以下结构输出，每个模块用"【模块名】"作为标题：
+
+【原始内容】${hasImage ? '\n（若为图片输入，完整输出图片中的文字内容，保持原始排版）' : '\n（根据用户输入整理出的范文原文）'}
+
+【全文翻译】
+（将范文逐段翻译为通顺的中文，保持段落结构）
+
+【文章结构分析】
+- 开头方式：（引用数据/提出观点/引出话题等，具体说明该范文怎么写的）
+- 段落安排：（共几段，每段的核心论点是什么）
+- 结尾方式：（总结/呼吁/展望等，具体说明该范文怎么写的）
+- 衔接手段：（使用了哪些过渡词/句，如何实现段落间的逻辑衔接）
+
+【语言亮点】
+- 高级词汇（5-8个）：逐个列出，说明词义、词性、为何用得好、可替换的普通词是什么
+- 精彩短语（3-5个）：逐个列出，说明搭配和使用语境
+- 亮点句式（2-3个）：完整抄录原句，分析其语法结构（从句类型/特殊语法），说明表达效果
+
+【论证技巧】
+- 论点展开方式：（举例/对比/因果/让步等，具体指出哪些段落用了什么手法）
+- 说服力分析：（该范文哪些地方让论证更有说服力）
+
+【可借鉴之处】（列出 3-5 个可以直接学习并运用到自己作文中的具体技巧）
+1. ...
+2. ...
+
+【改进建议】（指出 1-2 个可以写得更好的地方，并给出修改示例）
+1. ...
+
+【仿写要点】（如果要仿写这篇范文的风格，需要抓住哪几个核心特征）
+1. ...
+
+请用中文输出，条理清晰，分析深入。不要使用 Markdown 语法（如 **加粗**、# 标题、- 列表）；用阿拉伯数字编号和【】标签来组织内容。`;
+}
+
+function essayPolish(ctx) {
+  const hasImage = ctx.hasImage;
+  const hasText = ctx.hasText;
+  const userText = ctx.userText || '';
+
+  let inputSection = '';
+  if (hasImage) {
+    inputSection += '【输入方式】图片识别\n请先将图片中的原始内容完整输出（保持原始排版，不使用 Markdown 格式），然后进行润色。\n';
+  }
+  if (hasText) {
+    inputSection += `【用户输入】\n${userText}\n`;
+  }
+
+  return `角色：考研英语写作润色专家
+任务：润色修改考研英语作文${hasImage ? '（图片输入，需先 OCR 输出原文）' : ''}
+
+${inputSection}
+请严格按照以下结构输出，每个模块用"【模块名】"作为标题：
+
+【原始内容】${hasImage ? '\n（若为图片输入，完整输出图片中的文字内容，保持原始排版）' : '\n（根据用户输入整理出的作文原文）'}
+
+【评分与诊断】
+- 预估分数档：（优秀/良好/及格/不及格，给出判断依据）
+- 主要问题：（逐条列出，按严重程度排序）
+  1. [严重] ...
+  2. [中等] ...
+  3. [轻微] ...
+
+【逐段修改】
+（对每个段落分别给出：原文问题 → 修改后版本 → 修改理由）
+
+第一段：
+- 原文问题：...
+- 修改后：...
+- 修改理由：...
+
+第二段：
+- 原文问题：...
+- 修改后：...
+- 修改理由：...
+
+（以此类推）
+
+【全文润色版】
+（输出完整的润色后作文，可直接使用）
+
+【逐句对照】（选取 5-8 个最值得改进的句子，给出原文 → 修改版 → 修改说明）
+1. 原文：...
+   修改：...
+   说明：...
+2. ...
+
+【词汇升级】（列出 5-8 个可替换的普通词 → 高级词，附中文释义和使用语境）
+1. 普通: ... → 高级: ...（释义：...，语境：...）
+2. ...
+
+【句式优化】（给出 2-3 个可以替换为更高级表达的句式，附改写示例）
+1. 原句：...
+   优化：...
+   效果：...
+
+【核心改进清单】（给出 3-5 条最重要的修改建议，帮助快速抓住提升重点）
+1. ...
+2. ...
+
+请用中文输出，修改建议要具体可操作。不要使用 Markdown 语法（如 **加粗**、# 标题、- 列表）；用阿拉伯数字编号和【】标签来组织内容。`;
+}
+
+export const PROMPTS = { analyzeQuestion, analyzePassage, analyzeSentence, decomposeEssay, generateEssay, analyzeEssay, extractTopicFromImage, extractEssayFromImage, essayAnalyze, essayModelEssay, essayPolish };
 
 // 每个提示词可用的占位符说明（暴露给前端配置页）
 export const PROMPT_PLACEHOLDERS = {
@@ -70,6 +304,33 @@ export const PROMPT_PLACEHOLDERS = {
   analyzeSentence: [
     { name: 'sentence', desc: '选中的长难句' },
     { name: 'passage',  desc: '上下文（可能为空）' },
+  ],
+  decomposeEssay: [
+    { name: 'topic', desc: '作文题目' },
+  ],
+  generateEssay: [
+    { name: 'topic',       desc: '作文题目' },
+    { name: 'requirements', desc: '写作要求（可选）' },
+  ],
+  analyzeEssay: [
+    { name: 'essay', desc: '范文全文' },
+  ],
+  extractTopicFromImage: [],
+  extractEssayFromImage: [],
+  essayAnalyze: [
+    { name: 'hasImage', desc: '是否包含图片输入（true/false）' },
+    { name: 'hasText', desc: '是否包含文字输入（true/false）' },
+    { name: 'userText', desc: '用户输入的文字内容' },
+  ],
+  essayModelEssay: [
+    { name: 'hasImage', desc: '是否包含图片输入（true/false）' },
+    { name: 'hasText', desc: '是否包含文字输入（true/false）' },
+    { name: 'userText', desc: '用户输入的文字内容' },
+  ],
+  essayPolish: [
+    { name: 'hasImage', desc: '是否包含图片输入（true/false）' },
+    { name: 'hasText', desc: '是否包含文字输入（true/false）' },
+    { name: 'userText', desc: '用户输入的文字内容' },
   ],
 };
 

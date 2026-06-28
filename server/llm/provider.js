@@ -57,12 +57,37 @@ function mockReply(prompt) {
   return '【模拟解析 · 未配置 LLM 密钥】填入 .env 的 LLM_API_KEY / LLM_BASE_URL / LLM_MODEL 后将生成真实内容。';
 }
 
-export async function chat(prompt) {
+// messages: [{ role: 'system'|'user'|'assistant', content: string }, ...]
+export async function chat(messages) {
   if (!hasLLM()) {
-    return mockReply(prompt);
+    const lastUserMsg = [...messages].reverse().find(m => m.role === 'user');
+    return mockReply(lastUserMsg?.content || '');
   }
-  return openAIChat([
-    { role: 'system', content: '你是考研英语辅导老师，擅长阅读理解与长难句解析，回答用中文。' },
-    { role: 'user', content: prompt },
-  ]);
+  return openAIChat(messages);
+}
+
+export async function visionChat(messages) {
+  if (!hasLLM()) {
+    return mockReply('图片分析');
+  }
+  const url = `${config.llm.baseUrl}/chat/completions`;
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${config.llm.apiKey}`,
+    },
+    body: JSON.stringify({
+      model: config.llm.model,
+      messages,
+      temperature: 0.4,
+      stream: false,
+    }),
+  });
+  if (!res.ok) {
+    const txt = await res.text().catch(() => '');
+    throw new Error(`LLM 请求失败 ${res.status}: ${txt.slice(0, 300)}`);
+  }
+  const data = await res.json();
+  return data.choices?.[0]?.message?.content || '';
 }

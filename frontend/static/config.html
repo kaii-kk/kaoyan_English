@@ -20,6 +20,7 @@
       </div>
       <div class="flex items-center gap-4 text-sm">
         <a href="/" class="hover:text-blue-500">真题</a>
+        <a href="/essay.html" class="hover:text-blue-500">作文辅助</a>
         <a href="/wordbook.html" class="hover:text-blue-500">生词本</a>
         <a href="/log.html" class="hover:text-blue-500">学习日志</a>
         <button id="theme-toggle" class="px-2 py-1 rounded border border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300">&#x1F313;</button>
@@ -166,6 +167,150 @@
           </details>
           <textarea id="prompt-analyzeSentence" rows="8" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
           <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="analyzeSentence"></div>
+        </div>
+
+        <!-- 题目拆解 -->
+        <div class="border border-slate-200 dark:border-slate-700/50 rounded-lg p-4">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="font-semibold text-slate-800 dark:text-slate-100">题目拆解</h3>
+              <span class="text-xs text-slate-500 font-mono">decomposeEssay</span>
+            </div>
+            <button data-prompt-reset="decomposeEssay" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600">恢复默认</button>
+          </div>
+          <details class="mb-2">
+            <summary class="text-xs text-slate-500 cursor-pointer hover:text-blue-500 select-none">查看默认模板</summary>
+            <pre data-prompt-default="decomposeEssay" class="mt-2 text-xs bg-slate-50 dark:bg-slate-900/50 rounded p-3 overflow-auto whitespace-pre-wrap text-slate-700 dark:text-slate-300"></pre>
+          </details>
+          <textarea id="prompt-decomposeEssay" rows="7" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
+          <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="decomposeEssay"></div>
+        </div>
+
+        <!-- 生成范文 -->
+        <div class="border border-slate-200 dark:border-slate-700/50 rounded-lg p-4">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="font-semibold text-slate-800 dark:text-slate-100">生成范文</h3>
+              <span class="text-xs text-slate-500 font-mono">generateEssay</span>
+            </div>
+            <button data-prompt-reset="generateEssay" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600">恢复默认</button>
+          </div>
+          <details class="mb-2">
+            <summary class="text-xs text-slate-500 cursor-pointer hover:text-blue-500 select-none">查看默认模板</summary>
+            <pre data-prompt-default="generateEssay" class="mt-2 text-xs bg-slate-50 dark:bg-slate-900/50 rounded p-3 overflow-auto whitespace-pre-wrap text-slate-700 dark:text-slate-300"></pre>
+          </details>
+          <textarea id="prompt-generateEssay" rows="7" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
+          <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="generateEssay"></div>
+        </div>
+
+        <!-- 范文解析 -->
+        <div class="border border-slate-200 dark:border-slate-700/50 rounded-lg p-4">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="font-semibold text-slate-800 dark:text-slate-100">范文解析</h3>
+              <span class="text-xs text-slate-500 font-mono">analyzeEssay</span>
+            </div>
+            <button data-prompt-reset="analyzeEssay" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600">恢复默认</button>
+          </div>
+          <details class="mb-2">
+            <summary class="text-xs text-slate-500 cursor-pointer hover:text-blue-500 select-none">查看默认模板</summary>
+            <pre data-prompt-default="analyzeEssay" class="mt-2 text-xs bg-slate-50 dark:bg-slate-900/50 rounded p-3 overflow-auto whitespace-pre-wrap text-slate-700 dark:text-slate-300"></pre>
+          </details>
+          <textarea id="prompt-analyzeEssay" rows="7" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
+          <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="analyzeEssay"></div>
+        </div>
+
+        <!-- 图片题目识别 -->
+        <div class="border border-slate-200 dark:border-slate-700/50 rounded-lg p-4">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="font-semibold text-slate-800 dark:text-slate-100">图片题目识别</h3>
+              <span class="text-xs text-slate-500 font-mono">extractTopicFromImage</span>
+            </div>
+            <button data-prompt-reset="extractTopicFromImage" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600">恢复默认</button>
+          </div>
+          <details class="mb-2">
+            <summary class="text-xs text-slate-500 cursor-pointer hover:text-blue-500 select-none">查看默认模板</summary>
+            <pre data-prompt-default="extractTopicFromImage" class="mt-2 text-xs bg-slate-50 dark:bg-slate-900/50 rounded p-3 overflow-auto whitespace-pre-wrap text-slate-700 dark:text-slate-300"></pre>
+          </details>
+          <textarea id="prompt-extractTopicFromImage" rows="6" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
+          <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="extractTopicFromImage"></div>
+        </div>
+
+        <!-- 图片范文识别 -->
+        <div class="border border-slate-200 dark:border-slate-700/50 rounded-lg p-4">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="font-semibold text-slate-800 dark:text-slate-100">图片范文识别</h3>
+              <span class="text-xs text-slate-500 font-mono">extractEssayFromImage</span>
+            </div>
+            <button data-prompt-reset="extractEssayFromImage" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600">恢复默认</button>
+          </div>
+          <details class="mb-2">
+            <summary class="text-xs text-slate-500 cursor-pointer hover:text-blue-500 select-none">查看默认模板</summary>
+            <pre data-prompt-default="extractEssayFromImage" class="mt-2 text-xs bg-slate-50 dark:bg-slate-900/50 rounded p-3 overflow-auto whitespace-pre-wrap text-slate-700 dark:text-slate-300"></pre>
+          </details>
+          <textarea id="prompt-extractEssayFromImage" rows="6" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
+          <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="extractEssayFromImage"></div>
+        </div>
+
+        <!-- ═══════════════ 作文辅助按钮专用 ═══════════════ -->
+
+        <!-- 作文辅助 - 题目解析 -->
+        <div class="border border-purple-200 dark:border-purple-800/50 rounded-lg p-4 bg-purple-50/30 dark:bg-purple-900/10">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="font-semibold text-slate-800 dark:text-slate-100">📝 作文辅助 · 题目解析</h3>
+              <span class="text-xs text-slate-500 font-mono">essayAnalyze</span>
+              <span class="ml-2 text-[10px] px-1.5 py-0.5 rounded bg-purple-100 dark:bg-purple-900/40 text-purple-600 dark:text-purple-300">作文辅助按钮</span>
+            </div>
+            <button data-prompt-reset="essayAnalyze" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600">恢复默认</button>
+          </div>
+          <p class="text-xs text-slate-500 mb-2">用于作文辅助页面"题目解析"按钮。若输入为图片，会先要求 OCR 输出原始内容。</p>
+          <details class="mb-2">
+            <summary class="text-xs text-slate-500 cursor-pointer hover:text-blue-500 select-none">查看默认模板</summary>
+            <pre data-prompt-default="essayAnalyze" class="mt-2 text-xs bg-slate-50 dark:bg-slate-900/50 rounded p-3 overflow-auto whitespace-pre-wrap text-slate-700 dark:text-slate-300"></pre>
+          </details>
+          <textarea id="prompt-essayAnalyze" rows="10" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
+          <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="essayAnalyze"></div>
+        </div>
+
+        <!-- 作文辅助 - 范文解析 -->
+        <div class="border border-green-200 dark:border-green-800/50 rounded-lg p-4 bg-green-50/30 dark:bg-green-900/10">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="font-semibold text-slate-800 dark:text-slate-100">📚 作文辅助 · 范文解析</h3>
+              <span class="text-xs text-slate-500 font-mono">essayModelEssay</span>
+              <span class="ml-2 text-[10px] px-1.5 py-0.5 rounded bg-green-100 dark:bg-green-900/40 text-green-600 dark:text-green-300">作文辅助按钮</span>
+            </div>
+            <button data-prompt-reset="essayModelEssay" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600">恢复默认</button>
+          </div>
+          <p class="text-xs text-slate-500 mb-2">用于作文辅助页面"范文解析"按钮。深度解析范文结构、语言亮点和论证技巧。</p>
+          <details class="mb-2">
+            <summary class="text-xs text-slate-500 cursor-pointer hover:text-blue-500 select-none">查看默认模板</summary>
+            <pre data-prompt-default="essayModelEssay" class="mt-2 text-xs bg-slate-50 dark:bg-slate-900/50 rounded p-3 overflow-auto whitespace-pre-wrap text-slate-700 dark:text-slate-300"></pre>
+          </details>
+          <textarea id="prompt-essayModelEssay" rows="10" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
+          <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="essayModelEssay"></div>
+        </div>
+
+        <!-- 作文辅助 - 润色修改 -->
+        <div class="border border-orange-200 dark:border-orange-800/50 rounded-lg p-4 bg-orange-50/30 dark:bg-orange-900/10">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <h3 class="font-semibold text-slate-800 dark:text-slate-100">✍️ 作文辅助 · 润色修改</h3>
+              <span class="text-xs text-slate-500 font-mono">essayPolish</span>
+              <span class="ml-2 text-[10px] px-1.5 py-0.5 rounded bg-orange-100 dark:bg-orange-900/40 text-orange-600 dark:text-orange-300">作文辅助按钮</span>
+            </div>
+            <button data-prompt-reset="essayPolish" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600">恢复默认</button>
+          </div>
+          <p class="text-xs text-slate-500 mb-2">用于作文辅助页面"润色修改"按钮。逐段诊断问题，给出修改版和详细修改理由。</p>
+          <details class="mb-2">
+            <summary class="text-xs text-slate-500 cursor-pointer hover:text-blue-500 select-none">查看默认模板</summary>
+            <pre data-prompt-default="essayPolish" class="mt-2 text-xs bg-slate-50 dark:bg-slate-900/50 rounded p-3 overflow-auto whitespace-pre-wrap text-slate-700 dark:text-slate-300"></pre>
+          </details>
+          <textarea id="prompt-essayPolish" rows="10" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-xs font-mono leading-relaxed" placeholder="留空则使用默认模板"></textarea>
+          <div class="mt-2 text-xs text-slate-500" data-prompt-placeholders="essayPolish"></div>
         </div>
       </div>
 

@@ -77,6 +77,9 @@ router.get('/prompts', (req, res) => {
     analyzeQuestion: { paperTitle: '(示例年份)', passage: '(示例原文)', stem: '(示例题干)', options: ['A', 'B', 'C', 'D'], answer: 'A' },
     analyzePassage:  { paperTitle: '(示例年份)', passage: '(示例原文)' },
     analyzeSentence: { sentence: '(示例句子)', passage: '(示例上下文)' },
+    decomposeEssay: { topic: '(示例作文题目)' },
+    generateEssay:   { topic: '(示例作文题目)', requirements: '(可选写作要求)' },
+    analyzeEssay:    { essay: '(示例范文全文)' },
   };
   const out = {};
   for (const name of Object.keys(PROMPTS)) {
@@ -94,7 +97,7 @@ router.get('/prompts', (req, res) => {
 // 字符串 trim 后为空的视为"恢复默认"
 router.post('/prompts', (req, res) => {
   const body = req.body?.prompts || {};
-  const allowed = new Set(['analyzeQuestion', 'analyzePassage', 'analyzeSentence']);
+  const allowed = new Set(['analyzeQuestion', 'analyzePassage', 'analyzeSentence', 'decomposeEssay', 'generateEssay', 'analyzeEssay', 'extractTopicFromImage', 'extractEssayFromImage', 'essayAnalyze', 'essayModelEssay', 'essayPolish']);
   const next = {};
   for (const [k, v] of Object.entries(body)) {
     if (!allowed.has(k) || typeof v !== 'string') continue;

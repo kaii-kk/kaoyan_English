@@ -50,7 +50,7 @@ export const config = {
 let savedProviders = [];
 
 // 用户自定义的提示词模板（运行时覆盖默认）
-let customPrompts = { analyzeQuestion: '', analyzePassage: '', analyzeSentence: '' };
+let customPrompts = { analyzeQuestion: '', analyzePassage: '', analyzeSentence: '', decomposeEssay: '', generateEssay: '', analyzeEssay: '', extractTopicFromImage: '', extractEssayFromImage: '', essayAnalyze: '', essayModelEssay: '', essayPolish: '' };
 
 // 启动时合并 data/config.json 覆盖项（运行时通过配置页保存的值）
 function loadOverrides() {
@@ -63,6 +63,14 @@ function loadOverrides() {
       if (typeof data.prompts.analyzeQuestion === 'string') customPrompts.analyzeQuestion = data.prompts.analyzeQuestion;
       if (typeof data.prompts.analyzePassage  === 'string') customPrompts.analyzePassage  = data.prompts.analyzePassage;
       if (typeof data.prompts.analyzeSentence === 'string') customPrompts.analyzeSentence = data.prompts.analyzeSentence;
+      if (typeof data.prompts.decomposeEssay === 'string') customPrompts.decomposeEssay = data.prompts.decomposeEssay;
+      if (typeof data.prompts.generateEssay  === 'string') customPrompts.generateEssay  = data.prompts.generateEssay;
+      if (typeof data.prompts.analyzeEssay   === 'string') customPrompts.analyzeEssay   = data.prompts.analyzeEssay;
+      if (typeof data.prompts.extractTopicFromImage === 'string') customPrompts.extractTopicFromImage = data.prompts.extractTopicFromImage;
+      if (typeof data.prompts.extractEssayFromImage === 'string') customPrompts.extractEssayFromImage = data.prompts.extractEssayFromImage;
+      if (typeof data.prompts.essayAnalyze   === 'string') customPrompts.essayAnalyze   = data.prompts.essayAnalyze;
+      if (typeof data.prompts.essayModelEssay === 'string') customPrompts.essayModelEssay = data.prompts.essayModelEssay;
+      if (typeof data.prompts.essayPolish    === 'string') customPrompts.essayPolish    = data.prompts.essayPolish;
     }
   } catch {
     /* 无覆盖文件，忽略 */
@@ -167,7 +175,7 @@ export function switchProvider(id) {
   const data = (() => { try { return JSON.parse(fs.readFileSync(config.configFile, 'utf-8')); } catch { return {}; } })();
   data.llm = { provider: p.id, baseUrl: p.baseUrl, model: p.model };
   data.providers = savedProviders;
-  if (customPrompts.analyzeQuestion || customPrompts.analyzePassage || customPrompts.analyzeSentence) {
+  if (customPrompts.analyzeQuestion || customPrompts.analyzePassage || customPrompts.analyzeSentence || customPrompts.decomposeEssay || customPrompts.generateEssay || customPrompts.analyzeEssay) {
     data.prompts = customPrompts;
   }
   fs.writeFileSync(config.configFile, JSON.stringify(data, null, 2), 'utf-8');
@@ -188,7 +196,7 @@ export function deleteProvider(id) {
     config.llm.apiKey = first.apiKey;
     data.llm = { provider: first.id, baseUrl: first.baseUrl, model: first.model };
   }
-  if (customPrompts.analyzeQuestion || customPrompts.analyzePassage || customPrompts.analyzeSentence) {
+  if (customPrompts.analyzeQuestion || customPrompts.analyzePassage || customPrompts.analyzeSentence || customPrompts.decomposeEssay || customPrompts.generateEssay || customPrompts.analyzeEssay) {
     data.prompts = customPrompts;
   }
   fs.writeFileSync(config.configFile, JSON.stringify(data, null, 2), 'utf-8');
