@@ -10,6 +10,25 @@
 
 ---
 
+## [1.1.1] - 2026-06-29
+
+### Added
+- **翻译引擎配置重构**：统一 `translateApis` 配置结构，支持按 provider 指定 API Key / Endpoint / 模型参数
+- **Ollama 支持**：新增 Ollama 作为翻译 LLM Provider，支持本地部署的开源模型；默认 endpoint `http://localhost:11434`，默认模型 `qwen3:1.7b`
+- **激活状态栏**：配置页面顶部新增激活列表（activation bar），显示所有已配置引擎的激活开关
+
+### Changed
+- **翻译引擎默认行为**：所有翻译引擎默认不激活，用户需手动激活；修复 deeplx/ollama 等有 configFields 的 keyless 引擎无法展开配置的问题
+- **LLM 翻译引擎**：必须先测试连通才能保存配置（防止无效 API Key 保存）；提示词默认文本以浅色显示，输入框留空可更改
+- **LLM Provider 管理**：允许删除所有 LLM provider（包括最后一个），删最后一个时重置为空状态
+
+### Fixed
+- 修复 LLM 翻译引擎删除失败（`api.delete` 缺少 Content-Type 头）
+- 首页微软词典字样优化（未配置时显示"有道词典默认"而非"未配置"）
+- 修复 `_computeConfigured` 对 keyless 但有 configFields 引擎的错误判断
+
+---
+
 ## [1.1.0] - 2026-06-23
 
 ### Added

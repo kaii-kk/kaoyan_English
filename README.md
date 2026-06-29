@@ -128,13 +128,12 @@ docker compose up -d --build       # 重新构建镜像后启动
 
 解析结果使用纯文本展示，禁用 Markdown 语法；前端自动高亮编号项（`1.` / `（1）`）、`【标签】`、关键短语与残留的 `**` 强调符号。
 
-9 个内置 Provider（OpenAI 兼容格式）：DeepSeek / OpenAI / Moonshot / 智谱 AI / 通义千问 / 腾讯混元 / MiniMax / 百川 / 自定义。
-
-在 `/config.html` 中选择 Provider，填写 API Key 即可启用。未配置时 LLM 走 Mock。
-
 ## 词典（划词翻译）
 
-查词链路：有道词典（中文释义）→ FreeDict（英文释义）→ Google Translate（翻译）。微软 Translator 可选填 Key 增强。
+多源翻译引擎，支持 30+ provider（Google / DeepL / 百度 / 火山引擎 / 腾讯云等），
+参考 [zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) 的降级策略设计：
+有道词典（中文释义）→ FreeDict（英文释义）→ Google Translate（翻译）。
+微软 Translator 可选填 Key 增强；支持 Ollama 本地模型。
 
 ## 真题数据 Pipeline
 
@@ -217,5 +216,6 @@ python merge_papers.py    # 输出每篇的 schema 完整性报告
 ## 致谢
 
 - [MinerU](https://github.com/opendatalab/MinerU) — 提供免费的 OCR 识别能力
+- [zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) — 多源翻译模块完整复刻，参考其 sentence-type provider 架构与降级策略
 - 有道词典 - 提供免费的词典服务
 - 真题内容源于网络，仅供个人学习参考
