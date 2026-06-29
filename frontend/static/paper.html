@@ -10,45 +10,78 @@
     if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark');
   </script>
   <link rel="stylesheet" href="/css/app.css" />
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
 </head>
-<body class="bg-slate-50 dark:bg-[#0c1222] text-slate-800 dark:text-slate-200 min-h-screen">
-  <nav class="sticky top-0 z-20 backdrop-blur bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-700/50">
+<body class="min-h-screen">
+  <nav class="sticky top-0 z-20 backdrop-blur bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-700/50 shrink-0">
     <div class="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between">
       <div class="flex items-center gap-3">
-        <a href="/" class="text-sm text-slate-500 hover:text-blue-600">← 返回</a>
+        <a href="/" class="text-sm" style="color:var(--text-secondary)">← 返回</a>
         <span id="paper-title" class="font-bold">加载中…</span>
       </div>
       <div class="flex items-center gap-4 text-sm">
-        <a href="/essay.html" class="hover:text-blue-600">作文辅助</a>
-        <a href="/wordbook.html" class="hover:text-blue-600">生词本</a>
-        <a href="/log.html" class="hover:text-blue-600">学习日志</a>
-        <a href="/config.html" class="hover:text-blue-600">API配置</a>
+        <a href="/essay.html" style="color:var(--text-secondary)">作文辅助</a>
+        <a href="/wordbook.html" style="color:var(--text-secondary)">生词本</a>
+        <a href="/log.html" style="color:var(--text-secondary)">学习日志</a>
+        <a href="/config.html" style="color:var(--text-secondary)">API配置</a>
         <button id="theme-toggle" class="px-2 py-1 rounded border border-slate-300 dark:border-slate-600">🌓</button>
       </div>
     </div>
   </nav>
 
-  <main class="max-w-7xl mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-6">
-    <section>
-      <div id="section-tabs" class="flex flex-wrap gap-2 mb-4"></div>
-      <div id="passage-box" class="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-sm selectable prose-passage"></div>
-      <div id="questions-box" class="mt-6 space-y-4"></div>
-    </section>
+  <!-- 三栏主布局 -->
+  <div class="page-shell flex" style="max-width:1600px;margin:0 auto;">
 
-    <aside class="lg:sticky lg:top-20 h-fit">
-      <div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm">
-        <div class="flex items-center justify-between mb-3">
-          <h3 class="font-bold">AI 辅助面板</h3>
-          <button id="analyze-passage" class="btn btn-ghost text-xs">解析本篇</button>
-        </div>
-        <div class="text-xs text-slate-500 mb-2">在原文中选中长难句后点击下方按钮：</div>
-        <button id="analyze-sentence" class="btn btn-primary w-full mb-3">分析选中长难句</button>
-        <div id="llm-output" class="prose-llm text-sm whitespace-pre-wrap bg-slate-50 dark:bg-slate-900/50 rounded-lg p-4 min-h-[200px] max-h-[60vh] overflow-auto"></div>
+    <!-- 左栏：题型导航 -->
+    <aside class="sidebar hidden lg:flex flex-col" id="left-sidebar">
+      <div class="sidebar-section">
+        <div class="sidebar-title">题型导航</div>
+        <div id="section-nav" class="flex flex-col gap-1"></div>
       </div>
     </aside>
-  </main>
 
-  <div id="word-popup"></div>
+    <!-- 中栏：阅读 -->
+    <main class="flex-1 px-6 py-6 min-w-0" style="max-width:860px">
+      <div id="section-tabs" class="flex flex-wrap gap-2 mb-5"></div>
+      <div id="passage-box" class="passage-panel selectable prose-passage"></div>
+      <div id="questions-box" class="mt-6 space-y-4"></div>
+    </main>
+
+    <!-- 右栏：AI 辅助面板 -->
+    <aside class="ai-panel hidden lg:flex flex-col" id="ai-panel">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="font-semibold" style="font-size:14px;color:var(--text-primary)">AI 辅助</h3>
+        <button id="analyze-passage" class="btn btn-ghost text-xs">全文解析</button>
+      </div>
+      <div class="flex items-center gap-1 mb-2">
+        <span id="history-index" class="text-xs mr-auto" style="color:var(--text-muted)">0/0</span>
+        <button id="history-prev" class="btn btn-ghost text-xs px-1">↑</button>
+        <button id="history-next" class="btn btn-ghost text-xs px-1">↓</button>
+        <button id="history-list" class="btn btn-ghost text-xs">list</button>
+      </div>
+      <div class="text-xs mb-2" style="color:var(--text-muted)">选中段落/句子后在弹出菜单中点击解析：</div>
+      <div id="llm-output" class="prose-llm text-sm whitespace-pre-wrap rounded-lg p-4 overflow-auto"
+           style="min-height:200px;max-height:55vh;background:var(--bg);color:var(--text-secondary)"></div>
+    </aside>
+  </div>
+
+  <!-- 划词气泡 -->
+  <div id="selection-popup" class="hidden fixed z-50 bg-white dark:bg-slate-800 rounded-xl shadow-xl border border-slate-200 dark:border-slate-700 p-3 text-sm" style="min-width:260px">
+    <div id="popup-selected" class="text-xs text-slate-500 mb-2 max-w-xs truncate"></div>
+    <div class="flex gap-2 flex-wrap items-center">
+      <button id="popup-dict" class="btn btn-ghost text-xs border border-slate-300 dark:border-slate-600 rounded-lg px-2 py-1">词典</button>
+      <select id="popup-translate-engine" class="text-xs border border-slate-300 dark:border-slate-600 rounded px-1 py-1 bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200">
+        <option value="">自动选择</option>
+      </select>
+      <button id="popup-translate" class="btn btn-ghost text-xs border border-slate-300 dark:border-slate-600 rounded-lg px-2 py-1">翻译</button>
+      <button id="popup-analyze" class="btn btn-ghost text-xs border border-slate-300 dark:border-slate-600 rounded-lg px-2 py-1">长难句解析</button>
+      <button id="popup-wordbook" class="btn btn-ghost text-xs border border-slate-300 dark:border-slate-600 rounded-lg px-2 py-1">+生词本</button>
+    </div>
+    <div id="popup-result" class="mt-2 text-xs text-slate-600 dark:text-slate-300 whitespace-pre-wrap hidden border-t border-slate-100 dark:border-slate-700 pt-2"></div>
+  </div>
+
+  <!-- 历史列表下拉 -->
+  <div id="history-dropdown" class="hidden fixed z-[60] bg-white dark:bg-slate-800 rounded-xl shadow-xl border border-slate-200 dark:border-slate-700 p-2 text-xs max-h-[300px] overflow-auto" style="min-width:280px"></div>
 
   <script src="/js/common.js"></script>
   <script src="/js/paper.js"></script>

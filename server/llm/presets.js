@@ -1,5 +1,6 @@
 // 内置 LLM Provider 预设（均为 OpenAI 兼容格式）
 // 模型列表筛选：仅保留文本/多模态对话模型（剔除 image/video/audio/tts/embedding/moderation/rerank 等）
+// 模型列表筛选：仅保留文本/多模态对话模型（剔除 image/video/audio/tts/embedding/moderation/rerank 等）
 // 更新日期：2026-06
 export const LLM_PRESETS = {
   deepseek: {
@@ -105,6 +106,82 @@ export const LLM_PRESETS = {
       'Baichuan4',
       'Baichuan3-Turbo',
       'Baichuan3-Turbo-128k',
+    ],
+  },
+  gemini: {
+    name: 'Google Gemini',
+    baseUrl: 'https://generativelanguage.googleapis.com/v1beta',
+    models: [
+      'gemini-2.5-flash',
+      'gemini-2.5-pro',
+      'gemini-2.0-flash',
+      'gemini-2.0-flash-exp',
+      'gemini-1.5-flash',
+      'gemini-1.5-flash-8b',
+      'gemini-1.5-pro',
+      'gemini-pro',
+    ],
+  },
+  siliconflow: {
+    name: '硅基流动 (SiliconFlow)',
+    baseUrl: 'https://api.siliconflow.cn/v1',
+    models: [
+      'Qwen/Qwen2.5-7B-Instruct',
+      'Qwen/Qwen2.5-14B-Instruct',
+      'Qwen/Qwen2.5-32B-Instruct',
+      'deepseek-ai/DeepSeek-V3',
+      'deepseek-ai/DeepSeek-R1',
+      'THUDM/GLM-4-9B-Chat',
+      '01-ai/Yi-1.5-9B-Chat',
+    ],
+  },
+  groq: {
+    name: 'Groq',
+    baseUrl: 'https://api.groq.com/openai/v1',
+    models: [
+      'llama-3.3-70b-versatile',
+      'llama-3.1-8b-instant',
+      'mixtral-8x7b-32768',
+      'gemma2-9b-it',
+    ],
+  },
+  together: {
+    name: 'Together.ai',
+    baseUrl: 'https://api.together.xyz/v1',
+    models: [
+      'meta-llama/Llama-3.3-70B-Instruct-Turbo',
+      'meta-llama/Llama-3.1-8B-Instruct',
+      'Qwen/Qwen2.5-72B-Instruct',
+      'deepseek-ai/DeepSeek-V3',
+      'mistralai/Mixtral-8x22B-Instruct',
+      'google/gemini-2.0-flash-exp',
+    ],
+  },
+  openrouter: {
+    name: 'OpenRouter',
+    baseUrl: 'https://openrouter.ai/api/v1',
+    models: [
+      'google/gemini-2.0-flash',
+      'google/gemini-2.5-flash',
+      'anthropic/claude-3.5-sonnet',
+      'anthropic/claude-3.5-haiku',
+      'openai/gpt-4o-mini',
+      'openai/gpt-4o',
+      'meta-llama/llama-3.3-70b-instruct',
+      'deepseek/deepseek-chat-v3',
+      'mistralai/mixtral-8x7b',
+    ],
+  },
+  ollama: {
+    name: 'Ollama (本地)',
+    baseUrl: 'http://localhost:11434/v1',
+    models: [
+      'llama3.3',
+      'llama3.1',
+      'qwen2.5',
+      'deepseek-v3',
+      'mistral',
+      'codellama',
     ],
   },
   custom: {

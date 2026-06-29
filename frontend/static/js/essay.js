@@ -57,6 +57,7 @@ async function init() {
   await Promise.all([loadSessions(), loadEssayPrompts()]);
   bindInputArea();
   bindPromptButtons();
+  loadTranslateEngines();
   bindSelectionPopup();
   bindWordPopup();
 }
@@ -174,7 +175,7 @@ function renderMessages() {
       <div class="max-w-[80%] rounded-xl px-4 py-3 text-sm ${m.role === 'user' ? 'bg-blue-600 text-white' : 'bg-slate-100 dark:bg-slate-700/60'}">
         <div class="text-xs opacity-60 mb-1">${m.role === 'user' ? '我' : 'AI'}</div>
         ${imgHtml}
-        <div class="whitespace-pre-wrap content-area">${highlightPlainText(escapeHtml(content))}</div>
+        <div class="whitespace-pre-wrap content-area">${renderLLM(content)}</div>
         ${thinkHtml}
       </div>
     </div>
@@ -418,13 +419,18 @@ function bindSelectionPopup() {
     if (!currentSelection) return;
     const resultEl = document.getElementById('popup-result');
     resultEl.classList.remove('hidden');
-    resultEl.innerHTML = '<span class="text-slate-400">查询中…</span>';
+    resultEl.innerHTML = '<span class="text-slate-400">翻译中…</span>';
     try {
-      const r = await api.get('/api/dict/lookup?word=' + encodeURIComponent(currentSelection));
-      const trs = (r.translations || []).map(t => `<div class="mb-1"><span class="text-slate-400">${escapeHtml(t.pos || '')}</span> ${escapeHtml(t.target || '')}</div>`).join('');
-      resultEl.innerHTML = trs || '无释义';
-    } catch {
-      resultEl.innerHTML = '查询失败';
+      const engine = document.getElementById('popup-translate-engine').value;
+      const url = '/api/dict/translate?text=' + encodeURIComponent(currentSelection) +
+        (engine ? '&engine=' + encodeURIComponent(engine) : '');
+      const r = await api.get(url);
+      if (r.error) { resultEl.innerHTML = '翻译失败：' + escapeHtml(r.error); return; }
+      const target = r.target || r.translatedText || '(空)';
+      const via = r.engine || '自动';
+      resultEl.innerHTML = `<div class="text-sm leading-relaxed">${escapeHtml(target)}</div><div class="mt-1 text-xs text-slate-400">via ${escapeHtml(via)}</div>`;
+    } catch (e) {
+      resultEl.innerHTML = '翻译失败：' + escapeHtml(e.message);
     }
   });
 
@@ -436,7 +442,7 @@ function bindSelectionPopup() {
     resultEl.innerHTML = '<span class="text-slate-400">解析中…</span>';
     try {
       const r = await api.post('/api/llm/analyze-sentence', { sentence: currentSelection });
-      resultEl.innerHTML = highlightPlainText(escapeHtml(stripThinkContent(r.result || '无结果')));
+      resultEl.innerHTML = renderLLM(stripThinkContent(r.result || '无结果'));
     } catch (e) {
       resultEl.innerHTML = '解析失败：' + escapeHtml(e.message);
     }
@@ -496,6 +502,23 @@ function makeId() {
 
 function escapeHtml(s) {
   return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+// 加载翻译引擎列表到下拉选择器
+async function loadTranslateEngines() {
+  try {
+    const r = await api.get('/api/dict/engines');
+    const sel = document.getElementById('popup-translate-engine');
+    if (!r.engines) return;
+    r.engines.forEach(e => {
+      const opt = document.createElement('option');
+      opt.value = e;
+      opt.textContent = e;
+      sel.appendChild(opt);
+    });
+  } catch {
+    // 引擎列表加载失败不影响主功能
+  }
 }
 
 // ── contenteditable placeholder ─────────────────────────────────────────

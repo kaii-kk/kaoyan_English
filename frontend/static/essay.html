@@ -10,21 +10,22 @@
     if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark');
   </script>
   <link rel="stylesheet" href="/css/app.css" />
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
 </head>
-<body class="bg-slate-50 dark:bg-[#0c1222] text-slate-800 dark:text-slate-200 min-h-screen flex flex-col">
+<body class="min-h-screen flex flex-col">
   <!-- 导航栏 -->
   <nav class="sticky top-0 z-20 backdrop-blur bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-700/50 shrink-0">
     <div class="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between">
       <div class="flex items-center gap-3">
-        <a href="/" class="text-sm text-slate-500 hover:text-blue-600">← 返回</a>
+        <a href="/" class="text-sm" style="color:var(--text-secondary)">← 返回</a>
         <span class="font-bold">作文辅助</span>
       </div>
       <div class="flex items-center gap-4 text-sm">
-        <a href="/" class="hover:text-blue-600">真题</a>
-        <a href="/essay.html" class="hover:text-blue-600 text-blue-600 font-medium">作文辅助</a>
-        <a href="/wordbook.html" class="hover:text-blue-600">生词本</a>
-        <a href="/log.html" class="hover:text-blue-600">学习日志</a>
-        <a href="/config.html" class="hover:text-blue-600">API配置</a>
+        <a href="/" style="color:var(--text-secondary)">真题</a>
+        <a href="/essay.html" style="color:var(--accent);font-weight:500">作文辅助</a>
+        <a href="/wordbook.html" style="color:var(--text-secondary)">生词本</a>
+        <a href="/log.html" style="color:var(--text-secondary)">学习日志</a>
+        <a href="/config.html" style="color:var(--text-secondary)">API配置</a>
         <button id="theme-toggle" class="px-2 py-1 rounded border border-slate-300 dark:border-slate-600">🌓</button>
       </div>
     </div>
@@ -46,21 +47,21 @@
     </aside>
 
     <!-- 右侧：消息区 + 输入区 -->
-    <div class="flex flex-col min-h-0 gap-3">
+    <div class="flex flex-col min-h-0">
 
       <!-- 消息区 -->
-      <div class="flex-1 min-h-0">
+      <div class="flex-1 min-h-0 pb-4">
         <div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm h-full flex flex-col min-h-0">
           <!-- 消息列表 -->
-          <div id="messages-container" class="flex-1 overflow-auto space-y-3 text-sm min-h-0">
+          <div id="messages-container" class="flex-1 overflow-auto space-y-3 text-sm min-h-0 pb-4">
             <div class="text-slate-400 text-xs text-center py-8">输入题目或范文，AI 将为你分析。</div>
           </div>
         </div>
       </div>
 
-      <!-- 输入区 -->
-      <div class="shrink-0">
-        <div class="bg-white dark:bg-slate-800 rounded-xl p-3 shadow-sm">
+      <!-- 输入区：悬浮在页面下部 -->
+      <div class="sticky bottom-0 z-10" style="background:var(--bg);padding-bottom:12px;padding-top:8px;">
+        <div class="rounded-xl p-3 shadow-sm border" style="background:var(--bg-elev);border-color:var(--border)">
           <!-- 图片预览（上传后显示在输入框上方） -->
           <div id="input-image-preview" class="hidden items-center gap-2 mb-2">
             <div class="relative inline-block">
@@ -88,9 +89,9 @@
           </div>
           <!-- 提示词按钮 -->
           <div class="flex flex-wrap gap-2 mt-2">
-            <button class="prompt-btn px-3 py-1 bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-200 rounded-lg text-xs hover:bg-purple-200 dark:hover:bg-purple-800/40 transition" data-prompt="题目解析" data-mode="analyze">📝 题目解析</button>
-            <button class="prompt-btn px-3 py-1 bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-200 rounded-lg text-xs hover:bg-green-200 dark:hover:bg-green-800/40 transition" data-prompt="范文解析" data-mode="essay">📚 范文解析</button>
-            <button class="prompt-btn px-3 py-1 bg-orange-100 dark:bg-orange-900/40 text-orange-700 dark:text-orange-200 rounded-lg text-xs hover:bg-orange-200 dark:hover:bg-orange-800/40 transition" data-prompt="润色修改" data-mode="polish">✍️ 润色修改</button>
+            <button class="prompt-btn px-3 py-1 rounded-lg text-xs transition" style="background:var(--accent-soft);color:var(--accent);border:1px solid transparent" data-prompt="题目解析" data-mode="analyze">📝 题目解析</button>
+            <button class="prompt-btn px-3 py-1 rounded-lg text-xs transition" style="background:var(--bg-overlay);color:var(--text-secondary);border:1px solid var(--border)" data-prompt="范文解析" data-mode="essay">📚 范文解析</button>
+            <button class="prompt-btn px-3 py-1 rounded-lg text-xs transition" style="background:var(--bg-overlay);color:var(--text-secondary);border:1px solid var(--border)" data-prompt="润色修改" data-mode="polish">✍️ 润色修改</button>
           </div>
         </div>
       </div>
@@ -98,9 +99,12 @@
   </div>
 
   <!-- 划词气泡：手动确认 -->
-  <div id="selection-popup" class="hidden fixed z-50 bg-white dark:bg-slate-800 rounded-xl shadow-xl border border-slate-200 dark:border-slate-700 p-3 text-sm" style="min-width:200px">
+  <div id="selection-popup" class="hidden fixed z-50 bg-white dark:bg-slate-800 rounded-xl shadow-xl border border-slate-200 dark:border-slate-700 p-3 text-sm" style="min-width:220px">
     <div id="popup-selected" class="text-xs text-slate-500 mb-2 max-w-xs truncate"></div>
-    <div class="flex gap-2 flex-wrap">
+    <div class="flex gap-2 flex-wrap items-center">
+      <select id="popup-translate-engine" class="text-xs border border-slate-300 dark:border-slate-600 rounded px-1 py-1 bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200">
+        <option value="">自动选择</option>
+      </select>
       <button id="popup-translate" class="btn btn-ghost text-xs border border-slate-300 dark:border-slate-600 rounded-lg px-2 py-1">翻译</button>
       <button id="popup-analyze" class="btn btn-ghost text-xs border border-slate-300 dark:border-slate-600 rounded-lg px-2 py-1">长难句解析</button>
     </div>

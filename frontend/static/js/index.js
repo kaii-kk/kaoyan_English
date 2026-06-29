@@ -10,8 +10,8 @@ async function init() {
   const status = await api.get('/api/status');
   const s = document.getElementById('status');
   const bits = [];
-  bits.push(status.llm ? '✅ 大模型已配置' : '⚠️ 大模型未配置(走 Mock)');
-  bits.push(status.dict ? '✅ 微软词典已配置' : '⚠️ 微软词典未配置(走兜底)');
+  bits.push(status.llm ? '✅ 大模型已配置' : '⚠️ 大模型未配置');
+  bits.push(status.dict ? '✅ 微软词典已配置' : '🔤 有道词典（默认）');
   bits.push(status.papersLoaded ? '✅ 真题已加载' : '⚠️ 未找到真题数据，请先运行爬虫');
   s.innerHTML = bits.map((b) => `<span class="mr-3">${b}</span>`).join('');
 

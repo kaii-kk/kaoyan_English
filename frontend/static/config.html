@@ -11,7 +11,7 @@
   </script>
   <link rel="stylesheet" href="/css/app.css" />
 </head>
-<body class="bg-slate-50 dark:bg-[#0c1222] text-slate-800 dark:text-slate-200 min-h-screen">
+<body class="min-h-screen">
   <nav class="sticky top-0 z-20 backdrop-blur bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-700/50">
     <div class="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
       <div class="flex items-center gap-3">
@@ -104,6 +104,103 @@
           <button id="cancel-edit" class="btn btn-ghost hidden">取消</button>
           <span id="llm-msg" class="text-xs"></span>
         </div>
+      </div>
+    </section>
+
+    <!-- 词典配置（上移：第二位） -->
+    <section class="bg-white dark:bg-[#162032] rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-700/50">
+      <h2 class="font-bold text-lg text-slate-900 dark:text-slate-100 mb-1">词典源（划词翻译）</h2>
+      <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">默认使用有道词典，可选填微软 Key 增强</p>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mb-4 text-xs" id="dict-status"></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-slate-200 dark:border-slate-700/50">
+        <div>
+          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+            微软 Translator Key
+            <span id="ms-key-badge" class="key-status-badge ml-2 hidden">已配置</span>
+          </label>
+          <div class="relative">
+            <input id="ms-key" type="password" autocomplete="off" class="w-full px-3 py-2 pr-10 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 text-sm font-mono" placeholder="留空不修改" />
+            <button type="button" class="ms-toggle absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400 hover:text-blue-500 transition-colors">
+              <span id="ms-toggle-icons">
+                <svg class="eye-open w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                <svg class="eye-closed w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Region</label>
+          <input id="ms-region" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-sm" placeholder="eastasia" />
+        </div>
+      </div>
+      <div class="flex items-center gap-2 pt-4">
+        <button id="save-dict" class="btn btn-primary">保存</button>
+        <span id="dict-msg" class="text-xs"></span>
+      </div>
+    </section>
+
+    <!-- 翻译引擎激活管理条 -->
+    <section id="translate-activation-bar" class="bg-white dark:bg-[#162032] rounded-xl p-4 shadow-sm border border-slate-200 dark:border-slate-700/50">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="font-bold text-base text-slate-900 dark:text-slate-100">翻译引擎</h2>
+        <span class="text-xs text-slate-400">灰色 = 已配置未激活</span>
+      </div>
+      <div id="activation-list" class="flex flex-wrap gap-2"></div>
+    </section>
+
+    <!-- 翻译API配置（新 Provider 数据模型） -->
+    <section id="translate-apis-section" class="bg-white dark:bg-[#162032] rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-700/50">
+      <div class="flex items-center justify-between mb-1">
+        <h2 class="font-bold text-lg text-slate-900 dark:text-slate-100">翻译API（句子翻译）</h2>
+      </div>
+
+      <!-- Statistics Bar -->
+      <div id="provider-stats" class="stats-bar flex flex-wrap gap-3 mb-4 p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/50">
+        <span class="text-xs text-slate-600 dark:text-slate-300">🟢 <strong>已激活</strong>：<span id="stat-active" class="font-bold text-emerald-600 dark:text-emerald-400">0</span></span>
+        <span class="text-xs text-slate-600 dark:text-slate-300">🟡 <strong>已配置未激活</strong>：<span id="stat-configured" class="font-bold text-amber-600 dark:text-amber-400">0</span></span>
+        <span class="text-xs text-slate-600 dark:text-slate-300">⚪ <strong>未配置</strong>：<span id="stat-unconfigured" class="font-bold text-slate-500">0</span></span>
+      </div>
+
+      <!-- Provider Card Grid — dynamically rendered by JS -->
+      <div id="provider-cards-grid" class="space-y-3 mb-4"></div>
+
+      <!-- 全局代理 -->
+      <details class="mb-3 border border-blue-200 dark:border-blue-800 rounded-lg">
+        <summary class="px-4 py-2 cursor-pointer text-sm font-semibold text-blue-700 dark:text-blue-300 hover:bg-blue-50 dark:hover:bg-blue-900/20 rounded-lg">🌐 全局代理（海外翻译引擎走此代理）</summary>
+        <div class="px-4 pb-4 pt-2">
+          <label class="text-xs text-slate-500 dark:text-slate-400 mb-1 block">代理地址</label>
+          <input id="proxy-url" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-sm font-mono" placeholder="http://127.0.0.1:7890 或环境变量 HTTPS_PROXY" />
+        </div>
+      </details>
+
+      <!-- LLM 翻译引擎折叠 -->
+      <details class="mb-2 border border-violet-200 dark:border-violet-800 rounded-lg" open>
+        <summary class="px-4 py-2 cursor-pointer text-sm font-semibold text-violet-700 dark:text-violet-300 hover:bg-violet-50 dark:hover:bg-violet-900/20">🤖 LLM 翻译引擎（API + 提示词 + Temperature）</summary>
+        <div class="p-4">
+          <p class="text-xs text-slate-500 dark:text-slate-400 mb-3">
+            每个 LLM 翻译引擎独立配置。保存配置后需手动激活。可同时启用多个引擎，按 fallback 链顺序尝试。
+          </p>
+          <div id="translate-llm-list" class="space-y-2 mb-3"></div>
+          <div class="flex flex-wrap gap-2 items-center mb-3 pt-3 border-t border-slate-200 dark:border-slate-700/50">
+            <span class="text-xs text-slate-500">新增 LLM 翻译引擎：</span>
+            <select id="add-tllm-preset" class="rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2 text-xs">
+              <option value="">选择预设...</option>
+              <option value="gemini">Gemini</option>
+              <option value="siliconflow">硅基流动</option>
+              <option value="groq">Groq</option>
+              <option value="together">Together.ai</option>
+              <option value="openrouter">OpenRouter</option>
+              <option value="ollama">Ollama (本地)</option>
+              <option value="custom">自定义 OpenAI 兼容</option>
+            </select>
+            <button id="add-tllm-btn" class="btn btn-sm bg-violet-600 text-white rounded-lg px-3 py-1.5 text-xs font-semibold">+ 新建引擎</button>
+          </div>
+        </div>
+      </details>
+
+      <div class="flex items-center gap-2 pt-4 mt-4 border-t border-slate-200 dark:border-slate-700/50">
+        <button id="save-translate-apis" class="btn btn-primary">保存全部翻译配置</button>
+        <span id="translate-apis-msg" class="text-xs"></span>
       </div>
     </section>
 
@@ -322,37 +419,6 @@
     </section>
 
     <!-- 词典配置 -->
-    <section class="bg-white dark:bg-[#162032] rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-700/50">
-      <h2 class="font-bold text-lg text-slate-900 dark:text-slate-100 mb-1">词典源（划词翻译）</h2>
-      <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">默认使用有道词典，可选填微软 Key 增强</p>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mb-4 text-xs" id="dict-status"></div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-slate-200 dark:border-slate-700/50">
-        <div>
-          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">
-            微软 Translator Key
-            <span id="ms-key-badge" class="key-status-badge ml-2 hidden">已配置</span>
-          </label>
-          <div class="relative">
-            <input id="ms-key" type="password" autocomplete="off" class="w-full px-3 py-2 pr-10 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 text-sm font-mono" placeholder="留空不修改" />
-            <button type="button" class="ms-toggle absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400 hover:text-blue-500 transition-colors">
-              <span id="ms-toggle-icons">
-                <svg class="eye-open w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-                <svg class="eye-closed w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
-              </span>
-            </button>
-          </div>
-        </div>
-        <div>
-          <label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5">Region</label>
-          <input id="ms-region" class="w-full rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2.5 text-sm" placeholder="eastasia" />
-        </div>
-      </div>
-      <div class="flex items-center gap-2 pt-4">
-        <button id="save-dict" class="btn btn-primary">保存</button>
-        <span id="dict-msg" class="text-xs"></span>
-      </div>
-    </section>
-
     <p class="text-xs text-slate-400 dark:text-slate-500">配置持久化到 <code class="bg-slate-100 dark:bg-slate-800 px-1 py-0.5 rounded">data/config.json</code>，运行时即时生效。</p>
   </main>
 

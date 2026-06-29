@@ -113,7 +113,16 @@ router.post('/continue', async (req, res) => {
   saveSessions(sessions);
 
   // system prompt
-  const systemPrompt = '你是一个考研英语作文辅导老师，擅长分析题目、给出写作思路、推荐高分句式和词汇短语，并按要求生成范文。';
+  const systemPrompt = `你是一个考研英语作文辅导老师，擅长分析题目、给出写作思路、推荐高分句式和词汇短语，并按要求生成范文。
+
+输出格式要求：
+- 模块标题用 <h3>【模块名】</h3> 包裹
+- 段落正文用 <p>...</p> 包裹
+- 编号列表用 <ol><li>...</li></ol>，无序要点用 <ul><li>...</li></ul>
+- 强调用 <strong>...</strong>，英文单词/短语可加 <code>...</code>
+- 表格用 <table><thead><tr><th>...</th></tr></thead><tbody><tr><td>...</td></tr></tbody></table>
+- 严禁输出 Markdown 语法（**加粗**、# 标题、- 列表、\`\`\`代码块）
+- 严禁输出 <script>、<style>、<iframe> 等危险标签`;
 
   // 构建 LLM messages（包含完整对话历史，实现多轮对话）
   const llmMessages = [{ role: 'system', content: systemPrompt }];

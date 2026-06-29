@@ -1,9 +1,39 @@
 // 默认 LLM 提示词模板（命名函数形式，方便单独复用 / 文档化 / 单测）
 
-// 统一收尾：禁止使用 Markdown 语法，避免前端纯文本展示出现裸符号
+// 统一收尾：直接输出结构化 HTML 片段以便前端正确渲染
 const NO_MARKDOWN_TAIL = `
-（请直接输出纯文本内容，不要使用 Markdown 语法如 **加粗**、# 标题、- 列表、代码块、链接等；
-用阿拉伯数字编号（如 1. 2.）和换行来组织段落结构。）`;
+（请直接输出结构化 HTML 片段以便前端正确渲染：
+  - 段落用 <p>...</p> 包裹（也可直接换行）
+  - 标题/模块名用 <h3>...</h3>（也可继续用【xxx】）
+  - 列表用 <ul><li>...</li></ul> 或 <ol><li>...</li></ol>
+  - 加粗用 <strong>...</strong>，斜体用 <em>...</em>
+  - 行内代码用 <code>...</code>，代码块用 <pre><code>...</code></pre>
+  - 引用用 <blockquote>...</blockquote>
+  - 严禁输出 <script>、<style>、<iframe> 等危险标签
+  - 严禁输出 <a href="javascript:..."> 等危险链接
+  - 严禁使用 Markdown 语法（如 **加粗**、# 标题、- 列表、代码块），统一用 HTML 标签
+示例：
+<h3>【参考答案】</h3>
+<p>1. 题型判断：这是一道细节题。</p>
+<ul>
+  <li>定位原文：第2段第3句。</li>
+  <li>关键信息：<strong>artificial intelligence</strong>。</li>
+</ul>
+）`;
+
+// 作文辅助专用：HTML 输出指令（轻量版——作文输出以【】标签结构为主，HTML 增强可读性）
+const HTML_OUTPUT_TAIL = `
+（输出格式要求：
+  - 每个模块标题用 <h3>【模块名】</h3> 包裹
+  - 段落正文用 <p>...</p> 包裹
+  - 编号列表用 <ol><li>...</li></ol>
+  - 无序要点用 <ul><li>...</li></ul>
+  - 强调用 <strong>...</strong>
+  - 表格用 <table><thead><tr><th>列1</th><th>列2</th></tr></thead><tbody>...</tbody></table>
+  - 英文单词/短语可加 <code>...</code>
+  - 严禁输出 Markdown 语法（**加粗**、# 标题、- 列表、代码块等）
+  - 严禁输出 <script>、<style>、<iframe> 等危险标签
+）`;
 
 function analyzeQuestion(ctx) {
   return `你是一名考研英语辅导老师。请分析下面这道阅读题。
@@ -43,12 +73,46 @@ function analyzeSentence(ctx) {
 【句子】${ctx.sentence}
 ${ctx.passage ? `【上下文】${ctx.passage}` : ''}
 
-请输出：
-1. 参考译文
-2. 句子主干（主谓宾/主系表）
-3. 从句与修饰成分逐层拆解
-4. 关键语法点
-5. 难词释义（如有）
+请输出结构化 HTML：
+1. <h3>【参考译文】</h3> + <p>译文</p>
+2. <h3>【句子主干】</h3> + <p>主谓宾/主系表</p>
+3. <h3>【从句与修饰】</h3> + <ul><li>逐层拆解</li></ul>
+4. <h3>【关键语法点】</h3> + <ul><li>...</li></ul>
+5. <h3>【难词释义】</h3> + <table>（列：英文 / 中文释义 / 词性 / 例句，至少3-5行）
+
+用中文，结构化呈现。${NO_MARKDOWN_TAIL}`;
+}
+
+function translateText(ctx) {
+  return `你是一名考研英语翻译专家。请将下面的英文内容翻译成通顺自然的中文。
+
+【英文内容】
+${ctx.text}
+${ctx.context ? `\n【上下文】\n${ctx.context}` : ''}
+
+请输出结构化 HTML：
+1. <h3>【完整译文】</h3> + <p>通顺自然的中文译文</p>
+2. <h3>【关键短语与术语】</h3> + <ul><li>短语 / 中文释义</li></ul>（5-8 个）
+3. <h3>【翻译要点】</h3> + <ul><li>词性转换 / 语序调整 / 增译 / 省译等技巧说明</li></ul>
+
+用中文，结构化呈现。${NO_MARKDOWN_TAIL}`;
+}
+
+function analyzeTranslation(ctx) {
+  return `你是一名考研英语翻译专家。请分析下面这道翻译题。
+
+【年份/科目】${ctx.paperTitle || ''}
+${ctx.passage ? `【上下文段落】\n${ctx.passage}\n` : ''}
+
+【待翻译句子 ${ctx.num ? `（第 ${ctx.num} 题）` : ''}】
+${ctx.sentence}
+
+请输出结构化 HTML：
+1. <h3>【参考译文】</h3> + <p>通顺自然的中文译文，符合考研标准</p>
+2. <h3>【关键术语表】</h3> + <table>（列：英文 / 中文释义 / 词性，至少 3-5 行）
+3. <h3>【翻译技巧】</h3> + <ul><li>说明采用了哪些翻译技巧：词性转换 / 语序调整 / 增译 / 省译 / 拆分 / 倒译 等</li></ul>
+4. <h3>【易错点】</h3> + <ul><li>...</li></ul>
+
 用中文，结构化呈现。${NO_MARKDOWN_TAIL}`;
 }
 
@@ -163,7 +227,7 @@ ${inputSection}
 1. ...
 2. ...
 
-请用中文输出，条理清晰，结构完整。不要使用 Markdown 语法（如 **加粗**、# 标题、- 列表）；用阿拉伯数字编号和【】标签来组织内容。`;
+请用中文输出，条理清晰，结构完整。${HTML_OUTPUT_TAIL}`;
 }
 
 function essayModelEssay(ctx) {
@@ -215,7 +279,7 @@ ${inputSection}
 【仿写要点】（如果要仿写这篇范文的风格，需要抓住哪几个核心特征）
 1. ...
 
-请用中文输出，条理清晰，分析深入。不要使用 Markdown 语法（如 **加粗**、# 标题、- 列表）；用阿拉伯数字编号和【】标签来组织内容。`;
+请用中文输出，条理清晰，分析深入。${HTML_OUTPUT_TAIL}`;
 }
 
 function essayPolish(ctx) {
@@ -283,10 +347,28 @@ ${inputSection}
 1. ...
 2. ...
 
-请用中文输出，修改建议要具体可操作。不要使用 Markdown 语法（如 **加粗**、# 标题、- 列表）；用阿拉伯数字编号和【】标签来组织内容。`;
+请用中文输出，修改建议要具体可操作。${HTML_OUTPUT_TAIL}`;
 }
 
-export const PROMPTS = { analyzeQuestion, analyzePassage, analyzeSentence, decomposeEssay, generateEssay, analyzeEssay, extractTopicFromImage, extractEssayFromImage, essayAnalyze, essayModelEssay, essayPolish };
+// LLM 翻译默认提示词（要求 JSON 结构化输出）
+function llmTranslate(ctx) {
+  const from = ctx.langFrom || 'en';
+  const to = ctx.langTo || 'zh';
+  const text = ctx.text || '';
+  const context = ctx.context ? `\n\nContext (for reference only, do not translate):\n${ctx.context}` : '';
+  return `You are a professional translator. Translate the following text from ${from} to ${to}.
+
+Strict output requirements:
+- Reply with a JSON object ONLY, no other text before or after
+- The JSON must have a "translation" field with the translated text
+- No explanations, no reasoning, no notes, no markdown fences
+- Just the raw JSON like: {"translation": "your translation here"}
+
+Text to translate:
+${text}${context}`;
+}
+
+export const PROMPTS = { analyzeQuestion, analyzePassage, analyzeSentence, translateText, analyzeTranslation, decomposeEssay, generateEssay, analyzeEssay, extractTopicFromImage, extractEssayFromImage, essayAnalyze, essayModelEssay, essayPolish, llmTranslate };
 
 // 每个提示词可用的占位符说明（暴露给前端配置页）
 export const PROMPT_PLACEHOLDERS = {
@@ -304,6 +386,22 @@ export const PROMPT_PLACEHOLDERS = {
   analyzeSentence: [
     { name: 'sentence', desc: '选中的长难句' },
     { name: 'passage',  desc: '上下文（可能为空）' },
+  ],
+  translateText: [
+    { name: 'text',    desc: '需要翻译的英文内容' },
+    { name: 'context', desc: '上下文（可能为空）' },
+  ],
+  analyzeTranslation: [
+    { name: 'paperTitle', desc: '试卷年份/科目标题' },
+    { name: 'passage',    desc: '上下文段落（可能为空）' },
+    { name: 'sentence',   desc: '待翻译的英文句子' },
+    { name: 'num',        desc: '题号（可选）' },
+  ],
+  llmTranslate: [
+    { name: 'langFrom', desc: '源语言代码（如 en）' },
+    { name: 'langTo',   desc: '目标语言代码（如 zh）' },
+    { name: 'text',     desc: '需要翻译的英文内容' },
+    { name: 'context',  desc: '上下文（可选）' },
   ],
   decomposeEssay: [
     { name: 'topic', desc: '作文题目' },

@@ -2,6 +2,9 @@ let presets = {};
 let savedProviders = [];
 let activeProvider = null;
 let promptDefaults = {};
+let providers = [];       // New: unified provider array
+let llmProviders = [];   // New: unified LLM provider array
+let testedLLMIds = new Set(); // 记录已测试通过的 LLM id（会话级）
 
 async function init() {
   const pData = await api.get('/api/config/llm-presets');
@@ -9,6 +12,7 @@ async function init() {
   await loadConfig();
   renderUI();
   bindEvents();
+  bindActivationToggle();
   await loadPrompts();
   bindPromptEvents();
 }
@@ -21,12 +25,571 @@ async function loadConfig() {
   document.getElementById('ms-region').value = s.msTranslator?.region || '';
   updateKeyBadge('ms-key-badge', s.msTranslator?.hasKey);
   renderDictStatus(s);
+
+  // New: use providers array
+  providers = s.providers || [];
+  llmProviders = s.llmProviders || [];
+
+  // Proxy
+  document.getElementById('proxy-url').value = s.proxy?.url || '';
+
+  renderProviderCards();
+  await loadTranslateLLMs();
 }
+
+// ──────────────────────────────────────────
+// Top Activation Bar
+// ──────────────────────────────────────────
+
+function getSortedConfiguredEngines() {
+  const regular = providers.filter(p => p.configured).map(p => ({ ...p, _isLLM: false }));
+  const llm = llmProviders.filter(p => p.configured).map(p => ({ ...p, _isLLM: true }));
+  return [...regular, ...llm].sort((a, b) => {
+    if (a.enabled !== b.enabled) return a.enabled ? -1 : 1;
+    return (a.order ?? 999) - (b.order ?? 999);
+  });
+}
+
+function renderActivationList() {
+  const list = document.getElementById('activation-list');
+  if (!list) return;
+  const engines = getSortedConfiguredEngines();
+  if (!engines.length) {
+    list.innerHTML = '<span class="text-xs text-slate-400 italic">暂无已配置的翻译引擎</span>';
+    return;
+  }
+  list.innerHTML = engines.map(e => {
+    const id = escapeHtml(e.id);
+    const name = escapeHtml(e.name);
+    const isActive = e.enabled;
+    const isLLM = e._isLLM;
+    const icon = isLLM ? '🤖' : '🔤';
+    return `<button data-activation-toggle="${id}" data-type="${isLLM ? 'llm' : 'regular'}"
+      class="activation-pill ${isActive ? 'active' : 'inactive'}">
+      ${icon}<span>${name}</span>
+    </button>`;
+  }).join('');
+}
+
+function bindActivationToggle() {
+  const list = document.getElementById('activation-list');
+  if (!list) return;
+  list.addEventListener('click', async e => {
+    const btn = e.target.closest('[data-activation-toggle]');
+    if (!btn) return;
+    const id = btn.dataset.activationToggle;
+    const isLLM = btn.dataset.type === 'llm';
+    const currentlyActive = btn.classList.contains('active');
+    const targetEnabled = !currentlyActive;
+    try {
+      if (isLLM) {
+        await api.post(`/api/config/llm-provider/${encodeURIComponent(id)}/enabled`, { enabled: targetEnabled });
+        await loadTranslateLLMs();
+      } else {
+        if (targetEnabled) {
+          const r = await api.post(`/api/config/provider/${encodeURIComponent(id)}/activate`);
+          if (r.ok) providers = r.providers || [];
+        } else {
+          const r = await api.post(`/api/config/provider/${encodeURIComponent(id)}/deactivate`);
+          if (r.ok) providers = r.providers || [];
+        }
+        renderProviderCards();
+      }
+    } catch (err) {
+      alert('操作失败：' + err.message);
+    }
+  });
+}
+
+function syncUI() {
+  renderActivationList();
+}
+
+// ──────────────────────────────────────────
+// Provider Card Rendering (three-state)
+// ──────────────────────────────────────────
+
+function renderProviderCards() {
+  const grid = document.getElementById('provider-cards-grid');
+  if (!grid) return;
+
+  // Sort: keyless first, then enabled by order, then alphabetical
+  const sorted = [...providers].sort((a, b) => {
+    if (a.needKey !== b.needKey) return a.needKey ? 1 : -1;
+    if (a.enabled !== b.enabled) return a.enabled ? -1 : 1;
+    if (a.enabled && a.order !== null && b.order !== null) return a.order - b.order;
+    return a.name.localeCompare(b.name);
+  });
+
+  grid.innerHTML = sorted.map(p => renderProviderCard(p)).join('');
+  bindProviderCardEvents();
+  updateStats();
+  syncUI();
+}
+
+function renderProviderCard(p) {
+  const state = p.enabled ? 'active' : (p.configured ? 'configured' : 'unconfigured');
+  const stateLabel = p.enabled ? '已激活' : (p.configured ? '已配置未激活' : '未配置');
+  const stateClass = `state-badge ${state}`;
+  const borderClass = state === 'active' ? 'provider-card active' : (state === 'configured' ? 'provider-card configured' : 'provider-card unconfigured');
+
+  // Config fields for providers that need configuration
+  let configFieldsHtml = '';
+  if (p.configFields?.length) {
+    configFieldsHtml = renderConfigFields(p);
+  }
+
+  // Action buttons
+  let actionsHtml = '';
+  if (p.configFields?.length) {
+    // Save button (visible for providers that need config fields)
+    actionsHtml += `<button data-provider-save="${p.id}" class="p-btn-save">💾 保存配置</button>`;
+  }
+  if (p.configured && !p.enabled) {
+    actionsHtml += `<button data-provider-activate="${p.id}" class="p-btn-activate">✅ 激活</button>`;
+  }
+  if (p.enabled) {
+    actionsHtml += `<button data-provider-deactivate="${p.id}" class="p-btn-deactivate">⏸ 取消激活</button>`;
+  }
+
+  const needKeyIcon = p.needKey ? '🔑' : '🆓';
+  const orderBadge = p.enabled && p.order ? `<span class="text-[10px] text-slate-400">#${p.order}</span>` : '';
+
+  return `<div class="${borderClass}" data-provider-id="${p.id}">
+    <div class="p-header" data-provider-expand="${p.id}">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="text-sm">${needKeyIcon}</span>
+        <span class="text-sm font-semibold text-slate-800 dark:text-slate-100 truncate">${escapeHtml(p.name)}</span>
+        <span class="${stateClass}">${stateLabel}</span>
+        ${orderBadge}
+      </div>
+      <span class="text-[10px] text-slate-400 transition-transform" data-arrow="${p.id}">▸</span>
+    </div>
+    <div class="p-body hidden" data-panel="${p.id}">
+      ${configFieldsHtml}
+      ${actionsHtml ? `<div class="p-actions">${actionsHtml}</div>` : ''}
+      <span data-provider-msg="${p.id}" class="text-[11px] ml-2"></span>
+    </div>
+  </div>`;
+}
+
+function renderConfigFields(p) {
+  // Render credential input fields based on provider config
+  const config = p.config || {};
+  const keyMask = config._keyMask || '';
+
+  // Build a reasonable set of fields based on known provider patterns
+  const knownFields = {
+    aliyun:       ['accessKeyId', 'accessKeySecret'],
+    baidu:        ['appid', 'key'],
+    deepl:        ['key'],
+    microsoft:    ['key', 'region'],
+    tencent:      ['secretId', 'secretKey', 'region', 'projectId'],
+    huoshan:      ['accessKeyId', 'accessKeySecret'],
+    youdao:       ['appid', 'appkey'],
+    youdaozhiyun: ['appid', 'appkey'],
+    caiyun:       ['token'],
+    xftrans:      ['appid', 'apiSecret', 'apiKey'],
+    niutrans:     ['apikey', 'endpoint'],
+    nllb:         ['endpoint'],
+    openl:        ['services', 'apikey'],
+    qwenmt:       ['apikey', 'endpoint', 'model'],
+    mtranserver:  ['endpoint', 'token'],
+    deeplcustom:  ['endpoint'],
+    libretranslate: ['url', 'key'],
+    gemini:       ['apikey', 'endpoint'],
+    chatgpt:      ['apikey', 'endpoint', 'model'],
+    claude:       ['apikey', 'endpoint', 'model'],
+    deeplx:       ['endpoint'],
+    ollama:       ['endpoint', 'model'],
+  };
+
+  const fields = knownFields[p.id] || Object.keys(config).filter(k => k !== '_keyMask');
+
+  let html = '<div class="p-config-fields">';
+  for (const field of fields) {
+    const isSecret = /key|secret|token|password/i.test(field);
+    const val = config[field] || '';
+    const maskedVal = isSecret && val ? '••••••••' : val;
+    html += `<div>
+      <label class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">${field}</label>
+      <input data-provider-field="${p.id}" data-field="${field}" type="${isSecret ? 'password' : 'text'}"
+        value="${escapeHtml(isSecret ? '' : val)}"
+        placeholder="${isSecret && val ? '已配置（留空保持不变）' : field}"
+        class="mt-0.5" />
+    </div>`;
+  }
+  // Special: NLLB model select
+  if (p.id === 'nllb') {
+    html += `<div>
+      <label class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">model</label>
+      <select data-provider-field="${p.id}" data-field="model">
+        <option value="nllb-api" ${config.model === 'nllb-api' ? 'selected' : ''}>nllb-api</option>
+        <option value="nllb-serve" ${config.model === 'nllb-serve' ? 'selected' : ''}>nllb-serve REST API</option>
+      </select>
+    </div>`;
+  }
+  // Special: xftrans engine select
+  if (p.id === 'xftrans') {
+    html += `<div>
+      <label class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">engine</label>
+      <select data-provider-field="${p.id}" data-field="engine">
+        <option value="" ${!config.engine ? 'selected' : ''}>xftrans</option>
+        <option value="niutrans" ${config.engine === 'niutrans' ? 'selected' : ''}>niutrans</option>
+      </select>
+    </div>`;
+  }
+  html += '</div>';
+  return html;
+}
+
+function updateStats() {
+  const active = providers.filter(p => p.enabled).length;
+  const configuredInactive = providers.filter(p => p.configured && !p.enabled).length;
+  const unconfigured = providers.filter(p => !p.configured).length;
+
+  const elActive = document.getElementById('stat-active');
+  const elConfigured = document.getElementById('stat-configured');
+  const elUnconfigured = document.getElementById('stat-unconfigured');
+  if (elActive) elActive.textContent = active;
+  if (elConfigured) elConfigured.textContent = configuredInactive;
+  if (elUnconfigured) elUnconfigured.textContent = unconfigured;
+}
+
+function bindProviderCardEvents() {
+  const grid = document.getElementById('provider-cards-grid');
+  if (!grid) return;
+
+  // Expand/collapse
+  grid.addEventListener('click', e => {
+    const header = e.target.closest('[data-provider-expand]');
+    if (!header) return;
+    const id = header.dataset.providerExpand;
+    const panel = grid.querySelector(`[data-panel="${id}"]`);
+    const arrow = grid.querySelector(`[data-arrow="${id}"]`);
+    if (!panel) return;
+    const open = !panel.classList.contains('hidden');
+    panel.classList.toggle('hidden', open);
+    if (arrow) arrow.textContent = open ? '▸' : '▾';
+  });
+
+  // Activate
+  grid.addEventListener('click', async e => {
+    const btn = e.target.closest('[data-provider-activate]');
+    if (!btn) return;
+    const id = btn.dataset.providerActivate;
+    try {
+      const r = await api.post(`/api/config/provider/${encodeURIComponent(id)}/activate`);
+      if (r.ok) {
+        providers = r.providers || [];
+        renderProviderCards();
+      }
+    } catch (err) {
+      alert('激活失败：' + err.message);
+    }
+  });
+
+  // Deactivate
+  grid.addEventListener('click', async e => {
+    const btn = e.target.closest('[data-provider-deactivate]');
+    if (!btn) return;
+    const id = btn.dataset.providerDeactivate;
+    try {
+      const r = await api.post(`/api/config/provider/${encodeURIComponent(id)}/deactivate`);
+      if (r.ok) {
+        providers = r.providers || [];
+        renderProviderCards();
+      }
+    } catch (err) {
+      alert('取消激活失败：' + err.message);
+    }
+  });
+
+  // Save config
+  grid.addEventListener('click', async e => {
+    const btn = e.target.closest('[data-provider-save]');
+    if (!btn) return;
+    const id = btn.dataset.providerSave;
+    const card = grid.querySelector(`[data-provider-id="${id}"]`);
+    const msgEl = card?.querySelector(`[data-provider-msg="${id}"]`);
+
+    // Collect config fields
+    const config = {};
+    const fields = card?.querySelectorAll(`[data-provider-field="${id}"]`);
+    if (fields) {
+      for (const el of fields) {
+        const fieldName = el.dataset.field;
+        const val = (el.tagName === 'SELECT' ? el.value : el.value.trim());
+        if (val) config[fieldName] = val;
+      }
+    }
+
+    // Find provider to check existing state
+    const provider = providers.find(p => p.id === id);
+    if (!provider) return;
+
+    if (msgEl) { msgEl.textContent = '保存中...'; msgEl.className = 'text-[11px] text-slate-500'; }
+
+    const r = await api.post('/api/config', {
+      providers: [{
+        id,
+        config,
+      }],
+    });
+
+    if (r.ok) {
+      providers = r.providers || [];
+      renderProviderCards();
+      if (msgEl) { msgEl.textContent = '✓ 已保存（需手动激活）'; msgEl.className = 'text-[11px] text-green-600'; }
+    } else {
+      if (msgEl) { msgEl.textContent = '✗ ' + (r.error || '失败'); msgEl.className = 'text-[11px] text-red-500'; }
+    }
+  });
+}
+
+// ──────────────────────────────────────────
+// LLM Translate Provider Management
+// ──────────────────────────────────────────
+
+const TLLM_PRESETS = {
+  gemini:      { baseUrl: 'https://generativelanguage.googleapis.com/v1beta', model: 'gemini-2.0-flash' },
+  siliconflow: { baseUrl: 'https://api.siliconflow.cn/v1',                   model: 'Qwen/Qwen2.5-7B-Instruct' },
+  groq:        { baseUrl: 'https://api.groq.com/openai/v1',                  model: 'llama-3.3-70b-versatile' },
+  together:    { baseUrl: 'https://api.together.xyz/v1',                     model: 'meta-llama/Llama-3.3-70B-Instruct-Turbo' },
+  openrouter:  { baseUrl: 'https://openrouter.ai/api/v1',                  model: 'google/gemini-2.0-flash-exp:free' },
+  ollama:      { baseUrl: 'http://localhost:11434/v1',                       model: 'llama3.2' },
+  custom:      { baseUrl: 'https://api.openai.com/v1',                       model: 'gpt-4o-mini' },
+};
+const TLLM_NAMES = { gemini: 'Gemini', siliconflow: '硅基流动', groq: 'Groq', together: 'Together.ai', openrouter: 'OpenRouter', ollama: 'Ollama (本地)', custom: '自定义 OpenAI 兼容' };
+
+async function loadTranslateLLMs() {
+  const s = await api.get('/api/config');
+  llmProviders = s.llmProviders || [];
+  const list = document.getElementById('translate-llm-list');
+  if (!list) return;
+
+  if (!llmProviders.length) {
+    list.innerHTML = '<div class="text-xs text-slate-400 italic px-3 py-4 text-center border border-dashed border-slate-300 dark:border-slate-600 rounded-lg">暂无 LLM 翻译引擎，下方选择预设后新建</div>';
+    return;
+  }
+
+  list.innerHTML = llmProviders.map(p => tllmCard(p)).join('');
+  bindTLLMCardEvents();
+  syncUI();
+}
+
+function tllmCard(p) {
+  const isEnabled = p.enabled === true;
+  const tested = testedLLMIds.has(p.id);
+  const needsTest = p.configured && !tested;
+  const border = isEnabled
+    ? 'border-violet-500/60 shadow-sm shadow-violet-200 dark:shadow-violet-900/30'
+    : 'border-slate-200 dark:border-slate-700/50';
+  const stateLabel = isEnabled ? '已激活' : (p.configured ? '已配置未激活' : '未配置');
+  const stateClass = isEnabled ? 'state-badge active' : (p.configured ? 'state-badge configured' : 'state-badge unconfigured');
+  const defaultPrompt = promptDefaults.llmTranslate?.default || '';
+
+  return `<div data-tllm-card="${escapeHtml(p.id)}" class="bg-white dark:bg-[#162032] rounded-xl border ${border} overflow-hidden transition-all">
+    <div class="flex items-center gap-2 px-4 py-3">
+      <button data-tllm-expand class="flex-1 flex items-center gap-2 text-left hover:text-violet-500 transition-colors min-w-0">
+        <span data-arrow class="text-slate-400 text-sm">${isEnabled ? '▾' : '▸'}</span>
+        <span class="font-semibold text-sm text-slate-800 dark:text-slate-100 truncate">${escapeHtml(p.name)}</span>
+        <span class="${stateClass}">${stateLabel}</span>
+        ${isEnabled && p.order ? `<span class="text-[10px] text-slate-400">#${p.order}</span>` : ''}
+        ${p.hasKey
+          ? '<span class="shrink-0 text-[10px] text-green-500">✓ Key</span>'
+          : '<span class="shrink-0 text-[10px] text-red-400">⚠ 无Key</span>'}
+        ${p.hasPrompt ? '<span class="shrink-0 text-[10px] text-blue-400">自定义提示词</span>' : ''}
+        ${needsTest ? '<span class="shrink-0 text-[10px] text-amber-500 font-medium">需测试</span>' : ''}
+      </button>
+      <div class="flex items-center gap-1.5 shrink-0">
+        ${p.configured && !isEnabled ? `<button data-tllm-enable="${escapeHtml(p.id)}" class="text-xs px-2.5 py-1 rounded-md bg-violet-500 hover:bg-violet-600 text-white font-medium transition-colors">激活</button>` : ''}
+        ${isEnabled ? `<button data-tllm-disable="${escapeHtml(p.id)}" class="text-xs px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors">取消激活</button>` : ''}
+        <button data-tllm-delete="${escapeHtml(p.id)}" class="text-xs px-2.5 py-1 rounded-md text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20 transition-colors">删除</button>
+      </div>
+    </div>
+    <div data-tllm-panel class="${isEnabled ? '' : 'hidden'} px-4 pb-4 pt-2 border-t border-slate-100 dark:border-slate-700/50 space-y-3 bg-slate-50/60 dark:bg-slate-900/30">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        <div>
+          <label class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">名称</label>
+          <input data-f="name" value="${escapeHtml(p.name || '')}" placeholder="如：我的 Gemini"
+            class="mt-1 w-full rounded-md border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2 text-xs" />
+        </div>
+        <div>
+          <label class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">Base URL</label>
+          <input data-f="baseUrl" value="${escapeHtml(p.endpoint || '')}" placeholder="https://api.example.com/v1"
+            class="mt-1 w-full rounded-md border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2 text-xs font-mono" />
+        </div>
+      </div>
+      <div class="grid grid-cols-3 gap-3">
+        <div class="md:col-span-2">
+          <label class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">API Key ${p.keyMask ? `<span class="text-slate-400 normal-case">（已配置：${escapeHtml(p.keyMask)}）</span>` : ''}</label>
+          <input data-f="apiKey" type="password" placeholder="${p.hasKey ? '留空保持不变' : '必填'}"
+            class="mt-1 w-full rounded-md border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2 text-xs font-mono" />
+        </div>
+        <div>
+          <label class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">Temperature</label>
+          <input data-f="temperature" type="number" step="0.1" min="0" max="2"
+            value="${p.temperature ?? 0.1}"
+            class="mt-1 w-full rounded-md border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2 text-xs font-mono" />
+        </div>
+      </div>
+      <div>
+        <label class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">Model</label>
+        <input data-f="model" value="${escapeHtml(p.model || '')}" placeholder="gpt-4o-mini"
+          class="mt-1 w-full rounded-md border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2 text-xs font-mono" />
+      </div>
+      <div>
+        <label class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">自定义提示词（留空使用默认 JSON 提示词）</label>
+        ${defaultPrompt ? `<pre class="mt-1 mb-1 text-[10px] text-slate-400 dark:text-slate-500 bg-slate-100 dark:bg-slate-800 rounded px-2 py-1.5 whitespace-pre-wrap leading-relaxed">${escapeHtml(defaultPrompt)}</pre>` : ''}
+        <textarea data-f="prompt" rows="2" placeholder="留空使用上方默认提示词"
+          class="mt-1 w-full rounded-md border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 p-2 text-xs font-mono leading-relaxed resize-none">${escapeHtml(p.prompt || '')}</textarea>
+      </div>
+      <div class="flex items-center gap-2">
+        <button data-tllm-save="${escapeHtml(p.id)}" class="text-xs px-4 py-2 rounded-md bg-violet-600 hover:bg-violet-700 text-white font-medium transition-colors ${needsTest ? 'opacity-50 cursor-not-allowed' : ''}" ${needsTest ? 'disabled' : ''}>保存</button>
+        <button data-tllm-test="${escapeHtml(p.id)}" class="text-xs px-4 py-2 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors">测试连通</button>
+        <span data-tllm-msg class="text-[11px]"></span>
+      </div>
+    </div>
+  </div>`;
+}
+
+function bindTLLMCardEvents() {
+  const list = document.getElementById('translate-llm-list');
+  if (!list) return;
+
+  // Expand/collapse
+  list.addEventListener('click', e => {
+    const btn = e.target.closest('[data-tllm-expand]');
+    if (!btn) return;
+    const card = btn.closest('[data-tllm-card]');
+    const panel = card.querySelector('[data-tllm-panel]');
+    const open = !panel.classList.contains('hidden');
+    panel.classList.toggle('hidden', open);
+    btn.querySelector('[data-arrow]').textContent = open ? '▸' : '▾';
+  });
+
+  // Enable (Activate)
+  list.addEventListener('click', async e => {
+    const btn = e.target.closest('[data-tllm-enable]');
+    if (!btn) return;
+    const id = btn.dataset.tllmEnable;
+    await api.post(`/api/config/llm-provider/${encodeURIComponent(id)}/enabled`, { enabled: true });
+    await loadTranslateLLMs();
+  });
+
+  // Disable (Deactivate)
+  list.addEventListener('click', async e => {
+    const btn = e.target.closest('[data-tllm-disable]');
+    if (!btn) return;
+    const id = btn.dataset.tllmDisable;
+    await api.post(`/api/config/llm-provider/${encodeURIComponent(id)}/enabled`, { enabled: false });
+    await loadTranslateLLMs();
+  });
+
+  // Delete
+  list.addEventListener('click', async e => {
+    const btn = e.target.closest('[data-tllm-delete]');
+    if (!btn) return;
+    if (!confirm('确认删除该 LLM 翻译引擎？')) return;
+    const id = btn.dataset.tllmDelete;
+    testedLLMIds.delete(id);
+    await api.delete(`/api/config/translate-llm/${encodeURIComponent(id)}`);
+    await loadTranslateLLMs();
+  });
+
+  // Save
+  list.addEventListener('click', async e => {
+    const btn = e.target.closest('[data-tllm-save]');
+    if (!btn) return;
+    const card = btn.closest('[data-tllm-card]');
+    const id = card.dataset.tllmCard;
+    const name    = card.querySelector('[data-f="name"]').value.trim();
+    const baseUrl = card.querySelector('[data-f="baseUrl"]').value.trim();
+    const apiKey  = card.querySelector('[data-f="apiKey"]').value.trim();
+    const model   = card.querySelector('[data-f="model"]').value.trim();
+    const temp    = card.querySelector('[data-f="temperature"]').value;
+    const prompt  = card.querySelector('[data-f="prompt"]').value.trim();
+    if (!name) { alert('名称不能为空'); return; }
+
+    // Find original to preserve key
+    const orig = llmProviders.find(x => x.id === id);
+    const finalKey = apiKey || orig?.apiKey || '';
+    if (!finalKey && !orig?.apiKey) { alert('请填写 API Key'); return; }
+
+    // 已配置但未测试连通，禁止保存
+    if (orig?.configured && !testedLLMIds.has(id)) {
+      alert('请先点击"测试连通"按钮，验证配置有效后再保存');
+      return;
+    }
+
+    const msgEl = card.querySelector('[data-tllm-msg]');
+    msgEl.textContent = '保存中...';
+    msgEl.className = 'text-[11px] text-slate-500';
+    const r = await api.post('/api/config', {
+      llmProviders: [{ id, name, apiKey: finalKey, endpoint: baseUrl, model,
+        temperature: temp === '' ? 0.1 : Number(temp), prompt }],
+    });
+    if (r.ok) {
+      msgEl.textContent = '✓ 已保存（需手动激活）';
+      msgEl.className = 'text-[11px] text-green-600';
+    } else {
+      msgEl.textContent = '✗ ' + (r.error || '失败');
+      msgEl.className = 'text-[11px] text-red-500';
+    }
+    await loadTranslateLLMs();
+  });
+
+  // Test connectivity
+  list.addEventListener('click', async e => {
+    const btn = e.target.closest('[data-tllm-test]');
+    if (!btn) return;
+    const card = btn.closest('[data-tllm-card]');
+    const msgEl = card.querySelector('[data-tllm-msg]');
+    const id = btn.dataset.tllmTest;
+    msgEl.textContent = '测试中...';
+    msgEl.className = 'text-[11px] text-slate-500';
+    const r = await api.post('/api/config/test-translate-llm', { id });
+    if (r.ok) {
+      testedLLMIds.add(id);
+      msgEl.textContent = '✓ ' + (r.reply || 'OK');
+      msgEl.className = 'text-[11px] text-green-600';
+      // 启用保存按钮
+      const saveBtn = card.querySelector('[data-tllm-save]');
+      if (saveBtn) { saveBtn.disabled = false; saveBtn.classList.remove('opacity-50', 'cursor-not-allowed'); }
+      // 移除"需测试"标签
+      const tag = card.querySelector('.text-amber-500');
+      if (tag) tag.remove();
+    } else {
+      testedLLMIds.delete(id);
+      msgEl.textContent = '✗ ' + (r.error || '失败');
+      msgEl.className = 'text-[11px] text-red-500';
+    }
+  });
+}
+
+// ──────────────────────────────────────────
+// Shared utilities
+// ──────────────────────────────────────────
 
 function updateKeyBadge(badgeId, hasKey) {
   const badge = document.getElementById(badgeId);
-  if (hasKey) badge.classList.remove('hidden'); else badge.classList.add('hidden');
+  if (badge) {
+    if (hasKey) badge.classList.remove('hidden');
+    else badge.classList.add('hidden');
+  }
 }
+
+function msg(elId, text, ok) {
+  const el = document.getElementById(elId);
+  if (!el) return;
+  el.textContent = text;
+  el.className = 'text-xs ' + (ok ? 'text-green-600 dark:text-green-400' : 'text-red-500 dark:text-red-400');
+}
+
+// ──────────────────────────────────────────
+// LLM Provider Management (Analysis/Essay)
+// ──────────────────────────────────────────
 
 function renderUI() {
   const empty = document.getElementById('empty-state');
@@ -39,13 +602,13 @@ function renderUI() {
   }
   empty.classList.add('hidden');
   configured.classList.remove('hidden');
-  list.innerHTML = savedProviders.map(p => renderProviderCard(p)).join('');
+  list.innerHTML = savedProviders.map(p => renderLLMProviderCard(p)).join('');
   list.querySelectorAll('[data-action="activate"]').forEach(b => b.addEventListener('click', () => onActivate(b.dataset.id)));
   list.querySelectorAll('[data-action="edit"]').forEach(b => b.addEventListener('click', () => onEdit(b.dataset.id)));
   list.querySelectorAll('[data-action="delete"]').forEach(b => b.addEventListener('click', () => onDelete(b.dataset.id)));
 }
 
-function renderProviderCard(p) {
+function renderLLMProviderCard(p) {
   const isActive = p.id === activeProvider;
   const border = isActive ? 'border-emerald-500/70 shadow-md shadow-emerald-500/10' : 'border-slate-200 dark:border-slate-700/50 hover:border-slate-300 dark:hover:border-slate-600';
   return `<div class="bg-white dark:bg-[#162032] rounded-xl p-4 border ${border} transition-all">
@@ -77,15 +640,18 @@ function showAddPanel(editId) {
     const p = savedProviders.find(x => x.id === editId);
     if (p) fillForm(p);
   } else {
+    delete document.getElementById('llm-name').dataset.providerId;
+    delete document.getElementById('llm-base').dataset.providerId;
     onProviderSelect('custom');
   }
 }
 
 function fillForm(p) {
   document.getElementById('llm-name').value = p.name;
+  document.getElementById('llm-name').dataset.providerId = p.id;
   document.getElementById('llm-base').value = p.baseUrl;
+  document.getElementById('llm-base').dataset.providerId = p.id;
   document.getElementById('llm-model').value = p.model;
-  // 已配置 key 时用掩码占位符（不显示真实值）
   const keyInput = document.getElementById('llm-key');
   if (p.hasKey) {
     keyInput.value = '';
@@ -101,13 +667,14 @@ function fillForm(p) {
   const baseInput = document.getElementById('llm-base');
   baseInput.readOnly = false;
   baseInput.classList.remove('opacity-60', 'bg-slate-50', 'dark:bg-slate-900/50');
-  // 同步 model 下拉
   const preset = presets[p.id];
   applyModelSelect(preset, p.model);
 }
 
 function hideAddPanel() {
   document.getElementById('add-provider-panel').classList.add('hidden');
+  delete document.getElementById('llm-name').dataset.providerId;
+  delete document.getElementById('llm-base').dataset.providerId;
 }
 
 function renderProviderGrid() {
@@ -138,6 +705,8 @@ function renderChip(grid, key, preset, search, isSaved) {
 function onProviderSelect(key) {
   const preset = presets[key];
   if (!preset) return;
+  delete document.getElementById('llm-name').dataset.providerId;
+  delete document.getElementById('llm-base').dataset.providerId;
   document.querySelectorAll('#provider-grid button').forEach(b => {
     b.classList.remove('bg-blue-500', 'text-white', 'shadow-md');
     b.classList.add('bg-slate-100', 'dark:bg-slate-800/60', 'text-slate-700', 'dark:text-slate-300');
@@ -154,24 +723,19 @@ function onProviderSelect(key) {
   baseInput.classList.toggle('opacity-60', key !== 'custom');
   baseInput.classList.toggle('bg-slate-50', key !== 'custom');
   baseInput.classList.toggle('dark:bg-slate-900/50', key !== 'custom');
-  // 选择新 provider 时默认选中该 provider 的第一个模型（或进入自定义）
   applyModelSelect(preset, preset.models[0] || '');
 }
 
-// 通用：刷新 model 下拉，附带"+ 自定义模型..."选项
-// currentModel: 当前要回填的模型 id（可能不在 preset 中）
 function applyModelSelect(preset, currentModel) {
   const modelSel = document.getElementById('llm-model-select');
   const modelInput = document.getElementById('llm-model');
   const hasList = preset && preset.models && preset.models.length;
 
   if (hasList) {
-    // 在选项末尾追加"+ 自定义模型..."哨兵
     const opts = preset.models
       .map(m => `<option value="${m}">${m}</option>`)
       .join('');
     modelSel.innerHTML = opts + '<option value="__custom__">+ 自定义模型...</option>';
-    // 回填：若 currentModel 在列表中，定位到它；否则切到自定义并把值同步到输入框
     if (preset.models.includes(currentModel)) {
       modelSel.value = currentModel;
       modelSel.classList.remove('hidden');
@@ -184,7 +748,6 @@ function applyModelSelect(preset, currentModel) {
       modelInput.focus();
     }
   } else {
-    // 自定义 provider（无预设模型列表）：只显示输入框
     modelSel.classList.add('hidden');
     modelInput.classList.remove('hidden');
     if (currentModel) modelInput.value = currentModel;
@@ -231,17 +794,15 @@ function bindEvents() {
     const sel = document.getElementById('llm-model-select');
     const inp = document.getElementById('llm-model');
     if (sel.value === '__custom__') {
-      // 切到自定义模式：显示输入框，把现有输入框值保留（用户继续编辑）
       inp.classList.remove('hidden');
       inp.focus();
     } else {
-      // 选中预设模型：同步到输入框，隐藏输入框
       inp.value = sel.value;
       inp.classList.add('hidden');
     }
   });
 
-  // 眼睛图标
+  // Eye icon
   const toggleKey = (inputId, wrapId) => {
     const input = document.getElementById(inputId);
     const wrap = document.getElementById(wrapId);
@@ -258,29 +819,39 @@ function bindEvents() {
   document.getElementById('toggle-key').addEventListener('click', () => toggleKey('llm-key', 'llm-toggle-icons'));
   document.querySelectorAll('.ms-toggle').forEach(b => b.addEventListener('click', () => toggleKey('ms-key', 'ms-toggle-icons')));
 
-  // 保存
+  // Save LLM Provider (Analysis/Essay)
   document.getElementById('save-llm').addEventListener('click', async () => {
+    const name = document.getElementById('llm-name').value.trim();
     const baseUrl = document.getElementById('llm-base').value.trim();
-    // 根据 baseUrl 匹配 provider 预设 id
-    let id = 'custom';
-    for (const [k, p] of Object.entries(presets)) {
-      if (k !== 'custom' && p.baseUrl === baseUrl) { id = k; break; }
-    }
-    // 编辑模式：检测当前是否有相同 id 的已存 provider
-    const existing = savedProviders.find(p => p.id === id);
+    const model = document.getElementById('llm-model').value.trim();
     const keyInputVal = document.getElementById('llm-key').value;
+
+    if (!name) { msg('llm-msg', '请填写名称', false); return; }
+    if (!baseUrl) { msg('llm-msg', '请填写 Base URL', false); return; }
+    if (!model) { msg('llm-msg', '请填写 Model', false); return; }
+
+    const originalId = document.getElementById('llm-name').dataset.providerId;
+    let providerId = 'custom';
+    for (const [k, p] of Object.entries(presets)) {
+      if (k !== 'custom' && p.baseUrl === baseUrl) { providerId = k; break; }
+    }
+
+    const existing = originalId
+      ? savedProviders.find(p => p.id === originalId)
+      : savedProviders.find(p => p.id === providerId);
+
+    const finalId = existing ? existing.id : providerId;
+
     const llm = {
-      id,
-      name: document.getElementById('llm-name').value.trim() || id,
-      provider: id,
+      id: finalId,
+      name,
+      provider: providerId,
       baseUrl,
-      model: document.getElementById('llm-model').value.trim(),
+      model,
     };
     if (keyInputVal) {
-      // 用户输入了新 key
       llm.apiKey = keyInputVal;
     } else if (!existing || !existing.hasKey) {
-      // 首次保存必须提供 key
       msg('llm-msg', '请填写 API Key', false); return;
     }
     const r = await api.post('/api/config', { llm });
@@ -299,6 +870,7 @@ function bindEvents() {
     msg('llm-msg', r.ok ? '连通成功，回复：' + r.reply : (r.error || '失败'), !!r.ok);
   });
 
+  // Save Dictionary
   document.getElementById('save-dict').addEventListener('click', async () => {
     const msKey = document.getElementById('ms-key').value;
     const msRegion = document.getElementById('ms-region').value.trim();
@@ -316,13 +888,54 @@ function bindEvents() {
       msg('dict-msg', '已保存', true);
     } else msg('dict-msg', r.error || '失败', false);
   });
-}
 
-function msg(id, text, ok) {
-  const el = document.getElementById(id);
-  el.textContent = text;
-  el.className = 'text-xs ' + (ok ? 'text-green-600 dark:text-green-400' : 'text-red-600 dark:text-red-400');
-  setTimeout(() => { if (el.textContent === text) el.textContent = ''; }, 4000);
+  // Save Proxy
+  document.getElementById('save-translate-apis').addEventListener('click', async () => {
+    const proxyUrl = document.getElementById('proxy-url').value.trim();
+    const r = await api.post('/api/config', { proxy: { url: proxyUrl } });
+    if (r.ok) {
+      msg('translate-apis-msg', '已保存', true);
+    } else {
+      msg('translate-apis-msg', r.error || '失败', false);
+    }
+  });
+
+  // Add new LLM translate engine
+  document.getElementById('add-tllm-btn')?.addEventListener('click', () => {
+    const preset = document.getElementById('add-tllm-preset')?.value;
+    if (!preset) { alert('请先选择 LLM 预设'); return; }
+    const base = TLLM_PRESETS[preset] || TLLM_PRESETS.custom;
+    const name = TLLM_NAMES[preset] || preset;
+    const newId = 'tllm-' + Date.now();
+    // Add to in-memory array and render
+    llmProviders.push({
+      id: newId,
+      name,
+      endpoint: base.baseUrl,
+      model: base.model,
+      temperature: 0.1,
+      prompt: '',
+      hasKey: false,
+      keyMask: '',
+      hasPrompt: false,
+      configured: false,
+      enabled: false,
+      order: null,
+    });
+    const list = document.getElementById('translate-llm-list');
+    if (!list) return;
+    const placeholder = list.querySelector('.italic, .border-dashed');
+    if (placeholder) placeholder.remove();
+    const wrap = document.createElement('div');
+    wrap.innerHTML = tllmCard(llmProviders[llmProviders.length - 1]);
+    const card = list.appendChild(wrap.firstElementChild);
+    const panel = card.querySelector('[data-tllm-panel]');
+    panel.classList.remove('hidden');
+    card.querySelector('[data-arrow]').textContent = '▾';
+    card.querySelector('[data-f="apiKey"]').focus();
+    bindTLLMCardEvents();
+    document.getElementById('add-tllm-preset').value = '';
+  });
 }
 
 function escapeHtml(s) {
