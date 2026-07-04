@@ -8,5 +8,8 @@
     "start": "node launcher.mjs",
     "dev": "node --watch server/index.js",
     "server": "node server/index.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.61.1"
   }
 }

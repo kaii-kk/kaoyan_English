@@ -361,7 +361,6 @@ function renderSection() {
   // Reading section with subtexts: render Text tabs
   if (s.kind === 'reading' && s.subtexts?.length) {
     renderReadingSection(s, passage, qbox);
-    renderAnswerToggle();
     return;
   }
 
@@ -375,7 +374,7 @@ function renderSection() {
     const markedText = s.kind === 'cloze'
       ? markClozeBlanks(escapeHtml(passageText))
       : s.kind === 'translation'
-        ? markTranslationSents(escapeHtml(passageText))
+        ? markTranslationSents(escapeHtml(passageText), s.questions || [])
         : escapeHtml(passageText);
     html += markedText.split(/\n+/).map(p => `<p class="passage-paragraph">${p}</p>`).join('');
   } else {
@@ -396,19 +395,19 @@ function renderSection() {
     // 翻译题：渲染结构化解析卡片
     const year = paper.year || paper.id?.match(/(\d{4})/)?.[1] || '';
     renderTranslationAnswers(year, qbox);
+    bindPassageMarkerClicks();
   } else if (s.kind === 'newtype') {
     // 新题型：使用独立HTML文件渲染
     const year = paper.year || paper.id?.match(/(\d{4})/)?.[1] || '';
     renderNewtypeHtml(year, passage, qbox);
   } else {
-    // 完型/阅读：先渲染题目，再添加toggle按钮
+    // 完型：渲染题目，再在最后插入答案容器（qbox.innerHTML 必须在 renderAnswerToggle 之前）
     const qs = s.questions || [];
     qbox.innerHTML = qs.length ? qs.map((q, qi) => renderQuestionCard(q, qi, s.kind)).join('') : '';
+    bindQuestionButtons();
+    bindPassageMarkerClicks();
     renderAnswerToggle();
   }
-  bindQuestionButtons();
-  // 绑定完型填空空位点击事件（点击跳转到对应题目）
-  bindPassageMarkerClicks();
 }
 
 function renderReadingSection(s, passage, qbox) {
@@ -483,12 +482,45 @@ function markClozeBlanks(text) {
 }
 
 // 翻译题：将 (46) 等编号后的完整句子标记为可点击的下划线样式
-function markTranslationSents(text) {
-  const matches = [...text.matchAll(/\((\d+)\)\s*(.+?\.)/g)];
-  console.log('[markTranslationSents] 匹配到', matches.length, '个句子:', matches.map(m => m[0].slice(0, 50)));
-  return text.replace(/\((\d+)\)\s*(.+?\.)/g, (_, num, sentence) =>
-    `<span class="trans-blank" data-num="${num}" title="点击跳转第${num}题">(${num}) ${sentence.trim()}</span>`
-  );
+// questions 参数用于无显式标记时（2024-2026），通过题干预匹配定位句子
+function markTranslationSents(text, questions = []) {
+  // 优先查找显式 (46) 格式
+  const explicitMatches = [...text.matchAll(/\((\d+)\)\s*(.+?\.)/g)];
+  if (explicitMatches.length > 0) {
+    console.log('[markTranslationSents] 匹配到', explicitMatches.length, '个显式句子');
+    return text.replace(/\((\d+)\)\s*(.+?\.)/g, (_, num, sentence) =>
+      `<span class="trans-blank" data-num="${num}" title="点击跳转第${num}题">(${num}) ${sentence.trim()}</span>`
+    );
+  }
+
+  // 无显式标记（2024-2026）：按句子分割，通过题干预匹配定位
+  if (questions.length === 0) return text;
+
+  // 按句子分隔符分割（保留分隔符在句尾）
+  const sentenceRegex = /([^.,!?]*[.,!?]+)/g;
+  const rawSentences = [];
+  let match;
+  while ((match = sentenceRegex.exec(text)) !== null) {
+    rawSentences.push(match[0]);
+  }
+
+  // 对每个句子，找其对应的题目编号
+  const result = rawSentences.map(sentence => {
+    const cleanSentence = sentence.replace(/^[\s\n]+|[\s\n]+$/g, '');
+    if (!cleanSentence.trim()) return sentence;
+    // 找匹配的题目：从 stem 开头匹配（至少匹配8个字符）
+    const matchQ = questions.find(q => {
+      const stemStart = (q.stem || '').trim().slice(0, 20);
+      return stemStart && cleanSentence.toLowerCase().includes(stemStart.toLowerCase());
+    });
+    if (matchQ) {
+      return `<span class="trans-blank" data-num="${matchQ.num}" title="点击跳转第${matchQ.num}题">${cleanSentence}</span>`;
+    }
+    return sentence;
+  });
+
+  console.log('[markTranslationSents] 无显式标记，匹配到', result.filter(s => s.includes('trans-blank')).length, '个句子（通过题干预匹配）');
+  return result.join('');
 }
 
 // 绑定完型填空空位和翻译题句子点击：点击跳转到对应题目并高亮
@@ -896,10 +928,50 @@ function renderAnswerToggle() {
         </div>`;
     }
   } else if (s.kind === 'cloze' || s.kind === 'reading') {
-    // 完型/阅读：答案可切换显示，固定在题目列顶部
+    // 完型/阅读：答案容器（可折叠），分组显示，与选项高亮独立
+    // 收集所有答案字符串
+    let allAnswers = [];
+    let label = '';
+    if (s.kind === 'cloze') {
+      allAnswers = (s.questions || []).map(q => q.answer || '');
+      label = '完形填空';
+    } else if (s.kind === 'reading' && s.subtexts?.length) {
+      // 阅读按 Text 分组，每个 Text 独立一行
+      allAnswers = s.subtexts.map((st, si) => {
+        const nums = (st.questions || []).map(q => q.answer || '');
+        return { label: st.title || `Text ${si + 1}`, answers: nums };
+      });
+    }
+
+    const renderGroups = (answers) => {
+      // 把答案每5个分组
+      const groups = [];
+      for (let i = 0; i < answers.length; i += 5) {
+        groups.push(answers.slice(i, i + 5).join(''));
+      }
+      return groups.map((g, gi) =>
+        `<span class="answer-group-chip">${g}</span>`
+      ).join(' ');
+    };
+
+    let answerListHtml = '';
+    if (s.kind === 'cloze' && allAnswers.length) {
+      answerListHtml = `<div class="answer-list-chips flex gap-2 flex-wrap mt-2">${renderGroups(allAnswers)}</div>`;
+    } else if (s.kind === 'reading' && Array.isArray(allAnswers)) {
+      answerListHtml = allAnswers.map(item =>
+        `<div class="mb-2">
+          <div class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-1">${item.label}</div>
+          <div class="answer-list-chips flex gap-2 flex-wrap">${renderGroups(item.answers)}</div>
+        </div>`
+      ).join('');
+    }
+
     html = `
-      <div class="answer-toggle-bar mb-3" style="position:sticky;top:0;z-index:10;background:var(--bg-color);padding:6px 0;">
+      <div class="answer-list-container mb-3" style="position:sticky;top:0;z-index:10;background:var(--bg-color);padding:6px 0;">
         <button id="toggle-cloze-reading-answer" class="text-xs btn btn-ghost px-2 py-1 border border-slate-300 dark:border-slate-600 rounded">👁 显示答案</button>
+        <div class="answer-list-content hidden mt-2 p-3 bg-white dark:bg-slate-800 rounded-lg border border-slate-200 dark:border-slate-700">
+          ${answerListHtml}
+        </div>
       </div>`;
   }
 
@@ -907,7 +979,7 @@ function renderAnswerToggle() {
   const qbox = document.getElementById('questions-box');
   if (qbox) {
     // 移除已有的答案面板
-    const existingPanel = qbox.querySelector('.newtype-answer-panel, .answer-toggle-bar');
+    const existingPanel = qbox.querySelector('.newtype-answer-panel, .answer-toggle-bar, .answer-list-container');
     if (existingPanel) existingPanel.remove();
     qbox.insertAdjacentHTML('afterbegin', html);
   }
@@ -923,14 +995,28 @@ function renderAnswerToggle() {
       }
     });
   } else if (s.kind === 'cloze' || s.kind === 'reading') {
-    // 完型/阅读答案高亮切换
+    // 完型/阅读答案容器折叠 + 选项高亮切换
     const toggleBtn = qbox?.querySelector('#toggle-cloze-reading-answer');
     if (toggleBtn) {
       toggleBtn.addEventListener('click', () => {
         window._paperShowAnswer = !window._paperShowAnswer;
+        // 直接操作 DOM：切换容器显隐 + 更新按钮文字，不走 renderSection 避免重置 DOM
+        const answerListContent = qbox?.querySelector('.answer-list-content');
+        if (answerListContent) answerListContent.classList.toggle('hidden');
         toggleBtn.textContent = window._paperShowAnswer ? '🙈 隐藏答案' : '👁 显示答案';
-        // 重新渲染当前section以更新高亮
-        renderSection(activeSection);
+        // 仅更新选项卡片的绿色高亮样式（不加回 qbox.innerHTML）
+        document.querySelectorAll('.question-card').forEach(card => {
+          const answerSpan = card.querySelector('.answer-letter');
+          if (!answerSpan) return;
+          const correct = answerSpan.dataset.answer || '';
+          card.querySelectorAll('.option-item').forEach(opt => {
+            opt.classList.toggle('bg-green-100', window._paperShowAnswer && opt.dataset.letter === correct);
+            opt.classList.toggle('dark:bg-green-900/40', window._paperShowAnswer && opt.dataset.letter === correct);
+            opt.classList.toggle('text-green-800', window._paperShowAnswer && opt.dataset.letter === correct);
+            opt.classList.toggle('dark:text-green-200', window._paperShowAnswer && opt.dataset.letter === correct);
+            opt.classList.toggle('font-medium', window._paperShowAnswer && opt.dataset.letter === correct);
+          });
+        });
       });
     }
   }

@@ -694,6 +694,23 @@ nav .active { color: var(--accent); font-weight: 500; }
   font-weight: normal !important;
 }
 
+/* ===== 答案列表容器（分组chips，与选项绿色高亮区分）===== */
+.answer-group-chip {
+  display: inline-block;
+  padding: 2px 8px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 0.05em;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.answer-list-container .answer-list-content {
+  background: var(--bg-elev);
+}
+
 /* ===== AI 面板（固定侧边栏模式，保留备用）===== */
 .ai-panel {
   width: 300px;
