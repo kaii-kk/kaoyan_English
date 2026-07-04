@@ -1,6 +1,6 @@
 {
   "name": "english-study",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": true,
   "description": "考研英语真题学习站 - LLM 辅助阅读、划词翻译、作文练习",
   "type": "module",

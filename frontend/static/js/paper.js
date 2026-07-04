@@ -455,9 +455,10 @@ window._paperShowAnswer = false;
 
 function renderQuestionCard(q, qi, sectionKind) {
   const showAnswer = window._paperShowAnswer && (sectionKind === 'cloze' || sectionKind === 'reading');
+  const answerLetter = q.answer ? q.answer.toUpperCase() : '';
   const optsHtml = q.options && q.options.length
     ? `<div class="mt-2 grid grid-cols-1 gap-1 text-sm">${q.options.map((o, oi) =>
-        `<div class="px-2 py-1 rounded ${showAnswer && q.answer && q.answer.toUpperCase() === LETTERS[oi] ? 'bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-200 font-medium' : ''}">${LETTERS[oi]}. ${escapeHtml(o.replace(/^[A-G][\.\)]\s*/i, '').trim())}</div>`
+        `<div class="option-item px-2 py-1 rounded ${showAnswer && answerLetter && answerLetter === LETTERS[oi] ? 'bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-200 font-medium' : ''}" data-letter="${LETTERS[oi]}">${LETTERS[oi]}. ${escapeHtml(o.replace(/^[A-G][\.\)]\s*/i, '').trim())}</div>`
       ).join('')}</div>` : '';
   return `<div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm question-card" data-num="${q.num || qi + 1}">
     <div class="flex justify-between items-start gap-2">
@@ -465,6 +466,7 @@ function renderQuestionCard(q, qi, sectionKind) {
       <button data-q="${qi}" class="analyze-q btn btn-ghost text-xs whitespace-nowrap">解析此题</button>
     </div>
     ${optsHtml}
+    <span class="answer-letter" data-answer="${answerLetter}" style="display:none"></span>
   </div>`;
 }
 
