@@ -1,0 +1,529 @@
+{
+  "year": 2017,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "但是，即使说英语的人数还在进一步增加，仍有迹象表明，英语的全球主导地位可能会在可预见的未来衰落。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（含even as引导的时间/让步状语从句和that引导的同位语从句）",
+        "mainClause": "there are signs",
+        "subordinateClauses": [
+          {
+            "type": "时间/让步状语从句（even as引导）",
+            "content": "even as the number of English speakers expands further",
+            "function": "表示'即使在……的同时'，兼具时间和让步含义"
+          },
+          {
+            "type": "同位语从句（that引导）",
+            "content": "that the global predominance of the language may fade within the foreseeable future",
+            "function": "解释signs的具体内容"
+          }
+        ],
+        "modifiers": [
+          "of English speakers：介词短语作后置定语，修饰number",
+          "of the language：介词短语作后置定语，修饰predominance",
+          "within the foreseeable future：介词短语作时间状语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "predominance",
+          "phonetic": "/prɪˈdɑːmɪnəns/",
+          "meaning": "主导地位；优势地位",
+          "usage": "the global predominance of the language 该语言的全球主导地位"
+        },
+        {
+          "word": "fade",
+          "phonetic": "/feɪd/",
+          "meaning": "衰落；消退；减弱",
+          "usage": "may fade 可能衰落/消退"
+        },
+        {
+          "word": "foreseeable",
+          "phonetic": "/fɔːrˈsiːəbl/",
+          "meaning": "可预见的",
+          "usage": "within the foreseeable future 在可预见的未来"
+        },
+        {
+          "word": "expand",
+          "phonetic": "/ɪkˈspænd/",
+          "meaning": "扩大；增加",
+          "usage": "the number expands further 数量进一步增加"
+        },
+        {
+          "word": "even as",
+          "phonetic": "/ˈiːvən æz/",
+          "meaning": "即使在……的同时；正当",
+          "usage": "兼具时间和让步含义的连词"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "even as引导的时间/让步状语从句",
+          "explanation": "even as = at the very time when / although，兼具'正当……的时候'和'即使'的双重含义，强调对比。",
+          "inSentence": "even as the number of English speakers expands further 即使在说英语的人数继续增长的同时"
+        },
+        {
+          "point": "that引导的同位语从句",
+          "explanation": "that从句解释说明signs的具体内容，不是定语从句而是同位语从句。",
+          "inSentence": "signs that the global predominance of the language may fade..."
+        },
+        {
+          "point": "there be句型",
+          "explanation": "there are signs为存在句型，表示'存在……的迹象'。",
+          "inSentence": "there are signs that..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "But even as the number of English speakers expands further / there are signs / that the global predominance of the language may fade / within the foreseeable future. 切分依据：按even as从句、主句和同位语从句切分。",
+        "restructuring": "英语even as从句前置，汉语中保留其位置用'即使……'引出；there are signs译为'仍有迹象表明'，用'表明'引出同位语从句内容；within the foreseeable future放在句末。",
+        "techniques": [
+          {
+            "name": "增译法",
+            "application": "增译'仍有'补充there are的语气，体现对比转折"
+          },
+          {
+            "name": "词性转换",
+            "application": "将同位语从句中的that转换为'表明'，使衔接更自然"
+          },
+          {
+            "name": "顺译法",
+            "application": "按照原文的从句-主句-同位语从句顺序翻译"
+          },
+          {
+            "name": "意译法",
+            "application": "even as译为'即使……还……'，体现其兼具时间和让步的双重含义"
+          }
+        ],
+        "pitfalls": [
+          "将even as误译为'甚至当'或仅理解为时间关系而忽略让步含义",
+          "将signs后的that从句误认为定语从句而非同位语从句",
+          "将predominance误译为'优势'而非'主导地位'",
+          "foreseeable future容易误译为'可预测的未来'而非'可预见的未来'"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "因此，他的分析应该终结那些可能认为英语的全球地位如此稳固以至于英国的年轻一代不需要额外语言能力的人的自满情绪。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（含who引导的定语从句和so...that...结果状语从句）",
+        "mainClause": "His analysis should therefore end any self-contentedness among those",
+        "subordinateClauses": [
+          {
+            "type": "定语从句（who引导）",
+            "content": "who may believe that the global position of English is so stable that the young generations of the United Kingdom do not need additional language capabilities",
+            "function": "修饰those，说明是哪些人"
+          },
+          {
+            "type": "宾语从句（that引导，嵌套在定语从句中）",
+            "content": "that the global position of English is so stable that...",
+            "function": "作believe的宾语"
+          },
+          {
+            "type": "结果状语从句（so...that...）",
+            "content": "that the young generations of the United Kingdom do not need additional language capabilities",
+            "function": "说明so stable的结果"
+          }
+        ],
+        "modifiers": [
+          "therefore：副词作状语，表示因果关系",
+          "among those：介词短语，限定了self-contentedness的范围",
+          "of English：介词短语修饰position",
+          "of the United Kingdom：介词短语修饰generations"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "self-contentedness",
+          "phonetic": "/self kənˈtentɪdnəs/",
+          "meaning": "自满；自我满足",
+          "usage": "end any self-contentedness 终结任何自满情绪"
+        },
+        {
+          "word": "stable",
+          "phonetic": "/ˈsteɪbl/",
+          "meaning": "稳定的；稳固的",
+          "usage": "so stable that... 如此稳固以至于……"
+        },
+        {
+          "word": "generation",
+          "phonetic": "/ˌdʒenəˈreɪʃn/",
+          "meaning": "一代人；年轻一代",
+          "usage": "the young generations 年轻一代"
+        },
+        {
+          "word": "additional",
+          "phonetic": "/əˈdɪʃənl/",
+          "meaning": "额外的；附加的",
+          "usage": "additional language capabilities 额外的语言能力"
+        },
+        {
+          "word": "capability",
+          "phonetic": "/ˌkeɪpəˈbɪləti/",
+          "meaning": "能力；才能",
+          "usage": "language capabilities 语言能力"
+        },
+        {
+          "word": "end",
+          "phonetic": "/end/",
+          "meaning": "终结；结束",
+          "usage": "此处作动词，表示'消除/终结'"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "who引导的定语从句嵌套宾语从句和结果从句",
+          "explanation": "who修饰those，其后believe接that宾语从句，宾语从句中又包含so...that...结果状语从句，形成多层嵌套。",
+          "inSentence": "those who may believe that... is so stable that..."
+        },
+        {
+          "point": "so...that... 结果状语从句",
+          "explanation": "so + 形容词 + that从句，表示'如此……以至于……'。",
+          "inSentence": "so stable that the young generations... do not need additional language capabilities"
+        },
+        {
+          "point": "therefore的位置",
+          "explanation": "therefore作为连接副词放在主语和谓语之间，表示与上文的因果关系。",
+          "inSentence": "His analysis should therefore end..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "His analysis should therefore end any self-contentedness / among those / who may believe / that the global position of English is so stable / that the young generations of the United Kingdom do not need additional language capabilities. 切分依据：按定语从句、宾语从句和结果从句的嵌套层次切分。",
+        "restructuring": "英语句子多层嵌套（定语从句→宾语从句→结果从句），定语从句过长。汉语中可将整个定语从句译为前置定语'那些……的人'，或者采用分译法将定语从句独立成句。so...that...结构在汉语中保留为'如此……以至于……'。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将therefore提前译为'因此'放在句首"
+          },
+          {
+            "name": "长定语处理",
+            "application": "将who引导的长定语从句整体前置，译为'那些可能认为……的人'的长定语结构"
+          },
+          {
+            "name": "对译法",
+            "application": "so stable that...译为'如此稳固以至于……'，保留结果状语从句结构"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'情绪'使'自满'更加完整——'自满情绪'"
+          }
+        ],
+        "pitfalls": [
+          "多层嵌套从句层次不清，导致翻译混乱",
+          "将self-contentedness误译为'自我满足感'而非贬义的'自满情绪'",
+          "so...that...中that引导的是结果从句而非定语从句",
+          "among those who...的结构可能被误译为'在那些人中结束自满'而非'终结那些人的自满'"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "许多国家正将英语引入小学课程，但英国的中小学生和大学生似乎并没有获得更大的鼓励去熟练掌握其他语言。",
+      "structureAnalysis": {
+        "sentencePattern": "并列复合句（but连接两个并列分句）",
+        "mainClause": "many countries are introducing English into the primary-school curriculum; British schoolchildren and students do not appear to be gaining greater encouragement",
+        "subordinateClauses": [],
+        "modifiers": [
+          "into the primary-school curriculum：介词短语作方向状语",
+          "to achieve fluency in other languages：不定式短语作后置定语，修饰encouragement",
+          "in other languages：介词短语修饰fluency"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "introduce into",
+          "phonetic": "/ˌɪntrəˈduːs ˈɪntuː/",
+          "meaning": "引入；纳入",
+          "usage": "introduce English into the curriculum 将英语引入课程"
+        },
+        {
+          "word": "curriculum",
+          "phonetic": "/kəˈrɪkjələm/",
+          "meaning": "课程；课程设置",
+          "usage": "primary-school curriculum 小学课程"
+        },
+        {
+          "word": "schoolchildren",
+          "phonetic": "/ˈskuːlˌtʃɪldrən/",
+          "meaning": "中小学生；学龄儿童",
+          "usage": "British schoolchildren and students 英国的中小学生和大学生"
+        },
+        {
+          "word": "encouragement",
+          "phonetic": "/ɪnˈkɜːrɪdʒmənt/",
+          "meaning": "鼓励；激励",
+          "usage": "gain greater encouragement 获得更大的鼓励"
+        },
+        {
+          "word": "fluency",
+          "phonetic": "/ˈfluːənsi/",
+          "meaning": "流利；流畅",
+          "usage": "achieve fluency in other languages 熟练掌握其他语言"
+        },
+        {
+          "word": "achieve",
+          "phonetic": "/əˈtʃiːv/",
+          "meaning": "达到；实现",
+          "usage": "achieve fluency 达到流利水平"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "but连接并列分句表示对比",
+          "explanation": "but连接两个语义对比的分句：许多国家在引入英语 vs 英国学生未获鼓励学习其他语言。",
+          "inSentence": "many countries are introducing... but British schoolchildren... do not appear to be gaining..."
+        },
+        {
+          "point": "appear to be doing 结构",
+          "explanation": "do not appear to be gaining 表示'似乎没有在获得'，appear后接进行时不定式表示正在进行的动作。",
+          "inSentence": "do not appear to be gaining greater encouragement"
+        },
+        {
+          "point": "不定式作后置定语",
+          "explanation": "to achieve fluency in other languages修饰encouragement，说明鼓励的目的或内容。",
+          "inSentence": "encouragement to achieve fluency in other languages"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "many countries are introducing English into the primary-school curriculum / but British schoolchildren and students do not appear to be gaining greater encouragement / to achieve fluency in other languages. 切分依据：按but并列分句和不定式短语切分。",
+        "restructuring": "英语but前后两个分句形成对比，汉语中保留but的转折关系；introduce...into译为'引入'；appear to be gaining译为'似乎并没有获得'；不定式短语提前至encouragement之前或之后。",
+        "techniques": [
+          {
+            "name": "对译法",
+            "application": "but前后分句保留对比关系，用'但'连接"
+          },
+          {
+            "name": "词义选择",
+            "application": "introduce into译为'引入/纳入'而非'介绍'"
+          },
+          {
+            "name": "语序调整",
+            "application": "将不定式to achieve fluency...译为'去熟练掌握其他语言'，放在encouragement之后"
+          },
+          {
+            "name": "增译法",
+            "application": "将schoolchildren and students分别译为'中小学生和大学生'，明确两者所指"
+          }
+        ],
+        "pitfalls": [
+          "将introduce误译为'介绍'而非'引入'",
+          "将schoolchildren和students不加区分地译为'学生'",
+          "appear to be gaining中的进行时态容易忽略",
+          "将fluency误译为'流利度'而非'熟练掌握/流利运用'"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "戴维·格拉多尔所识别的这些变化，全都给面向其他国家人群的英语语言教学提供者以及更广泛的教育商业领域带来了明确而重大的挑战。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（SVO），含过去分词短语作定语和并列介词短语",
+        "mainClause": "The changes all present clear and major challenges",
+        "subordinateClauses": [],
+        "modifiers": [
+          "identified by David Graddol：过去分词短语作后置定语，修饰changes",
+          "to the UK's providers of English language teaching to people of other countries：介词短语，表示挑战的对象（第一个）",
+          "and to broader education business sectors：介词短语，表示挑战的对象（第二个）",
+          "of English language teaching to people of other countries：介词短语修饰providers"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "identify",
+          "phonetic": "/aɪˈdentɪfaɪ/",
+          "meaning": "识别；发现；确认",
+          "usage": "changes identified by... 由……所识别/发现的变化"
+        },
+        {
+          "word": "present",
+          "phonetic": "/prɪˈzent/",
+          "meaning": "呈现；带来；构成",
+          "usage": "present challenges to... 给……带来挑战"
+        },
+        {
+          "word": "provider",
+          "phonetic": "/prəˈvaɪdər/",
+          "meaning": "提供者；供应商",
+          "usage": "providers of English language teaching 英语语言教学的提供者/机构"
+        },
+        {
+          "word": "sector",
+          "phonetic": "/ˈsektər/",
+          "meaning": "领域；部门；行业",
+          "usage": "education business sectors 教育商业领域"
+        },
+        {
+          "word": "broader",
+          "phonetic": "/ˈbrɔːdər/",
+          "meaning": "更广泛的",
+          "usage": "broader education business sectors 更广泛的教育商业领域"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "过去分词短语作后置定语",
+          "explanation": "identified by David Graddol修饰changes，相当于that were identified by David Graddol。",
+          "inSentence": "The changes identified by David Graddol"
+        },
+        {
+          "point": "present sth. to sb. 双宾结构",
+          "explanation": "present后接直接宾语challenges和介词to引出的间接宾语（接受者）。",
+          "inSentence": "present clear and major challenges to the UK's providers... and to broader... sectors"
+        },
+        {
+          "point": "两个并列的to介词短语",
+          "explanation": "to the UK's providers... and to broader education business sectors为两个并列的介词短语，说明挑战的两类对象。",
+          "inSentence": "to the UK's providers of English language teaching... and to broader education business sectors"
+        },
+        {
+          "point": "多层嵌套的介词短语",
+          "explanation": "providers后有of English language teaching，teaching后有to people of other countries，层层嵌套。",
+          "inSentence": "providers of English language teaching to people of other countries"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The changes identified by David Graddol / all present clear and major challenges / to the UK's providers of English language teaching to people of other countries / and to broader education business sectors. 切分依据：按主语修饰、谓语宾语和两个并列介词短语切分。",
+        "restructuring": "英语过去分词短语identified by...后置修饰changes，汉语中提前译为'戴维·格拉多尔所识别的'；两个并列的to短语在汉语中可分别处理；providers后的多层嵌套介词短语需理清层次后翻译。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将identified by David Graddol提前至changes之前，译为前置定语"
+          },
+          {
+            "name": "分译法",
+            "application": "将providers后复杂的嵌套短语简化为'面向其他国家人群的英语语言教学提供者'"
+          },
+          {
+            "name": "词性转换",
+            "application": "将present challenges to译为'给……带来挑战'，将动词present的含义具体化"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'面向'明确teaching to people的方向关系"
+          }
+        ],
+        "pitfalls": [
+          "providers后的多层介词嵌套（of...teaching to...people of...）层次不清",
+          "将present误译为'展示/介绍'而非'带来/构成'",
+          "两个并列的to短语（to providers... and to sectors...）可能遗漏其中一个",
+          "将identified误译为'认同'而非'识别/发现'"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "它为所有致力于推动英语学习和使用的组织提供了一个基础，一个用以规划应对可能出现的一个截然不同的运营环境的基础。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（SVO），含定语从句和同位语",
+        "mainClause": "It gives a basis to all organisations",
+        "subordinateClauses": [
+          {
+            "type": "定语从句（which引导）",
+            "content": "which seek to promote the learning and use of English",
+            "function": "修饰organisations"
+          },
+          {
+            "type": "宾语从句（what引导）",
+            "content": "what could be a very different operating environment",
+            "function": "作of的宾语"
+          }
+        ],
+        "modifiers": [
+          "a basis for planning to meet the possibilities of what could be a very different operating environment：同位语，对前面的a basis进行补充说明",
+          "for planning：介词短语修饰a basis",
+          "to meet the possibilities：不定式作目的状语",
+          "of what could be...：介词短语修饰possibilities"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "basis",
+          "phonetic": "/ˈbeɪsɪs/",
+          "meaning": "基础；依据",
+          "usage": "give a basis to 给……提供基础/依据"
+        },
+        {
+          "word": "promote",
+          "phonetic": "/prəˈmoʊt/",
+          "meaning": "推动；促进；推广",
+          "usage": "promote the learning and use of English 推动英语的学习和使用"
+        },
+        {
+          "word": "organisation",
+          "phonetic": "/ˌɔːrɡənaɪˈzeɪʃn/",
+          "meaning": "组织；机构",
+          "usage": "organisations which seek to promote... 致力于推动……的组织"
+        },
+        {
+          "word": "operating environment",
+          "phonetic": "/ˈɑːpəreɪtɪŋ ɪnˈvaɪrənmənt/",
+          "meaning": "运营环境；运作环境",
+          "usage": "a very different operating environment 一个截然不同的运营环境"
+        },
+        {
+          "word": "possibility",
+          "phonetic": "/ˌpɑːsəˈbɪləti/",
+          "meaning": "可能性",
+          "usage": "the possibilities of what could be... ……的可能性"
+        },
+        {
+          "word": "seek to",
+          "phonetic": "/siːk tuː/",
+          "meaning": "致力于；试图",
+          "usage": "seek to promote 致力于推动"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "which引导的定语从句",
+          "explanation": "which指代organisations，在从句中作主语。",
+          "inSentence": "organisations which seek to promote the learning and use of English"
+        },
+        {
+          "point": "同位语的重复使用",
+          "explanation": "a basis...a basis for planning...中第二个a basis是第一个的同位语，对其进行补充说明和展开。",
+          "inSentence": "a basis to all organisations..., a basis for planning to meet..."
+        },
+        {
+          "point": "what引导的名词性从句",
+          "explanation": "what could be a very different operating environment是what引导的名词性从句，作of的宾语。what = that which。",
+          "inSentence": "the possibilities of what could be a very different operating environment"
+        },
+        {
+          "point": "不定式作目的状语",
+          "explanation": "to meet the possibilities说明planning的目的。",
+          "inSentence": "for planning to meet the possibilities of what could be..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "It gives a basis to all organisations / which seek to promote the learning and use of English, / a basis for planning / to meet the possibilities / of what could be a very different operating environment. 切分依据：按定语从句、同位语和多层修饰成分切分。",
+        "restructuring": "英语中a basis被重复使用形成同位语结构，汉语中可保留这一修辞效果，用'一个基础，一个……的基础'来对应；which定语从句在汉语中前置译为'致力于……的组织'；what从句融入介词短语一起翻译。",
+        "techniques": [
+          {
+            "name": "同位语保留法",
+            "application": "保留原文a basis...a basis的同位语修辞结构，在汉语中重复'基础'一词"
+          },
+          {
+            "name": "语序调整",
+            "application": "将which定语从句提前，译为'所有致力于推动英语学习和使用的组织'"
+          },
+          {
+            "name": "意译法",
+            "application": "meet the possibilities译为'应对……的可能性'，将meet的含义具体化"
+          },
+          {
+            "name": "词性转换",
+            "application": "what could be...译为'可能出现的'，将what从句转换为定语"
+          }
+        ],
+        "pitfalls": [
+          "不理解a basis的同位语重复结构，可能误认为两个不同的basis",
+          "what could be中的could表示可能性而非过去时，容易误译",
+          "将meet误译为'见面/满足'而非'应对/迎接'",
+          "operating environment误译为'操作环境'而非'运营环境/运作环境'"
+        ]
+      }
+    }
+  ]
+}

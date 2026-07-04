@@ -1,0 +1,476 @@
+{
+  "year": 2006,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "我将把知识分子定义为这样一些人：他们把以苏格拉底的方式思考道德问题的活动作为自己人生的首要责任和乐趣。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾(SVO) + define...as...结构 + 定语从句",
+        "mainClause": "I shall define him as an individual",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "who has elected as his primary duty and pleasure in life the activity of thinking in a Socratic way about moral problems",
+            "function": "修饰individual，说明这类人的特征"
+          }
+        ],
+        "modifiers": [
+          "as his primary duty and pleasure in life：介词短语，作elected的宾语补足语，说明所选择的内容的性质",
+          "in a Socratic way：介词短语作方式状语，修饰thinking",
+          "about moral problems：介词短语作thinking的宾语",
+          "the activity of thinking：名词短语作elected的宾语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "define",
+          "phonetic": "/dɪˈfaɪn/",
+          "meaning": "给……下定义",
+          "usage": "define...as... 把……定义为……"
+        },
+        {
+          "word": "elect",
+          "phonetic": "/ɪˈlekt/",
+          "meaning": "选择，选定",
+          "usage": "此处不是'选举'之意，而是'选择、选定'的正式用法"
+        },
+        {
+          "word": "primary",
+          "phonetic": "/ˈpraɪməri/",
+          "meaning": "首要的，主要的",
+          "usage": "强调最重要或最优先的"
+        },
+        {
+          "word": "Socratic",
+          "phonetic": "/soʊˈkrætɪk/",
+          "meaning": "苏格拉底式的",
+          "usage": "指苏格拉底式的追问和思辨方法，通过不断提问来探究真理"
+        },
+        {
+          "word": "moral",
+          "phonetic": "/ˈmɒrəl/",
+          "meaning": "道德的",
+          "usage": "与ethics相近，涉及是非善恶的判断"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "define...as...句型",
+          "explanation": "学术定义的标准句型，as后接被定义项的属性或特征",
+          "inSentence": "define him as an individual who..."
+        },
+        {
+          "point": "定语从句中的宾语后置",
+          "explanation": "elect的正常宾语是the activity of thinking...，但因其过长，先将宾语补足语as his primary duty and pleasure in life提前",
+          "inSentence": "has elected as his primary duty and pleasure in life the activity of thinking... = has elected the activity of thinking... as his primary duty and pleasure in life"
+        },
+        {
+          "point": "who引导的限制性定语从句",
+          "explanation": "who修饰先行词individual，从句完整描述这类人的特征",
+          "inSentence": "an individual who has elected..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "I shall define him as an individual / who has elected / as his primary duty and pleasure in life / the activity of thinking / in a Socratic way / about moral problems.",
+        "restructuring": "英文定语从句中宾语the activity因过长而后置；中文翻译时，将定语从句转化为冒号后的解释性分句，并调整宾语和宾语补足语的语序为'把……作为……'。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将定语从句转化为冒号后的独立分句'他们把……作为……'"
+          },
+          {
+            "name": "语序还原",
+            "application": "将elect...as...的后置宾语还原为正常语序'把……的活动作为……'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'这样一些人'引出individual的含义，用'他们'代指"
+          }
+        ],
+        "pitfalls": [
+          "elect在此处意为'选择'而非'选举'",
+          "him泛指知识分子这一类人，不宜译为'他'，应译为复数'他们'",
+          "in a Socratic way修饰thinking而非整个句子，应译为'以苏格拉底的方式思考'"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "他的职能与法官相似，法官必须承担这样的义务：即以尽可能明显的方式揭示导致他做出决定的推理过程。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表(SVC) + 非限制性定语从句 + 定语从句（嵌套）",
+        "mainClause": "His function is analogous to that of a judge",
+        "subordinateClauses": [
+          {
+            "type": "非限制性定语从句",
+            "content": "who must accept the obligation of revealing in as obvious a manner as possible the course of reasoning which led him to his decision",
+            "function": "修饰a judge，说明法官的职责"
+          },
+          {
+            "type": "定语从句",
+            "content": "which led him to his decision",
+            "function": "修饰the course of reasoning，说明推理过程的性质"
+          }
+        ],
+        "modifiers": [
+          "analogous to that of a judge：介词短语作表语，that指代function",
+          "in as obvious a manner as possible：介词短语作方式状语，修饰revealing",
+          "of revealing...the course of reasoning：介词短语修饰obligation"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "analogous",
+          "phonetic": "/əˈnæləɡəs/",
+          "meaning": "类似的，相似的",
+          "usage": "analogous to... 与……类似，常用于学术比较"
+        },
+        {
+          "word": "obligation",
+          "phonetic": "/ˌɒblɪˈɡeɪʃən/",
+          "meaning": "义务，责任",
+          "usage": "accept the obligation of doing sth. 承担做某事的义务"
+        },
+        {
+          "word": "reveal",
+          "phonetic": "/rɪˈviːl/",
+          "meaning": "揭示，公开",
+          "usage": "指将隐藏的事物公之于众"
+        },
+        {
+          "word": "course of reasoning",
+          "phonetic": "/kɔːrs əv ˈriːzənɪŋ/",
+          "meaning": "推理过程",
+          "usage": "指从前提得出结论的逻辑推理步骤"
+        },
+        {
+          "word": "decision",
+          "phonetic": "/dɪˈsɪʒən/",
+          "meaning": "决定，判决",
+          "usage": "在司法语境中指法官的判决或裁定"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "that of结构",
+          "explanation": "that指代前面出现过的名词function，避免重复，that of a judge = the function of a judge",
+          "inSentence": "His function is analogous to that of a judge"
+        },
+        {
+          "point": "as...as possible结构",
+          "explanation": "in as + 形容词 + a + 名词 + as possible，表示'尽可能……地'",
+          "inSentence": "in as obvious a manner as possible = 以尽可能明显/明确的方式"
+        },
+        {
+          "point": "宾语后置",
+          "explanation": "revealing的宾语the course of reasoning因带有长定语从句而后置到方式状语之后",
+          "inSentence": "revealing in as obvious a manner as possible the course of reasoning = revealing the course of reasoning in as obvious a manner as possible"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "His function is analogous to that of a judge, / who must accept the obligation / of revealing / in as obvious a manner as possible / the course of reasoning / which led him to his decision.",
+        "restructuring": "英文who引导的非限制性定语从句很长；中文翻译时用'法官'重复who所指代的内容，另起分句。宾语后置的revealing...the course of reasoning还原为正常语序'揭示……推理过程'。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将who非限制性定语从句译为独立分句'法官必须承担……'"
+          },
+          {
+            "name": "语序还原",
+            "application": "将revealing + 方式状语 + 宾语还原为'以……方式揭示……'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加了'这样的'修饰义务，引出后面的具体内容"
+          }
+        ],
+        "pitfalls": [
+          "that of a judge中的that指function而非judge，不可混淆",
+          "in as obvious a manner as possible中obvious修饰manner，不是修饰revealing",
+          "which led him to his decision修饰the course of reasoning，不修饰decision"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "我把他（一般科学家）排除在外，因为尽管他的成就可能有助于解决道德问题，但他所承担的任务仅仅是触及这些问题的事实层面。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾(SVO) + 原因状语从句（含让步状语从句）",
+        "mainClause": "I have excluded him",
+        "subordinateClauses": [
+          {
+            "type": "原因状语从句",
+            "content": "because, while his accomplishments may contribute to the solution of moral problems, he has not been charged with the task of approaching any but the factual aspects of those problems",
+            "function": "说明排除他的原因"
+          },
+          {
+            "type": "让步状语从句（嵌套于原因从句中）",
+            "content": "while his accomplishments may contribute to the solution of moral problems",
+            "function": "表示让步，承认科学家的成就有价值"
+          }
+        ],
+        "modifiers": [
+          "while：引导让步状语从句，意为'尽管'",
+          "any but：固定搭配，意为'除了……之外的任何'，即'仅仅是'",
+          "of approaching any but the factual aspects of those problems：介词短语修饰task"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "exclude",
+          "phonetic": "/ɪkˈskluːd/",
+          "meaning": "排除，不包括",
+          "usage": "exclude sb. from sth. 把某人排除在外"
+        },
+        {
+          "word": "accomplishment",
+          "phonetic": "/əˈkɒmplɪʃmənt/",
+          "meaning": "成就，成绩",
+          "usage": "指已完成的有价值和意义的工作"
+        },
+        {
+          "word": "contribute to",
+          "phonetic": "/kənˈtrɪbjuːt tuː/",
+          "meaning": "有助于，促成",
+          "usage": "contribute to sth. 对……有贡献"
+        },
+        {
+          "word": "be charged with",
+          "phonetic": "/tʃɑːrdʒd/",
+          "meaning": "被赋予……的任务/职责",
+          "usage": "be charged with the task of... 被委托承担……的任务"
+        },
+        {
+          "word": "any but",
+          "phonetic": "/ˈeni bʌt/",
+          "meaning": "除……以外的任何（都不是），仅仅是",
+          "usage": "not...any but = 除了……以外都不是，即'仅仅是'"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "while引导的让步状语从句",
+          "explanation": "while位于从句之首时，可表示让步，意为'尽管、虽然'",
+          "inSentence": "while his accomplishments may contribute to... = 尽管他的成就可能有助于……"
+        },
+        {
+          "point": "not...any but...结构",
+          "explanation": "not...any but + 名词，表示'除了……之外的任何（都不是）'，即'仅仅是/只有'",
+          "inSentence": "he has not been charged with the task of approaching any but the factual aspects = 他承担的任务仅涉及事实层面"
+        },
+        {
+          "point": "原因从句中嵌套让步从句",
+          "explanation": "because从句中包含while让步从句，形成'因为尽管A，但B'的逻辑结构",
+          "inSentence": "because, while..., he has not been charged with..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "I have excluded him / because, / while his accomplishments may contribute to the solution of moral problems, / he has not been charged with the task / of approaching any but the factual aspects of those problems.",
+        "restructuring": "英文because从句中嵌套while让步从句，逻辑层次为'因为（尽管A，但B）'；中文翻译时保持同样的逻辑层次，用'因为尽管……但……'来对应。him增译为'他（一般科学家）'使指代明确。",
+        "techniques": [
+          {
+            "name": "增译法",
+            "application": "him增译为'他（一般科学家）'，因上文提到the average scientist，需明确指代对象"
+          },
+          {
+            "name": "词义选择",
+            "application": "any but在此结构中译为'仅仅是/仅仅涉及'，体现'除了……以外都不是'的限制含义"
+          },
+          {
+            "name": "直译法",
+            "application": "while让步从句直译为'尽管'，because直译为'因为'，保持原文逻辑层次"
+          }
+        ],
+        "pitfalls": [
+          "while在此处意为'尽管'（让步）而非'当……时'（时间），需根据语境判断",
+          "not...any but...结构容易误译为'不承担任何任务'，实际意思是'只承担……的任务'",
+          "him指上文的the average scientist，翻译时需补明指代"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "但是他的首要任务并不是思考支配其活动的道德准则，正如人们并不指望商人把精力投入对商业行为准则的探索一样。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表(SVC) + not...any more than...比较结构",
+        "mainClause": "his primary task is not to think about the moral code",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which governs his activity",
+            "function": "修饰moral code，说明道德准则的作用"
+          }
+        ],
+        "modifiers": [
+          "not...any more than...：比较结构，表示'不……正如……不……一样'",
+          "to dedicate his energies to an exploration of rules of conduct in business：不定式短语作is expected的宾语",
+          "of rules of conduct in business：介词短语修饰exploration"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "moral code",
+          "phonetic": "/ˈmɒrəl koʊd/",
+          "meaning": "道德准则",
+          "usage": "code指准则、规范，moral code即道德行为规范"
+        },
+        {
+          "word": "govern",
+          "phonetic": "/ˈɡʌvərn/",
+          "meaning": "支配，约束",
+          "usage": "此处不是'统治'，而是'规范、支配（行为）'"
+        },
+        {
+          "word": "dedicate...to...",
+          "phonetic": "/ˈdedɪkeɪt/",
+          "meaning": "把……投入/致力于……",
+          "usage": "dedicate one's energies to... 把精力投入到……"
+        },
+        {
+          "word": "exploration",
+          "phonetic": "/ˌekspləˈreɪʃən/",
+          "meaning": "探索，研究",
+          "usage": "指对某一主题的深入研究和探讨"
+        },
+        {
+          "word": "rules of conduct",
+          "phonetic": "/ruːlz əv ˈkɒndʌkt/",
+          "meaning": "行为准则",
+          "usage": "指规范行为的规则和标准"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "not...any more than...比较结构",
+          "explanation": "not A any more than B，表示'A不……正如B不……一样'，前后两句都是否定含义",
+          "inSentence": "his primary task is not to think...any more than a businessman is expected to dedicate... 前后两者都不是其主要任务/人们都不指望"
+        },
+        {
+          "point": "which引导的限制性定语从句",
+          "explanation": "which修饰moral code",
+          "inSentence": "the moral code which governs his activity"
+        },
+        {
+          "point": "被动语态",
+          "explanation": "is expected为被动语态，表示'被指望/被期望'",
+          "inSentence": "a businessman is expected to... = 人们指望商人……"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "But his primary task is not to think about / the moral code which governs his activity, / any more than a businessman is expected / to dedicate his energies / to an exploration of rules of conduct in business.",
+        "restructuring": "英文not...any more than...比较结构在中文中用'……不是……，正如……不……一样'来对应。than后面的被动语态is expected转化为主动表达'人们并不指望'。",
+        "techniques": [
+          {
+            "name": "被动转主动",
+            "application": "a businessman is expected to...译为'人们并不指望商人……'，增加主语'人们'"
+          },
+          {
+            "name": "类比结构的翻译",
+            "application": "not...any more than...译为'……不是……，正如……不……一样'，用'正如'引出类比"
+          },
+          {
+            "name": "定语前置",
+            "application": "which governs his activity译为前置定语'支配其活动的'"
+          }
+        ],
+        "pitfalls": [
+          "not...any more than...表示前后都是否定，不能译为'不是……而是'的转折关系",
+          "governs在此意为'支配/约束'而非'统治'",
+          "exploration在此不是'探险'而是'探索/研究'"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "他们可能教得很好，而且收入也远超其薪水，但他们中的大多数对人类问题很少或根本不做涉及道德判断的独立思考。",
+      "structureAnalysis": {
+        "sentencePattern": "并列句（but连接转折关系）",
+        "mainClause": "They may teach very well, and more than earn their salaries, but most of them make little or no independent reflections on human problems",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which involve moral judgment",
+            "function": "修饰human problems，说明这些人类问题涉及道德判断"
+          }
+        ],
+        "modifiers": [
+          "more than earn their salaries：比较短语，表示'不仅仅赚得薪水'，即贡献超过所得报酬",
+          "little or no：并列修饰independent reflections，表示'很少或没有'",
+          "on human problems：介词短语修饰reflections，说明思考的对象"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "more than",
+          "phonetic": "/mɔːr ðæn/",
+          "meaning": "超过，不仅仅",
+          "usage": "more than earn their salaries意为'做的远不止对得起那份薪水'，即贡献超出报酬"
+        },
+        {
+          "word": "reflection",
+          "phonetic": "/rɪˈflekʃən/",
+          "meaning": "思考，反思",
+          "usage": "make reflections on sth. 对某事进行思考"
+        },
+        {
+          "word": "independent",
+          "phonetic": "/ˌɪndɪˈpendənt/",
+          "meaning": "独立的",
+          "usage": "修饰reflections，指不依赖他人的、自主的思考"
+        },
+        {
+          "word": "involve",
+          "phonetic": "/ɪnˈvɒlv/",
+          "meaning": "涉及，包含",
+          "usage": "involve moral judgment 涉及道德判断"
+        },
+        {
+          "word": "moral judgment",
+          "phonetic": "/ˈmɒrəl ˈdʒʌdʒmənt/",
+          "meaning": "道德判断",
+          "usage": "指对是非善恶的评价和判断"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "but连接的转折并列句",
+          "explanation": "but连接两个语义相反的并列分句，前句肯定，后句否定",
+          "inSentence": "They may teach very well...but most of them make little or no..."
+        },
+        {
+          "point": "more than的比较含义",
+          "explanation": "more than + 动词短语，表示'做的不止……/超过……'",
+          "inSentence": "more than earn their salaries = 贡献不止于挣薪水（做的比薪水所对应的更多）"
+        },
+        {
+          "point": "little or no的否定表达",
+          "explanation": "little or no + 不可数名词，表示'很少或根本没有'",
+          "inSentence": "make little or no independent reflections = 很少或根本不做独立思考"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "They may teach very well, / and more than earn their salaries, / but most of them make little or no independent reflections / on human problems / which involve moral judgment.",
+        "restructuring": "英文为but连接的转折并列句；中文保持'虽然……但……'的转折逻辑。more than earn their salaries译为'收入也远超其薪水'；定语从句which involve moral judgment前置为'涉及道德判断的'。",
+        "techniques": [
+          {
+            "name": "定语前置",
+            "application": "which involve moral judgment译为前置定语'涉及道德判断的'修饰'人类问题'"
+          },
+          {
+            "name": "增译法",
+            "application": "more than earn their salaries增译为'而且收入也远超其薪水'，使含义更明确"
+          },
+          {
+            "name": "否定表达的翻译",
+            "application": "little or no译为'很少或根本不做'，保持原文的否定力度"
+          }
+        ],
+        "pitfalls": [
+          "more than earn their salaries不是'挣得比薪水更多'的简单比较，而是'贡献超出所得报酬'之意",
+          "reflections在此不是'反射'或'倒影'，而是'思考、反思'",
+          "which involve moral judgment修饰human problems而非reflections"
+        ]
+      }
+    }
+  ]
+}

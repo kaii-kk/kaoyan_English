@@ -1,0 +1,469 @@
+{
+  "year": 2009,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "人们可以说，衡量任何社会制度价值的标准在于它在扩大和改进经验方面的效果，但这种效果并非其原始动机的一部分。",
+      "structureAnalysis": {
+        "sentencePattern": "It作形式主语的主系表（SVC）+ but连接的并列分句",
+        "mainClause": "It may be said that... but this effect is not...（两个并列分句：It may be said... + but this effect is not...）",
+        "subordinateClauses": [
+          {
+            "type": "主语从句（由it作形式主语代替）",
+            "content": "that the measure of the worth of any social institution is its effect in enlarging and improving experience",
+            "function": "it为形式主语，that从句为真正的主语"
+          }
+        ],
+        "modifiers": [
+          "\"of the worth of any social institution\" 两个介词短语层层嵌套，作the measure的后置定语",
+          "\"in enlarging and improving experience\" 介词短语作状语/定语，修饰effect",
+          "\"of its original motive\" 介词短语作a part的后置定语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "measure",
+          "phonetic": "/ˈmeʒə/",
+          "meaning": "衡量标准，尺度",
+          "usage": "此处为名词，the measure of the worth of...意为「衡量……价值的标准」"
+        },
+        {
+          "word": "institution",
+          "phonetic": "/ˌɪnstɪˈtjuːʃən/",
+          "meaning": "制度，机构",
+          "usage": "social institution意为「社会制度「，指宗教、家庭、劳动等各种社会建制"
+        },
+        {
+          "word": "enlarging",
+          "phonetic": "/ɪnˈlɑːdʒɪŋ/",
+          "meaning": "扩大，扩展",
+          "usage": "动名词，与improving并列，enlarging experience意为「扩展经验」"
+        },
+        {
+          "word": "motive",
+          "phonetic": "/ˈməʊtɪv/",
+          "meaning": "动机，目的",
+          "usage": "original motive指社会制度建立之初的原始目的，与后来发现的教育效果形成对比"
+        },
+        {
+          "word": "worth",
+          "phonetic": "/wɜːθ/",
+          "meaning": "价值",
+          "usage": "名词，the worth of any social institution即「任何社会制度的价值」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "It作形式主语",
+          "explanation": "当主语从句较长时，用it作形式主语置于句首，将真正的主语that从句后置，避免头重脚轻。",
+          "inSentence": "It may be said that...中，it为形式主语，真正的主语是that引导的从句"
+        },
+        {
+          "point": "but连接的并列句",
+          "explanation": "but连接两个语义转折的并列分句。前句说衡量标准是效果，后句说效果不是原始动机的一部分。",
+          "inSentence": "...is its effect in enlarging and improving experience, but this effect is not a part of its original motive"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "It may be said / that the measure of the worth of any social institution / is its effect in enlarging and improving experience, / but this effect is not a part of its original motive. 依据：按形式主语/主语从句主语/主语从句谓语和表语/转折分句切分",
+        "restructuring": "英文the measure of the worth of any social institution层层嵌套的介词短语，中文转化为「衡量任何社会制度价值的标准「，将嵌套定语前置化。its effect in enlarging and improving experience译为「它在扩大和改进经验方面的效果「，将in短语转化为「在……方面的「定语。",
+        "techniques": [
+          {
+            "name": "被动转主动",
+            "application": "It may be said译为「人们可以说「，将英文被动形式转为中文主动表达"
+          },
+          {
+            "name": "定语前置",
+            "application": "将of the worth of any social institution多层后置定语转化为中文前置定语「任何社会制度价值的」"
+          },
+          {
+            "name": "增译法",
+            "application": "增加「在于「来衔接「标准「与「效果「之间的逻辑关系"
+          }
+        ],
+        "pitfalls": [
+          "\"institution\"在此语境中不是「机构「而是「制度「或「建制」",
+          "\"experience\"在杜威哲学语境中指广义的「经验「，不可译为「经历」",
+          "\"original motive」需结合上文理解为制度建立的「原始动机/初衷」"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "人们只是逐渐地才注意到制度的这种副产品，而把这种效果视为制度运行中的指导性因素，则更是经历了漫长的过程。",
+      "structureAnalysis": {
+        "sentencePattern": "倒装句 + and连接的并列倒装句",
+        "mainClause": "the by-product was noted（第一分句还原后）+ this effect was considered as a directive factor（第二分句还原后）",
+        "subordinateClauses": [],
+        "modifiers": [
+          "\"Only gradually\" 副词短语前置引起部分倒装",
+          "\"of the institution\" 介词短语作the by-product的后置定语",
+          "\"only more gradually still\" 副词短语前置，more gradually表示「更加缓慢地」",
+          "\"in the conduct of the institution\" 介词短语作后置定语，修饰factor",
+          "\"as a directive factor\" 介词短语作主语补足语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "gradually",
+          "phonetic": "/ˈɡrædjʊəli/",
+          "meaning": "逐渐地，渐渐地",
+          "usage": "副词，only gradually强调过程的缓慢性。only more gradually still表示「更是缓慢」"
+        },
+        {
+          "word": "by-product",
+          "phonetic": "/ˈbaɪ prɒdʌkt/",
+          "meaning": "副产品",
+          "usage": "指社会制度运行过程中附带产生的教育效果，非有意为之的结果"
+        },
+        {
+          "word": "directive",
+          "phonetic": "/dɪˈrektɪv/",
+          "meaning": "指导性的，引导性的",
+          "usage": "directive factor意为「指导性因素「，指能够引导制度运行方向的因素"
+        },
+        {
+          "word": "conduct",
+          "phonetic": "/ˈkɒndʌkt/",
+          "meaning": "运行，管理，实施",
+          "usage": "名词，the conduct of the institution指「制度的运行/管理」"
+        },
+        {
+          "word": "noted",
+          "phonetic": "/nəʊtɪd/",
+          "meaning": "注意到，被注意",
+          "usage": "被动语态was noted，意为「被注意到」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "Only + 副词/状语前置引起的部分倒装",
+          "explanation": "当only修饰的副词或状语短语置于句首时，句子需部分倒装，即助动词/系动词提至主语之前。",
+          "inSentence": "Only gradually was the by-product...中，was提至主语the by-product之前；only more gradually still was this effect...同理"
+        },
+        {
+          "point": "并列的倒装结构",
+          "explanation": "and连接两个平行的倒装句，形成对称结构，第二个分句用still进一步强调程度的递进。",
+          "inSentence": "两个only...was...结构并列，第二个more gradually still表示比第一个过程更加缓慢"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Only gradually / was the by-product of the institution noted, / and only more gradually still / was this effect considered as a directive factor / in the conduct of the institution. 依据：按倒装状语/第一个倒装分句/第二个倒装状语/第二个分句主干/修饰成分切分",
+        "restructuring": "英文两个only引起的倒装句并列。中文需还原为正常语序，但保留「只是……才「的强调语气。第二个分句more gradually still需要特别处理，译为「更是经历了漫长的过程「，体现递进意味。被动语态转为中文主动句。",
+        "techniques": [
+          {
+            "name": "倒装还原",
+            "application": "将was the by-product noted还原为the by-product was noted的正常语序理解，再译为中文主动句"
+          },
+          {
+            "name": "被动转主动",
+            "application": "was noted译为「注意到「，was considered译为「视为「，增加主语「人们」"
+          },
+          {
+            "name": "意译法",
+            "application": "only more gradually still译为「更是经历了漫长的过程「，比直译「更加缓慢地「更自然流畅"
+          }
+        ],
+        "pitfalls": [
+          "倒装句结构容易被忽略，导致语序理解错误",
+          "\"still」在句末表示「更加、还「的程度递进，不可忽略",
+          "\"conduct」此处为名词「运行「，而非动词「指挥「或名词「行为」"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "虽然我们在与年轻人接触时容易忽略我们的行为对他们性情的影响，但这并不像与成年人打交道时那样容易忽略。",
+      "structureAnalysis": {
+        "sentencePattern": "While引导的让步状语从句 + 主句（主系表SVC）",
+        "mainClause": "it is not so easy as in dealing with adults（主句骨干：it作形式主语 + is + 表语not so easy）",
+        "subordinateClauses": [
+          {
+            "type": "让步状语从句",
+            "content": "While it is easy to ignore in our contact with them the effect of our acts upon their disposition",
+            "function": "表示让步，「虽然……「，为主句提供对比背景"
+          }
+        ],
+        "modifiers": [
+          "\"in our contact with them\" 介词短语作时间状语，修饰ignore",
+          "\"of our acts upon their disposition\" 多层介词短语作the effect的后置定语",
+          "\"as in dealing with adults\" 比较状语，与前面的so easy形成so...as比较结构",
+          "\"them\"指代上文提到的the young（年轻人）"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "disposition",
+          "phonetic": "/ˌdɪspəˈzɪʃən/",
+          "meaning": "性情，性格，倾向",
+          "usage": "此处指年轻人的性格倾向。the effect upon their disposition意为「对他们性情的影响」"
+        },
+        {
+          "word": "ignore",
+          "phonetic": "/ɪɡˈnɔː/",
+          "meaning": "忽略，忽视",
+          "usage": "ignore the effect of...意为「忽略……的影响」"
+        },
+        {
+          "word": "contact",
+          "phonetic": "/ˈkɒntækt/",
+          "meaning": "接触，交往",
+          "usage": "in our contact with them意为「在与他们接触时「，them指代年轻人"
+        },
+        {
+          "word": "dealing with",
+          "phonetic": "/ˈdiːlɪŋ wɪð/",
+          "meaning": "与……打交道，处理",
+          "usage": "deal with adults意为「与成年人打交道」"
+        },
+        {
+          "word": "acts",
+          "phonetic": "/ækts/",
+          "meaning": "行为，行动",
+          "usage": "our acts指我们的行为举止，the effect of our acts即「我们行为的影响」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "While引导的让步状语从句",
+          "explanation": "while置于句首时常表示「虽然、尽管「，引导让步状语从句，与主句形成语义转折。",
+          "inSentence": "While it is easy to ignore...译为「虽然……容易忽略……「，主句it is not so easy...形成对比"
+        },
+        {
+          "point": "so...as比较结构",
+          "explanation": "not so...as...表示「不如……那样……「。此处省略了后面的不定式，完整形式为it is not so easy (to ignore...) as (it is easy to ignore...) in dealing with adults。",
+          "inSentence": "it is not so easy as in dealing with adults，意为「不像与成年人打交道时那样容易（忽略）」"
+        },
+        {
+          "point": "it作形式主语",
+          "explanation": "it为形式主语，真正的主语是后面的不定式to ignore...。",
+          "inSentence": "it is easy to ignore...中it为形式主语，真正主语是to ignore the effect of our acts upon their disposition"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "While it is easy to ignore / in our contact with them / the effect of our acts upon their disposition, / it is not so easy / as in dealing with adults. 依据：按让步从句主干/状语/宾语/主句/比较状语切分",
+        "restructuring": "英文while从句中不定式to ignore的宾语the effect被状语in our contact with them隔开。中文处理时先将状语「在与年轻人接触时「提前，再引出宾语。them需明确译为「年轻人「（上下文指代）。主句省略的不定式需在中文中补出含义。",
+        "techniques": [
+          {
+            "name": "代词明确化",
+            "application": "them根据上下文明确译为「年轻人「，避免指代不清"
+          },
+          {
+            "name": "语序调整",
+            "application": "将ignore后插入的状语in our contact with them提前至ignore之前，符合中文语序"
+          },
+          {
+            "name": "增译法",
+            "application": "主句it is not so easy省略了to ignore...，中文增补「忽略「一词使意思完整"
+          }
+        ],
+        "pitfalls": [
+          "\"while」在此表示让步「虽然「，不可误译为「当……时候」",
+          "\"them」的指代需联系上文确定为「年轻人「，不可笼统翻译",
+          "主句省略成分需补出，否则「不像与成年人打交道那样容易「语义不完整"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "由于我们与年轻人打交道的主要任务是使他们能够参与共同的生活，我们不得不考虑自己是否正在培养他们获得这种能力的各种素质。",
+      "structureAnalysis": {
+        "sentencePattern": "Since引导的原因状语从句 + 主句（SVO）",
+        "mainClause": "we cannot help considering whether or not...（主句骨干：主语we + 谓语cannot help considering + whether引导的宾语从句）",
+        "subordinateClauses": [
+          {
+            "type": "原因状语从句",
+            "content": "Since our chief business with them is to enable them to share in a common life",
+            "function": "说明主句行为的原因"
+          },
+          {
+            "type": "宾语从句",
+            "content": "whether or not we are forming the powers which will secure this ability",
+            "function": "作considering的宾语，说明考虑的内容"
+          },
+          {
+            "type": "定语从句",
+            "content": "which will secure this ability",
+            "function": "修饰the powers，说明是什么样的能力/素质"
+          }
+        ],
+        "modifiers": [
+          "\"with them\"介词短语修饰business，them指年轻人",
+          "\"to enable them to share in a common life\"不定式短语作表语",
+          "\"this ability\"指代上文share in a common life的能力"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "chief",
+          "phonetic": "/tʃiːf/",
+          "meaning": "主要的，首要的",
+          "usage": "chief business意为「主要任务/事务「，强调最重要的职责"
+        },
+        {
+          "word": "enable",
+          "phonetic": "/ɪˈneɪbl/",
+          "meaning": "使……能够",
+          "usage": "enable sb. to do sth.使某人能够做某事。to enable them to share即「使他们能够参与」"
+        },
+        {
+          "word": "cannot help doing",
+          "phonetic": "/kəˈnɒt help ˈduːɪŋ/",
+          "meaning": "不得不，禁不住",
+          "usage": "固定搭配，cannot help considering意为「不得不考虑」"
+        },
+        {
+          "word": "powers",
+          "phonetic": "/ˈpaʊəz/",
+          "meaning": "能力，素质",
+          "usage": "复数形式，指各种能力和素质的总和。forming the powers意为「培养各种能力」"
+        },
+        {
+          "word": "secure",
+          "phonetic": "/sɪˈkjʊə/",
+          "meaning": "获得，确保",
+          "usage": "动词，secure this ability意为「获得/确保这种能力」"
+        },
+        {
+          "word": "share in",
+          "phonetic": "/ʃeə ɪn/",
+          "meaning": "参与，分享",
+          "usage": "share in a common life意为「参与共同生活/融入社会生活」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "Since引导的原因状语从句",
+          "explanation": "since表示「既然、由于「，引导原因状语从句，通常表示已知的原因，语气较because弱。",
+          "inSentence": "Since our chief business with them is to enable them...说明「不得不考虑「的原因"
+        },
+        {
+          "point": "cannot help doing（禁不住做某事）",
+          "explanation": "固定句型，表示「不得不/禁不住做某事「。help在此意为「避免、阻止「。",
+          "inSentence": "we cannot help considering意为「我们不得不考虑」"
+        },
+        {
+          "point": "whether or not引导宾语从句",
+          "explanation": "whether or not表示「是否「，引导宾语从句，提供正反两面的选择。",
+          "inSentence": "whether or not we are forming the powers...作considering的宾语"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Since our chief business with them / is to enable them to share in a common life / we cannot help considering / whether or not we are forming the powers / which will secure this ability. 依据：按原因从句主语/从句谓语和表语/主句谓语/宾语从句/定语从句切分",
+        "restructuring": "英文since从句在前、主句在后。中文保持同样顺序，用「由于……，我们不得不……「衔接。chief business with them译为「与年轻人打交道的主要任务「，将with them的介词短语转化为中文动词短语。powers在此语境中译为「素质「比「能力「更准确。",
+        "techniques": [
+          {
+            "name": "代词明确化",
+            "application": "them明确译为「年轻人「，与上文保持一致"
+          },
+          {
+            "name": "词义选择",
+            "application": "business在此译为「任务「而非「生意「；powers译为「素质「而非「权力」"
+          },
+          {
+            "name": "增译法",
+            "application": "增加「各种「修饰素质，使中文表达更加自然具体"
+          }
+        ],
+        "pitfalls": [
+          "\"business」不可误译为「生意「，在此语境中意为「事务、任务」",
+          "\"powers」不可误译为「权力「，应理解为「能力、素质」",
+          "\"secure」在此为动词「获得/确保「，非形容词「安全的」"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "因此，我们在迄今为止一直在讨论的广义教育过程中，得以区分出一种更为正规的教育形式——即直接教导或学校教育。",
+      "structureAnalysis": {
+        "sentencePattern": "被动语态的主谓宾（SVO），含插入语和破折号",
+        "mainClause": "We are led to distinguish a more formal kind of education（主句骨干：主语We + 谓语are led + 宾语补足语to distinguish...）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which we have been so far considering",
+            "function": "修饰the broad educational process，限定讨论范围"
+          }
+        ],
+        "modifiers": [
+          "\"thus\" 副词作结果状语，表示「因此」",
+          "\"within the broad educational process\" 介词短语作状语，插入在distinguish和其宾语之间",
+          "\"that of direct tuition or schooling\" 同位语，用破折号引出，解释a more formal kind of education",
+          "\"so far\" 副词短语修饰have been considering，表示「到目前为止」"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "distinguish",
+          "phonetic": "/dɪˈstɪŋɡwɪʃ/",
+          "meaning": "区分，辨别",
+          "usage": "distinguish A from B区分A和B。此处distinguish a more formal kind of education意为「区分出一种更正规的教育」"
+        },
+        {
+          "word": "broad",
+          "phonetic": "/brɔːd/",
+          "meaning": "广义的，广泛的",
+          "usage": "broad educational process指广义的教育过程，包括日常生活中的教育和正规教育"
+        },
+        {
+          "word": "formal",
+          "phonetic": "/ˈfɔːml/",
+          "meaning": "正规的，正式的",
+          "usage": "formal education/education指正规的、有组织的教育，与incidental（偶然的）相对"
+        },
+        {
+          "word": "tuition",
+          "phonetic": "/tjuːˈɪʃən/",
+          "meaning": "教导，讲授",
+          "usage": "direct tuition指直接的教授和指导。注意tuition也可指「学费」"
+        },
+        {
+          "word": "schooling",
+          "phonetic": "/ˈskuːlɪŋ/",
+          "meaning": "学校教育",
+          "usage": "指在学校的系统教育，与家庭教育或社会教育相对"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "被动语态be led to do",
+          "explanation": "be led to do sth.意为「被引导去做某事/从而做某事「，中文常译为主动语态。",
+          "inSentence": "We are thus led to distinguish译为「因此我们得以区分「或「因此被引导去区分」"
+        },
+        {
+          "point": "破折号引出同位语",
+          "explanation": "破折号后的that of direct tuition or schooling是a more formal kind of education的同位语，对其进行具体解释。",
+          "inSentence": "a more formal kind of education — that of direct tuition or schooling，破折号后面具体说明了「更正规的教育「是什么"
+        },
+        {
+          "point": "which引导的定语从句分隔了主句的动词和宾语",
+          "explanation": "定语从句which we have been so far considering修饰process，但插入在distinguish和其宾语之间，增加了理解难度。",
+          "inSentence": "distinguish, [within the broad educational process which...], a more formal kind of education——定语从句将动词和宾语隔开"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "We are thus led to distinguish, / within the broad educational process / which we have been so far considering, / a more formal kind of education / — that of direct tuition or schooling. 依据：按主句谓语/状语/定语从句/宾语/同位语切分",
+        "restructuring": "英文将状语within...和定语从句which...插入distinguish和宾语之间。中文将插入成分用「在……中「的框架提前处理，使动词「区分出「与宾语「教育形式「更紧凑。破折号后的同位语直接译为「即……「。",
+        "techniques": [
+          {
+            "name": "被动转主动",
+            "application": "We are thus led to distinguish译为「我们得以区分出「，化被动为主动"
+          },
+          {
+            "name": "语序调整",
+            "application": "将within介词短语及其定语从句整合为「在……过程中「的中文框架，置于动词和宾语之间"
+          },
+          {
+            "name": "同位语处理",
+            "application": "破折号后的同位语用「即「引出，保持原文的解释功能"
+          }
+        ],
+        "pitfalls": [
+          "\"tuition」在此意为「教导「而非「学费」",
+          "插入成分使distinguish与宾语分离，容易造成理解困难",
+          "\"broad」在教育语境中译为「广义的「比「宽广的「更恰当"
+        ]
+      }
+    }
+  ]
+}

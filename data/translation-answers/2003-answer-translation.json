@@ -1,0 +1,466 @@
+{
+  "year": 2003,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "而且，人类具有改造其生存环境的能力，从而使所有其他生命形式都受制于人类自身独特的观念和想象。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾(SVO) + 现在分词结果状语",
+        "mainClause": "humans have the ability to modify the environment",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "in which they live",
+            "function": "修饰先行词the environment，表示人类生活的环境"
+          }
+        ],
+        "modifiers": [
+          "Furthermore：副词，表示递进关系，连接上文",
+          "thus subjecting all other life forms to their own peculiar ideas and fancies：现在分词短语作结果状语，表示'改造环境'这一行为带来的自然结果",
+          "peculiar：形容词修饰ideas and fancies，意为'独特的、特有的'"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "modify",
+          "phonetic": "/ˈmɒdɪfaɪ/",
+          "meaning": "改造，改变",
+          "usage": "正式用语，指对事物进行局部的或一定程度的修改，不同于change（泛指改变）"
+        },
+        {
+          "word": "subject",
+          "phonetic": "/səbˈdʒekt/",
+          "meaning": "使……受制于，使……遭受",
+          "usage": "动词，常与to连用，意为'使……受制于/遭受……'"
+        },
+        {
+          "word": "peculiar",
+          "phonetic": "/pɪˈkjuːliər/",
+          "meaning": "独特的，特有的",
+          "usage": "此处取'特有的'义，非'奇怪的'义；peculiar to sb./sth. 表示'为……所特有'"
+        },
+        {
+          "word": "fancies",
+          "phonetic": "/ˈfænsiz/",
+          "meaning": "想象，幻想，奇想",
+          "usage": "与ideas并列，指人类特有的想象力和奇思妙想"
+        },
+        {
+          "word": "life forms",
+          "phonetic": "/laɪf fɔːrmz/",
+          "meaning": "生命形式",
+          "usage": "生物学术语，指各种生物种类"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "定语从句中介词+which的用法",
+          "explanation": "当定语从句的先行词在从句中充当介词宾语时，可将介词提前至关系代词which之前，形成'介词+which'结构",
+          "inSentence": "the environment in which they live = the environment which they live in"
+        },
+        {
+          "point": "现在分词短语作结果状语",
+          "explanation": "thus + 现在分词表示主句行为所导致的自然结果或逻辑后果，相当于and thus + 谓语动词",
+          "inSentence": "thus subjecting all other life forms to... 表示'改造环境'的结果是使其他生命形式受制于人类"
+        },
+        {
+          "point": "动词不定式作后置定语",
+          "explanation": "不定式短语修饰抽象名词ability，说明能力的具体内容",
+          "inSentence": "the ability to modify the environment，不定式to modify the environment修饰ability"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Furthermore, / humans have the ability / to modify the environment / in which they live, / thus subjecting all other life forms / to their own peculiar ideas and fancies.",
+        "restructuring": "英文先说主语humans和谓语have the ability，再用不定式和定语从句层层修饰；中文则将'生存环境'作为'改造'的宾语前置，'从而使'引出结果状语，符合中文先因后果的表达习惯。",
+        "techniques": [
+          {
+            "name": "词性转换",
+            "application": "ability to modify中的名词ability转化为动词'具有……的能力'，使中文更流畅"
+          },
+          {
+            "name": "增译法",
+            "application": "in which they live译为'其生存环境'，增加了'生存'使语义更完整明确"
+          },
+          {
+            "name": "被动转主动",
+            "application": "subjecting...to...原文为主动形式，译文'使……受制于'保留了主动语态"
+          }
+        ],
+        "pitfalls": [
+          "subject...to...容易误译为'使……服从于'，此处应理解为'使……受制于/受到……的影响'",
+          "peculiar在此处意为'独特的'而非'古怪的'，不宜译为贬义",
+          "life forms不宜直译为'生命形态'，应译为'生命形式'更符合学术语境"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "社会科学是知识探索的一个分支，它力求以与自然科学家研究自然现象时相同的理性的、有序的、系统的和冷静的方式来研究人类及其活动。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表(SVC) + 定语从句 + 定语从句（嵌套）",
+        "mainClause": "Social science is that branch of intellectual enquiry",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which seeks to study humans and their endeavors in the same reasoned, orderly, systematic, and dispassioned manner",
+            "function": "修饰that branch of intellectual enquiry，说明社会科学这一分支的研究目标和方式"
+          },
+          {
+            "type": "定语从句",
+            "content": "that natural scientists use for the study of natural phenomena",
+            "function": "修饰先行词manner，说明自然科学家所使用的研究方式"
+          }
+        ],
+        "modifiers": [
+          "reasoned, orderly, systematic, and dispassioned：四个并列形容词修饰manner，描绘研究方式的特征",
+          "in the same...manner：介词短语作方式状语，修饰study",
+          "of intellectual enquiry：介词短语作后置定语，修饰branch"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "intellectual enquiry",
+          "phonetic": "/ˌɪntəˈlektʃuəl ɪnˈkwaɪəri/",
+          "meaning": "知识探索，学术探究",
+          "usage": "intellectual指智力的、学术的；enquiry(=inquiry)指探究、研究"
+        },
+        {
+          "word": "endeavors",
+          "phonetic": "/ɪnˈdevərz/",
+          "meaning": "活动，努力",
+          "usage": "此处指人类的各种活动和事业，为正式用语"
+        },
+        {
+          "word": "reasoned",
+          "phonetic": "/ˈriːzənd/",
+          "meaning": "理性的，合乎逻辑的",
+          "usage": "形容词，强调经过理性思考的"
+        },
+        {
+          "word": "dispassioned",
+          "phonetic": "/dɪsˈpæʃənd/",
+          "meaning": "冷静的，客观的",
+          "usage": "前缀dis-表否定，passion激情，即'不带感情的、客观冷静的'"
+        },
+        {
+          "word": "phenomena",
+          "phonetic": "/fɪˈnɒmɪnə/",
+          "meaning": "现象（复数）",
+          "usage": "单数形式为phenomenon，学术用语中常见"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "the same...that...结构",
+          "explanation": "the same...that...引导定语从句，表示'与……相同的……'，that引导的从句修饰前面的名词",
+          "inSentence": "in the same...manner that natural scientists use，即'以自然科学家所使用的相同方式'"
+        },
+        {
+          "point": "定语从句的嵌套结构",
+          "explanation": "一个定语从句中包含另一个定语从句，形成层层修饰的关系",
+          "inSentence": "which引导的定语从句中又包含that引导的定语从句修饰manner"
+        },
+        {
+          "point": "并列形容词的排列",
+          "explanation": "多个形容词并列修饰同一名词时，用逗号分隔，最后两个用and连接",
+          "inSentence": "reasoned, orderly, systematic, and dispassioned四个形容词并列修饰manner"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Social science is that branch / of intellectual enquiry / which seeks to study humans and their endeavors / in the same reasoned, orderly, systematic, and dispassioned manner / that natural scientists use / for the study of natural phenomena.",
+        "restructuring": "英文结构为主系表+定语从句套定语从句；中文翻译时需将嵌套的定语从句拆解，把that引导的内层定语从句'自然科学家研究自然现象时使用的'提前作为方式状语的修饰语，形成'以与……相同的方式'的中文表达。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将that natural scientists use for the study of natural phenomena这一后置定语从句提前，译为'自然科学家研究自然现象时（所使用的）'，置于'方式'之前"
+          },
+          {
+            "name": "分译法",
+            "application": "将长定语从句拆分为两个分句：'它力求……'和'以与……相同的方式'"
+          },
+          {
+            "name": "词义选择",
+            "application": "dispassioned译为'冷静的'而非'无激情的'，更符合学术语境的褒义色彩"
+          }
+        ],
+        "pitfalls": [
+          "intellectual enquiry不宜译为'智力询问'，应译为'知识探索'或'学术探究'",
+          "the same...that...结构中that不是so that的目的关系，而是定语从句",
+          "endeavors在此处泛指人类的'活动、事业'，不宜译为'努力'"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "对第一手收集的资料加以重视，并把跨文化的视角引入对过去和现在各种文化的分析之中，使得这一研究成为一门独特的、非常重要的社会科学。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾(SVO)，主语为长名词短语",
+        "mainClause": "The emphasis...makes this study a unique and distinctly important social science",
+        "subordinateClauses": [],
+        "modifiers": [
+          "on data gathered first-hand：介词短语作后置定语，修饰emphasis；gathered first-hand为过去分词短语修饰data",
+          "combined with a cross-cultural perspective：过去分词短语作状语，与主语emphasis构成并列补充关系",
+          "brought to the analysis of cultures past and present：过去分词短语修饰perspective",
+          "past and present：形容词短语作后置定语修饰cultures",
+          "distinctly：副词修饰important，表示'显著地'"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "emphasis",
+          "phonetic": "/ˈemfəsɪs/",
+          "meaning": "重视，强调",
+          "usage": "emphasis on sth. 表示'对……的重视/强调'"
+        },
+        {
+          "word": "first-hand",
+          "phonetic": "/ˌfɜːst ˈhænd/",
+          "meaning": "第一手的，直接的",
+          "usage": "形容词或副词，指直接获得的、非转述的信息"
+        },
+        {
+          "word": "cross-cultural",
+          "phonetic": "/ˌkrɒs ˈkʌltʃərəl/",
+          "meaning": "跨文化的",
+          "usage": "前缀cross-表示'跨越'，常用于学术语境"
+        },
+        {
+          "word": "perspective",
+          "phonetic": "/pərˈspektɪv/",
+          "meaning": "视角，观点",
+          "usage": "指观察或分析事物的角度和方法"
+        },
+        {
+          "word": "distinctly",
+          "phonetic": "/dɪˈstɪŋktli/",
+          "meaning": "显著地，明显地",
+          "usage": "修饰形容词，表示程度"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "过去分词短语作后置定语",
+          "explanation": "过去分词短语放在名词之后，相当于被动语态的定语从句的省略形式",
+          "inSentence": "data gathered first-hand = data that is gathered first-hand; perspective brought to... = perspective that is brought to..."
+        },
+        {
+          "point": "combined with引导的插入成分",
+          "explanation": "过去分词短语combined with...作插入语，对主语进行补充说明，不影响主谓一致",
+          "inSentence": "combined with a cross-cultural perspective...是对emphasis的补充，主语仍然是emphasis，所以谓语用makes（单数）"
+        },
+        {
+          "point": "make + 宾语 + 宾语补足语结构",
+          "explanation": "make sb./sth. + 名词短语，表示'使……成为……'",
+          "inSentence": "makes this study a unique and distinctly important social science"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The emphasis on data gathered first-hand, / combined with a cross-cultural perspective / brought to the analysis of cultures past and present, / makes this study a unique and distinctly important social science.",
+        "restructuring": "英文主语极长（The emphasis...present），谓语makes很短；中文翻译时将长主语拆解为两个并列的动宾结构'对……加以重视'和'把……引入……'，使表达更符合中文多用动词短语的特点。",
+        "techniques": [
+          {
+            "name": "名词动词化",
+            "application": "将名词emphasis转化为动词'重视'，perspective前增加动词'引入'，使中文更简洁有力"
+          },
+          {
+            "name": "语序调整",
+            "application": "cultures past and present调整为'过去和现在的各种文化'，将后置定语past and present前置"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'各种'修饰文化，增加'一门'作量词，使中文更自然流畅"
+          }
+        ],
+        "pitfalls": [
+          "combined with不是谓语动词，而是过去分词短语作插入语，不影响主谓一致，主语仍是emphasis",
+          "first-hand修饰gathered而非直接修饰data，应理解为'以第一手方式收集的'",
+          "distinctly修饰important而非unique，意为'非常重要的'"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "泰勒把文化定义为'……一个复杂的整体，它包括信仰、艺术、道德、法律、习俗以及人作为社会成员所获得的其他任何能力和习惯'。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾(SVO) + define...as...结构",
+        "mainClause": "Tylor defined culture as '... that complex whole'",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which includes belief, art, morals, law, custom, and any other capabilities and habits acquired by man as a member of society",
+            "function": "修饰先行词that complex whole，具体说明'复杂的整体'包含的内容"
+          }
+        ],
+        "modifiers": [
+          "acquired by man as a member of society：过去分词短语作后置定语，修饰capabilities and habits",
+          "as a member of society：介词短语作状语，说明人获得这些能力和习惯的身份条件"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "define",
+          "phonetic": "/dɪˈfaɪn/",
+          "meaning": "给……下定义",
+          "usage": "define...as... 是固定搭配，意为'把……定义为……'"
+        },
+        {
+          "word": "complex whole",
+          "phonetic": "/ˈkɒmpleks hoʊl/",
+          "meaning": "复杂的整体",
+          "usage": "whole此处为名词，指'整体、统一体'"
+        },
+        {
+          "word": "morals",
+          "phonetic": "/ˈmɒrəlz/",
+          "meaning": "道德，道德规范",
+          "usage": "复数形式表示道德准则、道德观念"
+        },
+        {
+          "word": "acquire",
+          "phonetic": "/əˈkwaɪər/",
+          "meaning": "获得，习得",
+          "usage": "正式用语，指通过学习、经验等获得知识、技能或习惯"
+        },
+        {
+          "word": "custom",
+          "phonetic": "/ˈkʌstəm/",
+          "meaning": "习俗，风俗",
+          "usage": "此处为单数，泛指习俗这一类别"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "define...as...句型",
+          "explanation": "表示'将……定义为……'，是学术定义中最常用的句型",
+          "inSentence": "Tylor defined culture as '...that complex whole...'"
+        },
+        {
+          "point": "过去分词短语作后置定语",
+          "explanation": "过去分词短语acquired by...修饰前面的并列名词capabilities and habits",
+          "inSentence": "capabilities and habits acquired by man as a member of society = 人作为社会成员所获得的能力和习惯"
+        },
+        {
+          "point": "并列名词的列举",
+          "explanation": "多个名词用逗号分隔，最后两项用and连接",
+          "inSentence": "belief, art, morals, law, custom, and any other capabilities and habits"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Tylor defined culture as / '... that complex whole / which includes belief, art, morals, law, custom, / and any other capabilities and habits / acquired by man as a member of society.'",
+        "restructuring": "英文define...as...结构直接对应中文'把……定义为……'；定语从句which includes...译为'它包括……'独立成句；过去分词短语acquired by man as a member of society提前至capabilities and habits之前，译为'人作为社会成员所获得的'。",
+        "techniques": [
+          {
+            "name": "直译法",
+            "application": "define...as...直接对应'把……定义为……'，保留原文定义式的表达"
+          },
+          {
+            "name": "定语前置",
+            "application": "将过去分词短语acquired by man as a member of society转化为前置定语'人作为社会成员所获得的'"
+          },
+          {
+            "name": "分译法",
+            "application": "which引导的定语从句译为独立的分句'它包括……'，避免过长的定语"
+          }
+        ],
+        "pitfalls": [
+          "morals在此处意为'道德'而非'寓意'，应与ethics区分",
+          "custom此处为单数泛指'习俗'这一类别，不宜译为'海关'",
+          "acquired by man中的man泛指'人类'，不宜译为'男人'"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "因此，人类学中的'文化'概念，如同数学中'集合'的概念一样，是一个抽象概念，它使得大量的具体研究和理解成为可能。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表(SVC) + 插入语 + 定语从句",
+        "mainClause": "the anthropological concept of 'culture' is an abstract concept",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which makes possible immense amounts of concrete research and understanding",
+            "function": "修饰先行词an abstract concept，说明这一抽象概念的作用"
+          }
+        ],
+        "modifiers": [
+          "Thus：副词，表示因果关系，承接上文",
+          "like the concept of 'set' in mathematics：介词短语作插入语，进行类比",
+          "of 'culture'：介词短语修饰concept",
+          "anthropological：形容词修饰concept，表示学科领域"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "anthropological",
+          "phonetic": "/ˌænθrəpəˈlɒdʒɪkəl/",
+          "meaning": "人类学的",
+          "usage": "由anthropology（人类学）派生的形容词"
+        },
+        {
+          "word": "abstract",
+          "phonetic": "/ˈæbstrækt/",
+          "meaning": "抽象的",
+          "usage": "与concrete（具体的）相对，此处修饰concept"
+        },
+        {
+          "word": "set",
+          "phonetic": "/set/",
+          "meaning": "集合（数学术语）",
+          "usage": "在数学中指具有某种共同属性的元素组成的整体"
+        },
+        {
+          "word": "immense",
+          "phonetic": "/ɪˈmens/",
+          "meaning": "大量的，巨大的",
+          "usage": "修饰不可数名词amounts，表示数量极大"
+        },
+        {
+          "word": "concrete",
+          "phonetic": "/ˈkɒŋkriːt/",
+          "meaning": "具体的",
+          "usage": "与abstract相对，修饰research and understanding"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "like引导的插入语",
+          "explanation": "like + 名词短语构成介词短语，插入主句中进行类比说明，用逗号隔开",
+          "inSentence": "like the concept of 'set' in mathematics 将人类学的'文化'概念与数学的'集合'概念进行类比"
+        },
+        {
+          "point": "make possible的倒装用法",
+          "explanation": "当make的宾语过长时，可将宾语补足语possible提前至宾语之前，形成make + possible + 长宾语的结构",
+          "inSentence": "makes possible immense amounts of concrete research and understanding = makes immense amounts of... possible"
+        },
+        {
+          "point": "定语从句",
+          "explanation": "which引导限制性定语从句修饰abstract concept",
+          "inSentence": "which makes possible immense amounts of concrete research and understanding"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Thus, / the anthropological concept of 'culture,' / like the concept of 'set' in mathematics, / is an abstract concept / which makes possible / immense amounts of concrete research and understanding.",
+        "restructuring": "英文主干为A is B which...结构；中文保持类似的逻辑顺序，将like引导的类比插入语译为'如同……一样'保留在原位，定语从句单独成句'它使得……成为可能'。",
+        "techniques": [
+          {
+            "name": "直译法",
+            "application": "like the concept of 'set' in mathematics直译为'如同数学中集合的概念一样'，保留类比结构"
+          },
+          {
+            "name": "分译法",
+            "application": "which引导的定语从句拆分为独立分句'它使得大量的具体研究和理解成为可能'"
+          },
+          {
+            "name": "语序还原",
+            "application": "将makes possible + 长宾语还原为'使……成为可能'的中文正常语序"
+          }
+        ],
+        "pitfalls": [
+          "set在此为数学术语'集合'，不宜译为'一套'或'一组'",
+          "makes possible不是'使可能'而是'使……成为可能'，宾语是后面的research and understanding",
+          "anthropological concept不宜译为'人类学概念'，应译为'人类学中的……概念'更准确"
+        ]
+      }
+    }
+  ]
+}

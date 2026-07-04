@@ -1,0 +1,501 @@
+{
+  "year": 2023,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "人工智能还可以用来识别顾客在兴趣爱好、最喜欢的名人和时尚方面的生活方式选择，以便在通过社交媒体发布的营销信息中提供独特的内容。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ 不定式目的状语",
+        "mainClause": "AI can also be used to identify the lifestyle choices of customers",
+        "subordinateClauses": [],
+        "modifiers": [
+          "regarding their hobbies, favourite celebrities and fashions — 介词短语作后置定语，修饰 lifestyle choices，说明生活方式选择的具体方面",
+          "to provide unique content in marketing messages — 不定式短语作目的状语，说明识别生活方式选择的目的",
+          "put out through social media — 过去分词短语作后置定语，修饰 marketing messages，说明营销信息的发布渠道"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "identify",
+          "phonetic": "/aɪˈdentɪfaɪ/",
+          "meaning": "识别，辨别",
+          "usage": "此处指AI对顾客生活方式选择的辨识和判定，强调精准识别功能"
+        },
+        {
+          "word": "lifestyle choices",
+          "phonetic": "/ˈlaɪfstaɪl ˈtʃɔɪsɪz/",
+          "meaning": "生活方式选择",
+          "usage": "复合名词，涵盖消费习惯、兴趣偏好等生活层面的选择"
+        },
+        {
+          "word": "regarding",
+          "phonetic": "/rɪˈɡɑːrdɪŋ/",
+          "meaning": "关于，至于",
+          "usage": "介词用法，相当于 about/concerning，引出具体涉及的方面"
+        },
+        {
+          "word": "celebrities",
+          "phonetic": "/səˈlebrɪtiz/",
+          "meaning": "名人，明星",
+          "usage": "指公众人物，此处指顾客所追捧的明星偶像"
+        },
+        {
+          "word": "unique content",
+          "phonetic": "/juːˈniːk ˈkɒntent/",
+          "meaning": "独特的内容",
+          "usage": "强调内容的差异化和个性化特征"
+        },
+        {
+          "word": "put out",
+          "phonetic": "/pʊt aʊt/",
+          "meaning": "发布，发出",
+          "usage": "短语动词，此处指营销信息的对外发布与传播"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "被动语态",
+          "explanation": "英语中常用被动语态突出动作的承受者，汉语则倾向于使用主动表述或无主句",
+          "inSentence": "AI can also be used 为被动语态，翻译时可转为主动表述'人工智能还可以用来'"
+        },
+        {
+          "point": "介词短语作后置定语",
+          "explanation": "英语中介词短语常置于名词后作定语，汉语中定语需前置",
+          "inSentence": "regarding their hobbies... 修饰 lifestyle choices，翻译时需前置为'在……方面的生活方式选择'"
+        },
+        {
+          "point": "过去分词作后置定语",
+          "explanation": "过去分词短语作后置定语表示被动和完成意义，汉语需前置翻译",
+          "inSentence": "put out through social media 修饰 marketing messages，翻译时前置为'通过社交媒体发布的营销信息'"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "AI can also be used / to identify the lifestyle choices of customers / regarding their hobbies, favourite celebrities and fashions / to provide unique content / in marketing messages put out through social media. 切分依据：按照主干—动作目的—修饰限定—二级目的的语义层次切分",
+        "restructuring": "英语原句为'主语+被动谓语+宾语+介词定语+目的状语'的线性排列；汉语需将介词定语（regarding...）前移至名词前，将过去分词定语（put out...）前移至名词前，并将目的状语提前至动作之前以符合汉语'目的在前'的表达习惯",
+        "techniques": [
+          {
+            "name": "被动转主动",
+            "application": "AI can be used 译为'人工智能可以用来'，将英语被动语态转为汉语主动句式"
+          },
+          {
+            "name": "定语前置",
+            "application": "regarding 介词短语和 put out 过去分词短语均后置于所修饰名词，翻译时统一前移为前置定语"
+          },
+          {
+            "name": "增译法",
+            "application": "在'以便在……中提供独特的内容'处增加'以便'连接词，使目的关系更加明确"
+          }
+        ],
+        "pitfalls": [
+          "容易将 put out through social media 误解为谓语动词而非后置定语，导致句子结构混乱",
+          "regarding 容易误译为动词' regard '的含义，忽略其介词'关于'的用法",
+          "to provide unique content 容易与前面的 identify 并列理解，实际是目的状语"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "一些人认为，人工智能正在通过削弱创造力和减少就业岗位而对营销人员的角色产生负面影响，但他们也意识到这是降低成本和创造新信息的一种途径。",
+      "structureAnalysis": {
+        "sentencePattern": "并列句（but连接两个分句），两个分句均含有宾语从句",
+        "mainClause": "Some believe that... but they are aware that...",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "that AI is negatively impacting on the marketer's role by reducing creativity and removing jobs",
+            "function": "作believe的宾语，说明一些人持有的观点"
+          },
+          {
+            "type": "宾语从句",
+            "content": "that it is a way of reducing costs and creating new information",
+            "function": "作aware的宾语，说明他们同时意识到的事实"
+          }
+        ],
+        "modifiers": [
+          "by reducing creativity and removing jobs — 介词短语作方式状语，说明产生负面影响的具体途径",
+          "negatively — 副词修饰impacting，强调影响的方向为负面"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "negatively",
+          "phonetic": "/ˈneɡətɪvli/",
+          "meaning": "消极地，负面地",
+          "usage": "修饰impacting，明确影响性质为负面方向"
+        },
+        {
+          "word": "impact on",
+          "phonetic": "/ˈɪmpækt ɒn/",
+          "meaning": "对……产生影响",
+          "usage": "动词短语，impact作动词时与on搭配表示对某事物施加影响"
+        },
+        {
+          "word": "marketer",
+          "phonetic": "/ˈmɑːrkɪtər/",
+          "meaning": "营销人员，市场从业者",
+          "usage": "指从事市场营销工作的专业人士"
+        },
+        {
+          "word": "creativity",
+          "phonetic": "/ˌkriːeɪˈtɪvɪti/",
+          "meaning": "创造力，创意能力",
+          "usage": "指产生新想法和新创意的能力，此处被AI所削弱"
+        },
+        {
+          "word": "aware",
+          "phonetic": "/əˈweər/",
+          "meaning": "意识到的，知道的",
+          "usage": "形容词，常用于 be aware that 句型，表示对某事实的认知"
+        },
+        {
+          "word": "reducing costs",
+          "phonetic": "/rɪˈdjuːsɪŋ kɒsts/",
+          "meaning": "降低成本",
+          "usage": "商业常用搭配，指削减运营或生产开支"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "并列句结构（but转折）",
+          "explanation": "but连接两个并列分句，形成语义上的转折对比关系",
+          "inSentence": "前半句讲AI的负面影响，后半句讲人们也承认其正面价值，but形成转折"
+        },
+        {
+          "point": "宾语从句",
+          "explanation": "that引导的宾语从句跟在谓语动词后充当宾语成分",
+          "inSentence": "believe后和aware后各有一个that引导的宾语从句"
+        },
+        {
+          "point": "by + 动名词（方式状语）",
+          "explanation": "by后接动名词表示通过某种方式或手段",
+          "inSentence": "by reducing creativity and removing jobs 说明AI产生负面影响的具体方式"
+        },
+        {
+          "point": "动名词并列",
+          "explanation": "两个或多个动名词通过and连接形成并列结构",
+          "inSentence": "reducing creativity and removing jobs 两个动名词并列，共同作by的宾语"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Some believe that / AI is negatively impacting on the marketer's role / by reducing creativity and removing jobs, / but they are aware that / it is a way of reducing costs and creating new information. 切分依据：按两个并列分句的各自主干和修饰成分切分",
+        "restructuring": "英语原句方式状语 by reducing... 置于谓语之后，汉语中方式状语需前移至谓语之前，译为'通过……而对……产生负面影响'，符合汉语'方式在前'的表达习惯",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将by引导的方式状语前置到谓语之前，形成'通过……而……'的汉语句式"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'正在'以体现进行时态 is impacting 的持续性；增加'也'以强化but转折中的让步语气"
+          },
+          {
+            "name": "词性转换",
+            "application": "aware为形容词，翻译时转为动词'意识到'以符合汉语表达习惯"
+          }
+        ],
+        "pitfalls": [
+          "impacting on 中的 on 容易被忽略，导致将其误用为及物动词直接带宾语",
+          "they 的指代容易被误译为'AI'，实际指代的是前面的'Some (people)'",
+          "it 指代 AI 而非 creativity 或 jobs，需结合上下文准确判定"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "用于模拟人类互动的算法引发了许多此类担忧，尤其是因为没有人完全确定使用人工智能与客户互动的结果将会如何。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ as引导的原因状语从句",
+        "mainClause": "Algorithms are creating many of these concerns",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "that are used to simulate human interactions",
+            "function": "修饰主语 Algorithms，说明算法的用途"
+          },
+          {
+            "type": "原因状语从句",
+            "content": "as no-one is quite sure what the outcomes of using AI to interact with customers will be",
+            "function": "由as引导，解释担忧加剧的原因"
+          },
+          {
+            "type": "宾语从句",
+            "content": "what the outcomes of using AI to interact with customers will be",
+            "function": "作sure的宾语，说明不确定的具体内容"
+          }
+        ],
+        "modifiers": [
+          "especially — 副词修饰整个as从句，强调原因的重要性程度"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "algorithm",
+          "phonetic": "/ˈælɡərɪðəm/",
+          "meaning": "算法",
+          "usage": "计算机科学术语，指执行计算或解决问题的步骤规则"
+        },
+        {
+          "word": "simulate",
+          "phonetic": "/ˈsɪmjuleɪt/",
+          "meaning": "模拟，模仿",
+          "usage": "此处指用计算机程序模仿人类互动行为"
+        },
+        {
+          "word": "concern",
+          "phonetic": "/kənˈsɜːrn/",
+          "meaning": "担忧，忧虑",
+          "usage": "名词用法，指对某事物的不安或顾虑"
+        },
+        {
+          "word": "outcome",
+          "phonetic": "/ˈaʊtkʌm/",
+          "meaning": "结果，后果",
+          "usage": "指某行为或事件的最终结果，侧重不可预见的结局"
+        },
+        {
+          "word": "interact with",
+          "phonetic": "/ˌɪntərˈækt wɪð/",
+          "meaning": "与……互动/交流",
+          "usage": "此处指AI系统与客户之间的信息交互"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "定语从句",
+          "explanation": "that引导的定语从句修饰先行词algorithms，从句中that作主语",
+          "inSentence": "that are used to simulate human interactions 限定algorithms的类型"
+        },
+        {
+          "point": "as引导原因状语从句",
+          "explanation": "as可引导原因状语从句，语气较because弱，常用于补充说明已知原因",
+          "inSentence": "as no-one is quite sure... 补充说明担忧加剧的原因"
+        },
+        {
+          "point": "what引导的宾语从句",
+          "explanation": "what在从句中既作连接词又充当句子成分（主语或表语）",
+          "inSentence": "what the outcomes... will be 中what作will be的表语"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Algorithms / that are used to simulate human interactions / are creating many of these concerns, / especially as / no-one is quite sure / what the outcomes of using AI to interact with customers will be. 切分依据：按主干、定语从句、主句谓语、原因状语从句的层次切分",
+        "restructuring": "英语定语从句 that are used to... 后置于 algorithms，汉语需前移为'用于……的算法'；英语宾语从句 what...will be 采用疑问词引导，汉语可转为'……的结果将会如何'的陈述形式",
+        "techniques": [
+          {
+            "name": "定语从句前置",
+            "application": "that are used to simulate human interactions 前移为'用于模拟人类互动的'，作algorithms的前置定语"
+          },
+          {
+            "name": "被动转主动",
+            "application": "are used to simulate 译为'用于模拟'，化被动为主动表述"
+          },
+          {
+            "name": "词性转换",
+            "application": "creating在此不译为'创造'而译为'引发'，更符合与concerns的搭配习惯"
+          }
+        ],
+        "pitfalls": [
+          "creating concerns 容易被直译为'创造担忧'，应译为'引发/产生担忧'",
+          "as 容易被忽略为'当……时'的时间含义，此处为原因含义'因为'",
+          "what...will be 的时态是将来时，需注意体现'将会如何'"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "如果顾客不愿意共享数据，人工智能将缺乏必要的信息，从而无法有效运行，也无法利用机器学习来改进其营销内容和沟通方式。",
+      "structureAnalysis": {
+        "sentencePattern": "条件句（if引导）+ 主句（并列谓语）",
+        "mainClause": "AI will be starved of essential information and will not be able to function effectively or employ machine learning to improve its marketing content and communication",
+        "subordinateClauses": [
+          {
+            "type": "条件状语从句",
+            "content": "If customers are not willing to share data",
+            "function": "设定AI无法获取数据的假设条件"
+          }
+        ],
+        "modifiers": [
+          "to improve its marketing content and communication — 不定式短语作目的状语，说明employ machine learning的目的",
+          "effectively — 副词修饰function，说明运行的效果状态"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "starve of",
+          "phonetic": "/stɑːrv əv/",
+          "meaning": "使缺乏，使匮乏",
+          "usage": "固定搭配 be starved of，比喻性地表示严重缺乏某物，如be starved of information"
+        },
+        {
+          "word": "essential",
+          "phonetic": "/ɪˈsenʃəl/",
+          "meaning": "必要的，关键的",
+          "usage": "强调信息的不可或缺性，相当于crucial/vital"
+        },
+        {
+          "word": "function",
+          "phonetic": "/ˈfʌŋkʃən/",
+          "meaning": "运作，运行",
+          "usage": "动词用法，指系统或机制的正常运转"
+        },
+        {
+          "word": "employ",
+          "phonetic": "/ɪmˈplɔɪ/",
+          "meaning": "使用，利用",
+          "usage": "正式用语，此处指运用机器学习技术"
+        },
+        {
+          "word": "machine learning",
+          "phonetic": "/məˈʃiːn ˈlɜːrnɪŋ/",
+          "meaning": "机器学习",
+          "usage": "人工智能术语，指计算机通过数据自主学习改进的算法技术"
+        },
+        {
+          "word": "willing",
+          "phonetic": "/ˈwɪlɪŋ/",
+          "meaning": "愿意的，乐意的",
+          "usage": "be willing to do 表示主观意愿"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "if条件状语从句（真实条件句）",
+          "explanation": "if引导真实条件句，表示可能发生的情况及其结果",
+          "inSentence": "If customers are not willing to share data 设定了AI失败的前提条件"
+        },
+        {
+          "point": "be starved of 固定搭配",
+          "explanation": "starve原义为'挨饿'，be starved of为比喻用法，表示'严重缺乏'",
+          "inSentence": "AI will be starved of essential information 比喻AI因缺乏数据而无法'生存'"
+        },
+        {
+          "point": "并列谓语与or否定并列",
+          "explanation": "and连接两个will谓语，or在否定句中表示'也不'",
+          "inSentence": "will not be able to function effectively or employ machine learning 中or连接两个否定项"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "If customers are not willing to share data, / AI will be starved of essential information / and will not be able to function effectively / or employ machine learning / to improve its marketing content and communication. 切分依据：按条件—结果1—结果2—目的的逻辑链条切分",
+        "restructuring": "英语主句中并列谓语 and will not be able to...or employ... 较长，汉语需分译为多个短句，用'从而……也……也……'连接；to improve 目的状语可译为'来改进'紧跟动作之后",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将英语并列长句拆分为多个汉语短句：'缺乏信息''无法运行''无法利用机器学习'"
+          },
+          {
+            "name": "比喻翻译",
+            "application": "be starved of 直译为'挨饿'过于生硬，译为'缺乏'更自然流畅"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'从而'连接前后因果关系，增加'方式'补充communication的隐含意义"
+          }
+        ],
+        "pitfalls": [
+          "be starved of 容易被误译为'饿死'等过于字面的含义，应译为'缺乏/匮乏'",
+          "or在否定句中相当于'也不'，容易被误译为选择关系'或者'",
+          "communication 在此指营销沟通/交流方式，不能简单译为'通信'"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "以一种关注目标客户需求的方式，非侵入式地传递营销信息，是数字营销人员面临的关键挑战之一。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表（SVC）",
+        "mainClause": "The non-intrusive delivery is one of the critical challenges",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "that is sensitive to the needs of the target customer",
+            "function": "修饰way，说明传递方式应具备的特征"
+          }
+        ],
+        "modifiers": [
+          "non-intrusive — 形容词前置定语，修饰delivery，说明传递方式的非侵入性质",
+          "of the marketing messages — 介词短语作后置定语，修饰delivery，说明传递的对象",
+          "in a way — 介词短语作方式状语，修饰delivery",
+          "to the digital marketer — 介词短语作challenges的后置定语，说明挑战所面对的主体"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "non-intrusive",
+          "phonetic": "/ˌnɒn ɪnˈtruːsɪv/",
+          "meaning": "非侵入式的，不干扰的",
+          "usage": "指不对用户造成打扰或干扰的方式，数字营销领域常用术语"
+        },
+        {
+          "word": "delivery",
+          "phonetic": "/dɪˈlɪvəri/",
+          "meaning": "传递，投放",
+          "usage": "此处指营销信息向用户的传递与投放过程"
+        },
+        {
+          "word": "sensitive to",
+          "phonetic": "/ˈsensɪtɪv tuː/",
+          "meaning": "对……敏感的，关注……的",
+          "usage": "此处表示对目标客户需求的关注和体察"
+        },
+        {
+          "word": "target customer",
+          "phonetic": "/ˈtɑːrɡɪt ˈkʌstəmər/",
+          "meaning": "目标客户",
+          "usage": "营销术语，指营销活动所针对的特定消费群体"
+        },
+        {
+          "word": "critical",
+          "phonetic": "/ˈkrɪtɪkəl/",
+          "meaning": "关键的，至关重要的",
+          "usage": "强调挑战的重大性和紧迫性"
+        },
+        {
+          "word": "digital marketer",
+          "phonetic": "/ˈdɪdʒɪtəl ˈmɑːrkɪtər/",
+          "meaning": "数字营销人员",
+          "usage": "指从事数字化营销工作的专业人士"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "长主语（名词化结构）",
+          "explanation": "英语中常用名词化结构作主语，将整个动作概念名词化",
+          "inSentence": "The non-intrusive delivery of the marketing messages in a way... 整个短语作主语，表达一个完整的动作概念"
+        },
+        {
+          "point": "定语从句嵌套",
+          "explanation": "定语从句中又包含介词短语的复杂嵌套结构",
+          "inSentence": "in a way that is sensitive to the needs of the target customer 形成介词短语+定语从句的嵌套"
+        },
+        {
+          "point": "one of + 复数名词",
+          "explanation": "one of 后接复数名词，表示'……之一'",
+          "inSentence": "one of the critical challenges 表示多个关键挑战中的一个"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The non-intrusive delivery of the marketing messages / in a way that is sensitive to the needs of the target customer / is one of the critical challenges / to the digital marketer. 切分依据：按主语核心—方式修饰—谓语表语—对象层次切分",
+        "restructuring": "英语采用长名词短语作主语（delivery of...in a way that...），汉语需将名词化结构动词化，译为'以……方式传递营销信息'的动词短语形式作主语；英语定语从句 that is sensitive to... 需前移为前置修饰语",
+        "techniques": [
+          {
+            "name": "名词动词化",
+            "application": "delivery 由名词转为动词'传递'，使汉语表达更加动态自然"
+          },
+          {
+            "name": "定语从句前置",
+            "application": "that is sensitive to the needs of the target customer 前移为'关注目标客户需求的'前置定语"
+          },
+          {
+            "name": "语序重组",
+            "application": "将in a way引导的方式状语提到句首，形成'以……方式……'的汉语常用句式"
+          }
+        ],
+        "pitfalls": [
+          "non-intrusive 容易误译为'非打扰式'等不常用表达，应译为'非侵入式'",
+          "sensitive to 容易被误译为'对……敏感'的字面含义，在此语境中应理解为'关注/体察'",
+          "主语过长时容易在翻译中丢失 of the marketing messages 这一关键信息",
+          "challenges to 中的 to 表示面对的主体，容易被误译为'对……的挑战'而方向不清"
+        ]
+      }
+    }
+  ]
+}

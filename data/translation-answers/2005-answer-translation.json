@@ -1,0 +1,490 @@
+{
+  "year": 2005,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "电视是引发和传递这些感受的手段之一——而且也许在此之前，电视从未像在近期欧洲事件中那样，在连接不同民族和国家方面发挥如此大的作用。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表(SVC) + 定语从句 + 倒装句（并列分句）",
+        "mainClause": "Television is one of the means",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "by which these feelings are created and conveyed",
+            "function": "修饰means，说明通过这些手段所产生的具体内容"
+          }
+        ],
+        "modifiers": [
+          "by which：介词+关系代词引导定语从句，by表示'通过'",
+          "perhaps：副词，表示不确定性",
+          "never before has it served...：部分倒装结构，never before位于句首引起部分倒装",
+          "as in the recent events in Europe：比较状语，与so much构成so...as...比较结构"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "convey",
+          "phonetic": "/kənˈveɪ/",
+          "meaning": "传递，传达",
+          "usage": "指传递感情、信息、思想等"
+        },
+        {
+          "word": "peoples",
+          "phonetic": "/ˈpiːpəlz/",
+          "meaning": "民族",
+          "usage": "people作'民族'解时为可数名词"
+        },
+        {
+          "word": "serve",
+          "phonetic": "/sɜːrv/",
+          "meaning": "发挥作用，起作用",
+          "usage": "serve to do sth. 表示'起到……的作用'"
+        },
+        {
+          "word": "connect",
+          "phonetic": "/kəˈnekt/",
+          "meaning": "连接，联系",
+          "usage": "connect peoples and nations 连接各民族和国家"
+        },
+        {
+          "word": "create",
+          "phonetic": "/kriˈeɪt/",
+          "meaning": "引发，创造",
+          "usage": "此处指'引发（感情）'，与convey并列"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "by which引导的定语从句",
+          "explanation": "介词by + which引导定语从句，by表示'通过……方式'",
+          "inSentence": "the means by which these feelings are created and conveyed = 通过这些方式引发和传递感受"
+        },
+        {
+          "point": "never before引起的部分倒装",
+          "explanation": "否定副词never置于句首时，主语和助动词需要倒装，即助动词提到主语之前",
+          "inSentence": "never before has it served... = it has never before served...（正常语序）"
+        },
+        {
+          "point": "so...as...比较结构",
+          "explanation": "在否定句中，so...as...表示'像……一样'的比较",
+          "inSentence": "never before has it served so much...as in the recent events，表示'从未像近期事件中那样发挥如此大的作用'"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Television is one of the means / by which these feelings are created and conveyed / — and perhaps never before has it served so much / to connect different peoples and nations / as in the recent events in Europe.",
+        "restructuring": "破折号前为正常的主系表+定语从句结构；破折号后为倒装句。中文翻译时，先将定语从句转化为动词短语'引发和传递这些感受'作手段的定语，破折号后还原为正常语序'也许在此之前，电视从未……那样发挥如此大的作用'。",
+        "techniques": [
+          {
+            "name": "被动转主动",
+            "application": "these feelings are created and conveyed译为主动形式'引发和传递这些感受'，更符合中文习惯"
+          },
+          {
+            "name": "语序还原",
+            "application": "将倒装句never before has it served还原为正常语序'电视从未……发挥如此大的作用'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加了'那样'来对应as的比较含义"
+          }
+        ],
+        "pitfalls": [
+          "created在此处不是'创造'而是'引发（感情）'，与convey（传递）并列",
+          "never before引起的倒装句需要还原语序理解，不可按表面顺序翻译",
+          "so much...as...是否定句中的比较结构，不是目的状语"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "在欧洲，如同在其他地方一样，多媒体集团越来越成功；这些集团把电视、广播、报纸、杂志和出版社整合在一起，使它们相互协作。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表(SVC) + 插入语 + 同位语（带定语从句）",
+        "mainClause": "multi-media groups have been increasingly successful",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which bring together television, radio, newspapers, magazines and publishing houses",
+            "function": "修饰groups（同位语），说明这些集团整合的内容"
+          },
+          {
+            "type": "定语从句",
+            "content": "that work in relation to one another",
+            "function": "修饰前面列举的所有媒体形式，说明它们之间的工作关系"
+          }
+        ],
+        "modifiers": [
+          "as elsewhere：插入语，表示比较，'如同在其他地方一样'",
+          "increasingly：副词修饰successful，表示'越来越'",
+          "in relation to one another：介词短语作方式状语，表示'相互关联地'"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "multi-media",
+          "phonetic": "/ˌmʌltiˈmiːdiə/",
+          "meaning": "多媒体的",
+          "usage": "前缀multi-表示'多种的'，指涉及多种媒体形式"
+        },
+        {
+          "word": "bring together",
+          "phonetic": "/brɪŋ təˈɡeðər/",
+          "meaning": "整合，汇集",
+          "usage": "指将不同的事物集合在一起"
+        },
+        {
+          "word": "publishing houses",
+          "phonetic": "/ˈpʌblɪʃɪŋ haʊzɪz/",
+          "meaning": "出版社",
+          "usage": "指从事图书出版的商业机构"
+        },
+        {
+          "word": "in relation to",
+          "phonetic": "/ɪn rɪˈleɪʃən tuː/",
+          "meaning": "与……相关，相对于",
+          "usage": "work in relation to one another 指各媒体之间相互配合运作"
+        },
+        {
+          "word": "increasingly",
+          "phonetic": "/ɪnˈkriːsɪŋli/",
+          "meaning": "越来越，日益",
+          "usage": "修饰形容词或副词，表示程度的递增"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "分号后的同位语结构",
+          "explanation": "分号后的groups是前面multi-media groups的同位语，用来进一步解释说明，并带有定语从句",
+          "inSentence": "groups which bring together...是对multi-media groups的具体解释"
+        },
+        {
+          "point": "嵌套的定语从句",
+          "explanation": "which引导的定语从句中，其宾语publishing houses又带有that引导的定语从句",
+          "inSentence": "which bring together...and publishing houses that work in relation to one another"
+        },
+        {
+          "point": "as引导的比较插入语",
+          "explanation": "as elsewhere为省略的比较状语从句，插入句中",
+          "inSentence": "In Europe, as elsewhere, ... = 在欧洲，如同在其他地方一样"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "In Europe, as elsewhere, / multi-media groups have been increasingly successful; / groups which bring together television, radio, newspapers, magazines and publishing houses / that work in relation to one another.",
+        "restructuring": "英文分号后的groups是同位语加定语从句结构；中文翻译时用'这些集团'替代groups，将定语从句转化为谓语'把……整合在一起'，that从句译为'使它们相互协作'。",
+        "techniques": [
+          {
+            "name": "增译法",
+            "application": "增加了'这些'来指代groups，使同位语的中文表达更自然"
+          },
+          {
+            "name": "名词动词化",
+            "application": "将bring together转化为动词短语'整合在一起'"
+          },
+          {
+            "name": "分译法",
+            "application": "将that work in relation to one another单独译出'使它们相互协作'，避免定语过长"
+          }
+        ],
+        "pitfalls": [
+          "groups在此处不是'群体'而是'集团'（媒体集团），需根据语境选择词义",
+          "bring together不是简单的'放在一起'，而是'整合'之意",
+          "that work in relation to one another修饰的是前面所有列举的媒体形式，而非仅修饰publishing houses"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "仅此就表明，电视行业并非一个容易生存的世界，统计数据更加证实了这一事实：在80个欧洲电视网络中，多达50%在1989年出现了亏损。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾(SVO) + 宾语从句 + 同位语 + 定语从句（嵌套）",
+        "mainClause": "This alone demonstrates that...",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "that the television business is not an easy world to survive in",
+            "function": "作demonstrates的宾语"
+          },
+          {
+            "type": "定语从句",
+            "content": "that show that out of eighty European television networks, no less than 50% took a loss in 1989",
+            "function": "修饰statistics，说明统计数据的内容"
+          },
+          {
+            "type": "宾语从句（嵌套于定语从句中）",
+            "content": "that out of eighty European television networks, no less than 50% took a loss in 1989",
+            "function": "作show的宾语"
+          }
+        ],
+        "modifiers": [
+          "alone：副词，修饰this，表示'仅仅，单凭这一点'",
+          "a fact：同位语，指代前面宾语从句所表达的整个内容",
+          "underlined by statistics：过去分词短语修饰fact",
+          "no less than：强调数量之多，'不少于，多达'"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "demonstrate",
+          "phonetic": "/ˈdemənstreɪt/",
+          "meaning": "表明，证明",
+          "usage": "学术用语，指通过证据或论证来说明"
+        },
+        {
+          "word": "underlined",
+          "phonetic": "/ˌʌndərˈlaɪnd/",
+          "meaning": "强调，突出",
+          "usage": "比喻用法，源自在文字下面画线以强调的习惯"
+        },
+        {
+          "word": "statistics",
+          "phonetic": "/stəˈtɪstɪks/",
+          "meaning": "统计数据",
+          "usage": "此处为复数名词，指统计数字"
+        },
+        {
+          "word": "take a loss",
+          "phonetic": "/teɪk ə lɒs/",
+          "meaning": "亏损，赔钱",
+          "usage": "商业用语，指经营出现亏损"
+        },
+        {
+          "word": "no less than",
+          "phonetic": "/noʊ les ðæn/",
+          "meaning": "不少于，多达",
+          "usage": "强调数量之大，带有惊讶的语气"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "同位语a fact的用法",
+          "explanation": "名词短语a fact作前面宾语从句所述内容的同位语，后接过去分词短语作定语",
+          "inSentence": "...is not an easy world to survive in, a fact underlined by statistics..."
+        },
+        {
+          "point": "多重从句嵌套",
+          "explanation": "宾语从句→同位语+定语从句→宾语从句，层层嵌套",
+          "inSentence": "demonstrates that...(宾语从句), a fact(同位语) underlined by statistics that show(定语从句) that...(宾语从句)"
+        },
+        {
+          "point": "no less than的强调用法",
+          "explanation": "no less than + 数量，强调数量之大，含有'竟然多达'之意",
+          "inSentence": "no less than 50% 强调亏损比例之高"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "This alone demonstrates / that the television business is not an easy world to survive in, / a fact underlined by statistics / that show that out of eighty European television networks, / no less than 50% took a loss in 1989.",
+        "restructuring": "英文为长链式结构，从句套从句；中文翻译时将同位语a fact用冒号引出，用'这一事实'指代前面的内容，定语从句that show...用冒号引出具体数据，层层递进。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将长句拆分为两个分句，用'这一事实'衔接"
+          },
+          {
+            "name": "增译法",
+            "application": "underlined译为'更加证实了'，增加了'更加'以强调统计数据的支持作用"
+          },
+          {
+            "name": "语序调整",
+            "application": "out of eighty European television networks提前至中文句首'在80个欧洲电视网络中'"
+          }
+        ],
+        "pitfalls": [
+          "alone修饰this而非demonstrates，意为'仅此一点就足以表明'",
+          "a fact指代前面整个宾语从句的内容，而非仅指world to survive in",
+          "no less than强调数量多（'竟然多达50%'），不是简单的'不少于50%'"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "创造一个尊重不同文化和传统的'欧洲身份'绝非易事，这些文化和传统构成了欧洲大陆的连接纽带，这需要一项战略选择——即在欧洲为欧洲制作节目。",
+      "structureAnalysis": {
+        "sentencePattern": "主语（动名词短语）+ 并列谓语（is + demands）",
+        "mainClause": "Creating a 'European identity'...is no easy task and demands a strategic choice",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "that respects the different cultures and traditions",
+            "function": "修饰European identity"
+          },
+          {
+            "type": "定语从句",
+            "content": "which go to make up the connecting fabric of the Old Continent",
+            "function": "修饰cultures and traditions"
+          }
+        ],
+        "modifiers": [
+          "Creating a 'European identity'：动名词短语作主语",
+          "no easy task：表语，no表示强调否定",
+          "that of producing programs in Europe for Europe：同位语，解释strategic choice的具体内容",
+          "the Old Continent：指欧洲大陆，与新大陆（美洲）相对"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "identity",
+          "phonetic": "/aɪˈdentɪti/",
+          "meaning": "身份认同，特征",
+          "usage": "此处指欧洲的文化身份和整体认同感"
+        },
+        {
+          "word": "fabric",
+          "phonetic": "/ˈfæbrɪk/",
+          "meaning": "结构，组织；织物",
+          "usage": "比喻用法，connecting fabric指将各部分连接在一起的结构或纽带"
+        },
+        {
+          "word": "the Old Continent",
+          "phonetic": "/ði oʊld ˈkɒntɪnənt/",
+          "meaning": "欧洲大陆（旧大陆）",
+          "usage": "相对于美洲'新大陆'而言，指欧洲"
+        },
+        {
+          "word": "go to make up",
+          "phonetic": "/ɡoʊ tuː meɪk ʌp/",
+          "meaning": "构成，组成",
+          "usage": "go to do sth. 表示'有助于做某事'，make up意为'构成'"
+        },
+        {
+          "word": "strategic",
+          "phonetic": "/strəˈtiːdʒɪk/",
+          "meaning": "战略性的",
+          "usage": "指涉及长远规划和重大决策的"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "动名词短语作主语",
+          "explanation": "动名词短语Creating a 'European identity'...作句子主语，谓语动词用单数",
+          "inSentence": "Creating a 'European identity'... is no easy task and demands..."
+        },
+        {
+          "point": "嵌套的定语从句",
+          "explanation": "that定语从句中又嵌套which定语从句",
+          "inSentence": "identity that respects...cultures and traditions which go to make up..."
+        },
+        {
+          "point": "破折号后同位语that of...",
+          "explanation": "that of + 动名词短语，作strategic choice的同位语，that指代choice",
+          "inSentence": "that of producing programs in Europe for Europe = the choice of producing..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Creating a 'European identity' / that respects the different cultures and traditions / which go to make up the connecting fabric of the Old Continent / is no easy task / and demands a strategic choice / — that of producing programs in Europe for Europe.",
+        "restructuring": "英文主语极长（Creating...Continent），谓语短（is...and demands...）；中文翻译时将长主语转化为动宾短语'创造一个……的欧洲身份'，定语从句分译为独立分句'这些文化和传统构成了……'。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将which引导的定语从句拆分为独立分句'这些文化和传统构成了欧洲大陆的连接纽带'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加了'这些'指代cultures and traditions，增加'欧洲大陆'对应the Old Continent"
+          },
+          {
+            "name": "直译法",
+            "application": "producing programs in Europe for Europe直译为'在欧洲为欧洲制作节目'，保留原文的对称修辞"
+          }
+        ],
+        "pitfalls": [
+          "identity在此处不是'身份证'而是'身份认同'或'特征认同'",
+          "fabric在此为比喻用法'结构/纽带'，不宜直译为'织物'",
+          "the Old Continent特指欧洲，不能译为'古老的大陆'"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "在应对如此规模的挑战时，说'团结则立，分裂则亡'绝非夸大其词——如果非要我选一个口号的话，那就是'在多样性中求统一'。",
+      "structureAnalysis": {
+        "sentencePattern": "存在句/形式主语句(it is...) + 虚拟条件句",
+        "mainClause": "it is no exaggeration to say...",
+        "subordinateClauses": [
+          {
+            "type": "条件状语从句（虚拟语气）",
+            "content": "if I had to choose a slogan",
+            "function": "表示与现在事实相反的假设条件"
+          }
+        ],
+        "modifiers": [
+          "In dealing with a challenge on such a scale：介词短语作状语，说明背景",
+          "no exaggeration：表语，no强调否定",
+          "it为形式主语，真正的主语是to say...",
+          "'United we stand, divided we fall'：引用格言，作say的宾语",
+          "'Unity in our diversity'：引用作为slogan的内容"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "exaggeration",
+          "phonetic": "/ɪɡˌzædʒəˈreɪʃən/",
+          "meaning": "夸大，夸张",
+          "usage": "no exaggeration意为'并非夸大其词'"
+        },
+        {
+          "word": "scale",
+          "phonetic": "/skeɪl/",
+          "meaning": "规模",
+          "usage": "on such a scale表示'如此规模的'"
+        },
+        {
+          "word": "slogan",
+          "phonetic": "/ˈsloʊɡən/",
+          "meaning": "口号，标语",
+          "usage": "简短有力的宣传语"
+        },
+        {
+          "word": "unity",
+          "phonetic": "/ˈjuːnɪti/",
+          "meaning": "统一，团结",
+          "usage": "Unity in diversity是常用格言，意为'在多样性中求统一'"
+        },
+        {
+          "word": "diversity",
+          "phonetic": "/daɪˈvɜːrsɪti/",
+          "meaning": "多样性，差异",
+          "usage": "指欧洲各国文化和传统的差异"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "it作形式主语",
+          "explanation": "it为形式主语，真正的主语是后面的不定式短语to say...",
+          "inSentence": "it is no exaggeration to say... = to say...is no exaggeration"
+        },
+        {
+          "point": "虚拟条件句",
+          "explanation": "if + 主语 + had to + 动词原形（与现在事实相反），主句用would + 动词原形",
+          "inSentence": "if I had to choose...it would be...表示假设性的选择"
+        },
+        {
+          "point": "对偶格言的翻译",
+          "explanation": "'United we stand, divided we fall'是经典的对偶句式，翻译时需保持对仗工整",
+          "inSentence": "译为'团结则立，分裂则亡'，四字对仗"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "In dealing with a challenge on such a scale, / it is no exaggeration to say, / 'United we stand, divided we fall' / — and if I had to choose a slogan / it would be 'Unity in our diversity.'",
+        "restructuring": "英文it is no exaggeration to say...结构转化为中文'说……绝非夸大其词'；虚拟条件句直译为'如果非要……那就是……'；格言保持对仗结构。",
+        "techniques": [
+          {
+            "name": "直译法",
+            "application": "it is no exaggeration to say直译为'说……绝非夸大其词'"
+          },
+          {
+            "name": "格言翻译",
+            "application": "'United we stand, divided we fall'译为'团结则立，分裂则亡'，保持对仗工整"
+          },
+          {
+            "name": "语序调整",
+            "application": "In dealing with...置于句首，译为'在应对……时'，保持状语前置"
+          }
+        ],
+        "pitfalls": [
+          "no exaggeration不能简单译为'不夸张'，应译为'绝非夸大其词'以保持语气",
+          "had to为虚拟语气，不是过去时，需译为'如果非要……的话'",
+          "Unity in our diversity不宜直译为'在我们的多样性中的统一'，应译为更简洁的'在多样性中求统一'"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "year": 2019,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "医学期刊中有大量这类无稽之谈，它们一旦被广播媒体和非专业报刊所采用，就会引发健康恐慌和短暂的饮食热潮。",
+      "structureAnalysis": {
+        "sentencePattern": "存在句（There be句型）+ 定语从句",
+        "mainClause": "There is a great deal of this kind of nonsense in the medical journals（医学期刊中有大量这类无稽之谈）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which, when taken up by broadcasters and the lay press, generates both health scares and short-lived dietary enthusiasms",
+            "function": "修饰先行词 nonsense（或 this kind of nonsense），说明这类无稽之谈产生的社会后果"
+          },
+          {
+            "type": "时间状语从句（省略结构）",
+            "content": "when taken up by broadcasters and the lay press",
+            "function": "嵌入在定语从句中的时间/条件状语，说明 nonsense 产生后果的时间条件"
+          }
+        ],
+        "modifiers": [
+          "a great deal of：数量修饰语，修饰 nonsense，表示\"大量的\"",
+          "this kind of：限定修饰语，修饰 nonsense，指代前文提到的伪科学论文",
+          "in the medical journals：地点状语，说明 nonsense 存在的位置"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "nonsense",
+          "phonetic": "/ˈnɒnsəns/",
+          "meaning": "无稽之谈，荒谬言论",
+          "usage": "此处指前文所举的那种缺乏科学依据的研究结论，如\"每周吃一公斤西兰花会增加患病概率\"之类的伪科学说法"
+        },
+        {
+          "word": "medical journals",
+          "phonetic": "/ˈmedɪkl ˈdʒɜːnlz/",
+          "meaning": "医学期刊",
+          "usage": "journal 此处指学术期刊，不是\"日记\""
+        },
+        {
+          "word": "take up",
+          "phonetic": "/teɪk ʌp/",
+          "meaning": "采用，报道，采纳（此处指媒体报道引用）",
+          "usage": "taken up by broadcasters 意为\"被广播媒体所采用/报道\"，被动语态"
+        },
+        {
+          "word": "broadcasters",
+          "phonetic": "/ˈbrɔːdkɑːstəz/",
+          "meaning": "广播媒体，广播电视机构",
+          "usage": "指电视和广播等大众传播媒体"
+        },
+        {
+          "word": "the lay press",
+          "phonetic": "/ðə leɪ pres/",
+          "meaning": "非专业报刊，通俗媒体",
+          "usage": "lay 表示\"非专业的、外行的\"，the lay press 指面向普通大众的报刊媒体，区别于专业学术期刊"
+        },
+        {
+          "word": "health scares",
+          "phonetic": "/helθ skeəz/",
+          "meaning": "健康恐慌",
+          "usage": "scare 此处为名词，表示\"恐慌、惊恐\"，health scares 指因不实报道引起的公众健康焦虑"
+        },
+        {
+          "word": "short-lived",
+          "phonetic": "/ˌʃɔːt ˈlɪvd/",
+          "meaning": "短暂的，昙花一现的",
+          "usage": "复合形容词，short + lived（持续生存的），表示存在时间很短的"
+        },
+        {
+          "word": "dietary enthusiasms",
+          "phonetic": "/ˈdaɪətəri ɪnˈθjuːziæzəmz/",
+          "meaning": "饮食热潮，对某种饮食方式的狂热追捧",
+          "usage": "enthusiasm 此处指\"一时的热情、狂热\"，dietary enthusiasms 指因不实科学报道引发的对某种饮食习惯的短暂追捧"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "There be 存在句",
+          "explanation": "There be 句型表示\"某处存在某物\"，主语是 be 后面的名词短语。",
+          "inSentence": "There is a great deal of this kind of nonsense in the medical journals 为典型的存在句结构，主语为 a great deal of this kind of nonsense。"
+        },
+        {
+          "point": "嵌入省略状语从句（when taken up）",
+          "explanation": "when taken up by... 是 when it is taken up by... 的省略形式，在定语从句中省略了主语和助动词，使句子更简洁。",
+          "inSentence": "which, when taken up by broadcasters and the lay press, generates... 中 when taken up 省略了 which is（即 nonsense is），形成插入式的省略状语从句。"
+        },
+        {
+          "point": "both...and... 并列结构",
+          "explanation": "both A and B 连接两个并列成分，强调两者都包括。",
+          "inSentence": "generates both health scares and short-lived dietary enthusiasms 中 both...and... 连接两种后果：健康恐慌和饮食热潮。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "There is a great deal of this kind of nonsense / in the medical journals / which, / when taken up by broadcasters and the lay press, / generates both health scares / and short-lived dietary enthusiasms.",
+        "restructuring": "英文主干为 There be 存在句，后接 which 定语从句。定语从句中又嵌入 when 省略状语从句作为插入语。中文将 There be 句译为\"有\"字句；which 定语从句较长，采用分译法独立成句，用\"它们\"指代先行词；when taken up 译为\"一旦被……所采用\"的条件句式。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "which 定语从句较长，翻译时将其从主句中分离出来，独立成句，用\"它们\"回指\"这类无稽之谈\"，避免了过长的中文定语。"
+          },
+          {
+            "name": "被动转主动",
+            "application": "when taken up by broadcasters and the lay press 原文为被动语态，翻译时用\"一旦被……所采用\"保留了被动含义，但中文更自然的表达是用\"一旦\"引导的主动句式：\"一旦被广播媒体和非专业报刊所采用\"。"
+          },
+          {
+            "name": "词性转换",
+            "application": "generates 为动词，译为\"引发\"保留了动词性；short-lived dietary enthusiasms 中 short-lived 从形容词转为\"短暂的\"，dietary enthusiasms 译为名词短语\"饮食热潮\"。"
+          }
+        ],
+        "pitfalls": [
+          "将 the lay press 误译为\"新闻界\"或\"新闻出版社\"，lay 此处意为\"非专业的、面向大众的\"，应译为\"非专业报刊\"或\"通俗媒体\"",
+          "将 taken up 误译为\"拿起\"或\"接受\"，在此语境中应译为\"采用、报道\"（媒体用语）",
+          "将 generates 的主语误认为 which 指代的 journals 而非 nonsense，which 实际指代 this kind of nonsense",
+          "将 dietary enthusiasms 误译为\"饮食热情\"，应译为更符合中文习惯的\"饮食热潮\"或\"饮食风尚\""
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "如今，申请研究职位的人必须发表的论文数量是仅仅十年前申请同一职位所需数量的两倍。",
+      "structureAnalysis": {
+        "sentencePattern": "SVO（主谓宾结构）",
+        "mainClause": "anyone has to have published twice the number of papers（任何人必须发表两倍的论文数量）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "that would have been required for the same post only 10 years ago",
+            "function": "修饰先行词 the number of papers，表示十年前所需的论文数量"
+          }
+        ],
+        "modifiers": [
+          "nowadays：时间状语，修饰整个句子，表示\"如今、现在\"",
+          "applying for a research post：现在分词短语作后置定语，修饰 anyone",
+          "twice：倍数修饰语，修饰 the number of papers",
+          "only 10 years ago：时间状语，强调时间之短，凸显变化之快"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "research post",
+          "phonetic": "/rɪˈsɜːtʃ pəʊst/",
+          "meaning": "研究职位，科研岗位",
+          "usage": "post 此处指\"职位、岗位\"，不是\"帖子\"或\"邮寄\"；research post 指大学或研究机构中的科研工作岗位"
+        },
+        {
+          "word": "has to have published",
+          "phonetic": "/hæz tuː hæv pʌbˈlɪʃt/",
+          "meaning": "必须已经发表了",
+          "usage": "has to 表示客观义务（\"必须\"），have published 为完成时态不定式，表示在申请之前必须已经完成发表的行为"
+        },
+        {
+          "word": "twice the number of",
+          "phonetic": "/twaɪs ðə ˈnʌmbər əv/",
+          "meaning": "……数量的两倍",
+          "usage": "twice + the number of + 名词 表示\"名词数量的两倍\"，是英语中表达倍数的常用结构"
+        },
+        {
+          "word": "would have been required",
+          "phonetic": "/wʊd hæv biːn rɪˈkwaɪəd/",
+          "meaning": "原本需要的（虚拟语气）",
+          "usage": "would have been + 过去分词为虚拟语气，表示假设过去条件下会要求的情况"
+        },
+        {
+          "word": "only",
+          "phonetic": "/ˈəʊnli/",
+          "meaning": "仅仅，只不过",
+          "usage": "only 10 years ago 强调时间间隔之短，暗示变化之剧烈"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "现在分词短语作后置定语",
+          "explanation": "现在分词短语可以作后置定语修饰名词，相当于一个省略的定语从句。",
+          "inSentence": "anyone applying for a research post 中 applying for a research post 修饰 anyone，相当于 anyone who applies for a research post。"
+        },
+        {
+          "point": "虚拟语气（would have been required）",
+          "explanation": "would have been + 过去分词表示与过去事实相反的虚拟条件，用于对比假设的情境。",
+          "inSentence": "that would have been required for the same post only 10 years ago 表示\"如果是十年前申请同一职位，本来需要的（论文数量）\"，与实际需要的数量形成对比。"
+        },
+        {
+          "point": "倍数表达法",
+          "explanation": "twice the number of... that... 是比较结构中表示倍数的表达方式。",
+          "inSentence": "twice the number of papers that would have been required... 意为\"所需论文数量的两倍\"。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "nowadays / anyone applying for a research post / has to have published / twice the number of papers / that would have been required / for the same post / only 10 years ago.",
+        "restructuring": "英文主干为 anyone has to have published twice the number...，applying for 为后置定语修饰 anyone，that 从句修饰 the number。中文将后置定语 applying for 前移为\"申请研究职位的人\"，将倍数比较结构重新组织为\"……是……的两倍\"的中文比较句式，将 that 从句的内容前置作为比较基准。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "applying for a research post 从后置定语前移为前置定语\"申请研究职位的\"；将 that 从句中的比较基准提前，重组为中文\"A是B的两倍\"的标准比较句式。"
+          },
+          {
+            "name": "词性转换",
+            "application": "has to have published 中 has to 为情态动词结构，译为\"必须\"；have published 为完成时态不定式，译为\"发表的论文数量\"，将动词转化为名词性表达。"
+          },
+          {
+            "name": "增译法",
+            "application": "only 10 years ago 译为\"仅仅十年前\"，增加\"仅仅\"强调时间之短；在比较结构中增加了\"所需数量\"使比较对象更明确。"
+          }
+        ],
+        "pitfalls": [
+          "将 has to have published 误译为\"必须发表\"（一般时），忽略了完成时态不定式 have published 表示\"在申请之前必须已经完成发表\"",
+          "将 applying for a research post 误译为\"申请一个研究职位\"（不定式目的状语），实际为现在分词作定语修饰 anyone",
+          "将 twice the number of papers 误译为\"两次论文数量\"，twice 应修饰\"倍数\"而非\"次数\"",
+          "将 would have been required 误译为过去时\"被要求的\"，忽略了虚拟语气的假设含义"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "人们已经做出种种努力来遏制这种倾向，例如，试图在评估申请人论文时将质量与数量的某些衡量标准结合起来。",
+      "structureAnalysis": {
+        "sentencePattern": "被动句（SVO被动语态）",
+        "mainClause": "Attempts have been made（已经做出了尝试）",
+        "subordinateClauses": [],
+        "modifiers": [
+          "to curb this tendency：不定式短语作目的状语，说明 attempts 的目的",
+          "for example：插入语，表示举例说明",
+          "by trying to incorporate some measure of quality as well as quantity into the assessment of an applicant's papers：介词短语作方式状语，说明尝试的具体方法",
+          "of quality as well as quantity：介词短语作定语，修饰 measure",
+          "of an applicant's papers：介词短语作定语，修饰 assessment"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "attempt",
+          "phonetic": "/əˈtempt/",
+          "meaning": "尝试，努力",
+          "usage": "此处为名词复数，attempts have been made 意为\"已经做出了种种尝试/努力\""
+        },
+        {
+          "word": "curb",
+          "phonetic": "/kɜːb/",
+          "meaning": "遏制，抑制，控制",
+          "usage": "curb this tendency 意为\"遏制这种倾向\"，curb 常用于指控制或限制某种不良趋势"
+        },
+        {
+          "word": "tendency",
+          "phonetic": "/ˈtendənsi/",
+          "meaning": "倾向，趋势",
+          "usage": "this tendency 指代前文提到的\"重数量轻质量\"的学术评估倾向"
+        },
+        {
+          "word": "incorporate...into...",
+          "phonetic": "/ɪnˈkɔːpəreɪt ˈɪntuː/",
+          "meaning": "将……纳入/融入……",
+          "usage": "incorporate A into B 表示\"把A纳入B中\"，此处指将质量衡量标准纳入评估体系"
+        },
+        {
+          "word": "measure",
+          "phonetic": "/ˈmeʒər/",
+          "meaning": "衡量标准，尺度",
+          "usage": "some measure of 意为\"某种衡量标准\"，measure 此处为名词"
+        },
+        {
+          "word": "as well as",
+          "phonetic": "/æz wel æz/",
+          "meaning": "以及，和",
+          "usage": "连接 quality 和 quantity，强调两者兼顾，相当于 and，但侧重前者"
+        },
+        {
+          "word": "assessment",
+          "phonetic": "/əˈsesmənt/",
+          "meaning": "评估，评价",
+          "usage": "the assessment of an applicant's papers 指\"对申请人论文的评估\""
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "被动语态（Attempts have been made）",
+          "explanation": "被动语态将动作的承受者（attempts）置于主语位置，弱化施事者（谁做出的尝试），突出行为本身。",
+          "inSentence": "Attempts have been made 用被动语态，因为此处强调的是\"有人已经做出了尝试\"这个事实，而非具体是谁做的。"
+        },
+        {
+          "point": "不定式作目的状语",
+          "explanation": "to curb this tendency 为不定式短语作目的状语，说明 attempts 的目的。",
+          "inSentence": "Attempts have been made to curb this tendency 中 to curb 说明这些尝试的目的是\"遏制这种倾向\"。"
+        },
+        {
+          "point": "as well as 并列结构",
+          "explanation": "as well as 连接两个并列成分，表示\"不仅……而且……\"或\"……以及……\"。",
+          "inSentence": "quality as well as quantity 意为\"质量以及数量\"，强调评估论文时要兼顾两个方面。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Attempts have been made / to curb this tendency, / for example, / by trying to incorporate / some measure of quality as well as quantity / into the assessment of an applicant's papers.",
+        "restructuring": "英文为被动句 Attempts have been made + 目的状语 + 方式状语。中文将被动句转换为无主句\"人们已经做出种种努力\"；by trying to 方式状语译为\"试图\"引导的分句；incorporate A into B 结构调整为\"在评估……时将A与B结合起来\"，将 into 的目的地（assessment）前置。",
+        "techniques": [
+          {
+            "name": "被动转主动",
+            "application": "Attempts have been made 原为被动语态，翻译时转为主动语态的无主句\"人们已经做出种种努力\"，更符合中文表达习惯。"
+          },
+          {
+            "name": "语序调整",
+            "application": "incorporate some measure of quality as well as quantity into the assessment of an applicant's papers 中 into the assessment 在原文中位于句末，翻译时前置为\"在评估申请人论文时\"，符合中文先说地点/范围再说具体动作的语序习惯。"
+          },
+          {
+            "name": "增译法",
+            "application": "Attempts 译为\"种种努力\"，增加\"种种\"来体现复数含义；curb 译为\"遏制\"，比单纯的\"控制\"更准确地传达了抑制不良趋势的语义。"
+          }
+        ],
+        "pitfalls": [
+          "将 curb 误译为\"弯曲\"或\"路缘\"，此处为动词，意为\"遏制、抑制\"",
+          "将 measure 误译为\"措施\"，some measure of quality 中 measure 意为\"衡量标准\"而非\"措施\"",
+          "将 incorporate...into 结构拆解，忽略了\"将A纳入B\"的完整语义关系",
+          "将 as well as 简单等同于 and，忽略了其\"以及\"的递进含义（侧重 quality）"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "要不是因为科学家可以很容易地在以后的论文中安排引用自己的文章，或者让同行为他们这样做以回报类似的好处，这种做法本来是合理的。",
+      "structureAnalysis": {
+        "sentencePattern": "虚拟条件句（SVO + if条件从句）",
+        "mainClause": "This would be reasonable（这种做法本来是合理的）",
+        "subordinateClauses": [
+          {
+            "type": "虚拟条件从句",
+            "content": "if it were not for the fact that...",
+            "function": "表示与现在事实相反的虚拟条件，意为\"要不是因为……的事实\""
+          },
+          {
+            "type": "同位语从句",
+            "content": "that scientists can easily arrange to cite themselves in their future publications, or get associates to do so for them in return for similar favours",
+            "function": "解释 the fact 的具体内容"
+          }
+        ],
+        "modifiers": [
+          "easily：副词，修饰 arrange，表示\"容易地\"",
+          "in their future publications：介词短语作状语，说明引用发生的场所",
+          "in return for similar favours：介词短语作目的状语，说明\"为他们这样做\"的交换条件"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "reasonable",
+          "phonetic": "/ˈriːzənəbl/",
+          "meaning": "合理的，有道理的",
+          "usage": "此处指引用指数作为评估标准本来是合理的"
+        },
+        {
+          "word": "if it were not for",
+          "phonetic": "/ɪf ɪt wɜːr nɒt fɔːr/",
+          "meaning": "要不是因为",
+          "usage": "固定虚拟条件句式，were 为虚拟语气形式（不用 was），后接名词或名词短语"
+        },
+        {
+          "word": "arrange to",
+          "phonetic": "/əˈreɪndʒ tuː/",
+          "meaning": "安排做某事",
+          "usage": "arrange to cite themselves 意为\"安排引用自己的文章\"，暗示刻意操纵引用"
+        },
+        {
+          "word": "cite",
+          "phonetic": "/saɪt/",
+          "meaning": "引用（文献）",
+          "usage": "学术用语，指在论文中引用他人的研究成果"
+        },
+        {
+          "word": "associates",
+          "phonetic": "/əˈsəʊʃiəts/",
+          "meaning": "同事，同行，合作者",
+          "usage": "此处指学术圈中的同事或合作伙伴"
+        },
+        {
+          "word": "in return for",
+          "phonetic": "/ɪn rɪˈtɜːn fɔːr/",
+          "meaning": "作为回报，以换取",
+          "usage": "表示交换关系，\"作为……的回报\""
+        },
+        {
+          "word": "favours",
+          "phonetic": "/ˈfeɪvəz/",
+          "meaning": "好处，人情",
+          "usage": "similar favours 指\"类似的好处/人情\"，暗示学术圈内的互惠互利关系"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "虚拟条件句（if it were not for）",
+          "explanation": "if it were not for... 为固定虚拟条件句式，表示与现在事实相反的假设。主句用 would + 动词原形，从句用 were（不论人称）。",
+          "inSentence": "This would be reasonable if it were not for the fact that... 意为\"要不是因为……的事实，这种做法本来是合理的\"，暗示实际上这种做法并不合理。"
+        },
+        {
+          "point": "同位语从句（that引导）",
+          "explanation": "that 引导的从句作为 the fact 的同位语，具体说明 fact 的内容。",
+          "inSentence": "the fact that scientists can easily arrange to cite themselves... 中 that 从句解释 the fact 的具体内容。"
+        },
+        {
+          "point": "并列不定式结构",
+          "explanation": "or 连接两个并列的不定式动作：to cite themselves 和 (to) get associates to do so。",
+          "inSentence": "arrange to cite themselves... or get associates to do so 两个动作并列，表示两种操纵引用的方式。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "This would be reasonable / if it were not for the fact / that scientists can easily arrange / to cite themselves in their future publications, / or get associates to do so for them / in return for similar favours.",
+        "restructuring": "英文为虚拟条件句，主句在前（This would be reasonable），条件从句在后（if it were not for...）。中文翻译时保留了原文主句在前、条件从句在后的顺序，用\"要不是因为……，本来……\"的句式表达虚拟含义。the fact 的同位语从句用\"……的事实\"结构处理，将较长的从句内容直接展开。",
+        "techniques": [
+          {
+            "name": "虚拟语气表达",
+            "application": "if it were not for... would be 译为\"要不是因为……本来是……\"，用\"要不是\"和\"本来\"两个标记词准确传达虚拟语气的含义。"
+          },
+          {
+            "name": "语序调整",
+            "application": "将条件从句 if it were not for... 的内容提前至主句之前，符合中文\"先因后果\"的逻辑顺序：\"要不是因为……，这种做法本来是合理的\"。"
+          },
+          {
+            "name": "指代还原",
+            "application": "do so 指代前文的 cite themselves，翻译时明确还原为\"这样做\"（即\"引用他们的文章\"）；them 指代 scientists 自身，翻译时明确为\"他们\"。"
+          }
+        ],
+        "pitfalls": [
+          "将 if it were not for 误译为真实条件句\"如果不是\"，忽略了虚拟语气\"要不是\"的假设含义",
+          "将 would be reasonable 误译为\"将会合理\"（真实条件），应译为\"本来是合理的\"以体现虚拟语气",
+          "将 arrange to cite themselves 误译为\"安排引用他们自己\"，themselves 指\"科学家自己的文章\"而非\"科学家本人\"",
+          "将 associates 误译为\"协会\"或\"合伙人\"，在学术语境中应译为\"同事\"或\"同行\"",
+          "将 in return for similar favours 误译为\"为了类似的喜爱\"，favours 此处指\"好处、人情\"，暗示学术圈的互惠引用交易"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "如果我们真心想要确保我们的科学既有意义又具有可重复性，我们就必须确保我们的机构鼓励这种科学。",
+      "structureAnalysis": {
+        "sentencePattern": "主从复合句（条件从句 + 主句）",
+        "mainClause": "we must ensure that our institutions encourage that kind of science（我们必须确保我们的机构鼓励那种科学）",
+        "subordinateClauses": [
+          {
+            "type": "条件状语从句",
+            "content": "If we are serious about ensuring that our science is both meaningful and reproducible",
+            "function": "提出条件，说明在什么前提下我们必须采取行动"
+          },
+          {
+            "type": "宾语从句（条件从句内）",
+            "content": "that our science is both meaningful and reproducible",
+            "function": "作 ensuring 的宾语，说明要确保的内容"
+          },
+          {
+            "type": "宾语从句（主句内）",
+            "content": "that our institutions encourage that kind of science",
+            "function": "作主句 ensure 的宾语，说明必须确保的内容"
+          }
+        ],
+        "modifiers": [
+          "serious about：形容词短语，修饰主语 we，表示\"认真对待的、真心想要做的\"",
+          "both...and...：并列连词，连接 meaningful 和 reproducible",
+          "that kind of：限定修饰语，修饰 science，指代\"既有意义又具有可重复性的科学\""
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "serious about",
+          "phonetic": "/ˈsɪəriəs əˈbaʊt/",
+          "meaning": "认真对待……的，真心想要做……的",
+          "usage": "be serious about doing sth. 表示\"认真对待某事\"，此处强调真心实意而非空喊口号"
+        },
+        {
+          "word": "ensure",
+          "phonetic": "/ɪnˈʃʊər/",
+          "meaning": "确保，保证",
+          "usage": "ensure that... 后接宾语从句，表示\"确保某事发生\"。句中出现两次 ensure，形成语义呼应"
+        },
+        {
+          "word": "meaningful",
+          "phonetic": "/ˈmiːnɪŋfl/",
+          "meaning": "有意义的，有价值的",
+          "usage": "指科学研究应具有实际意义和价值"
+        },
+        {
+          "word": "reproducible",
+          "phonetic": "/ˌriːprəˈdjuːsəbl/",
+          "meaning": "可重复的，可复现的",
+          "usage": "学术用语，指科学实验的结果可以被其他研究者独立重复验证，是科学研究的基本要求"
+        },
+        {
+          "word": "institutions",
+          "phonetic": "/ˌɪnstɪˈtjuːʃənz/",
+          "meaning": "机构，体制",
+          "usage": "此处指大学、研究所等学术机构，也可广义理解为\"学术体制\""
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "真实条件句（If + 一般现在时）",
+          "explanation": "If we are serious... 为真实条件句（第一类条件句），表示可能实现的条件，主句用 must 表示义务。",
+          "inSentence": "If we are serious about... 提出一个真实的条件：如果我们确实认真对待这个问题，那么我们就必须采取行动。"
+        },
+        {
+          "point": "ensure 的两次使用（修辞重复）",
+          "explanation": "同一个词 ensure 在条件和结果两个从句中各出现一次，形成修辞上的重复和呼应，强化了\"确保\"这一核心概念。",
+          "inSentence": "条件从句中 ensuring that our science is... 和主句中 ensure that our institutions... 形成\"确保A → 确保B\"的因果链。"
+        },
+        {
+          "point": "both...and... 并列结构",
+          "explanation": "both meaningful and reproducible 用 both...and... 连接两个形容词，强调科学研究需要同时具备两个品质。",
+          "inSentence": "our science is both meaningful and reproducible 强调科学需要同时做到\"有意义\"和\"可重复\"两个方面。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "If we are serious about ensuring / that our science is both meaningful and reproducible, / we must ensure / that our institutions encourage that kind of science.",
+        "restructuring": "英文为 if 条件句在前、主句在后的标准条件句结构。中文完全保留原文语序，先条件后结论。条件从句中 be serious about ensuring 译为\"真心想要确保\"，将 about 的介词宾语转化为动词宾语；主句中 that kind of science 用\"这种科学\"指代前文所述的\"既有意义又可重复的科学\"。",
+        "techniques": [
+          {
+            "name": "词性转换",
+            "application": "be serious about ensuring 中 serious 为形容词，ensuring 为动名词，翻译时转化为动词结构\"真心想要确保\"，使中文更流畅自然。"
+          },
+          {
+            "name": "增译法",
+            "application": "serious 译为\"真心想要\"，增加了\"想要\"使语义更完整；that kind of science 译为\"这种科学\"，在语境中指代\"既有意义又具有可重复性的科学\"。"
+          },
+          {
+            "name": "重复修辞保留",
+            "application": "原文 ensure 出现两次，中文同样用\"确保\"重复两次（\"确保我们的科学……\"和\"确保我们的机构……\"），保留了原文的修辞效果。"
+          }
+        ],
+        "pitfalls": [
+          "将 reproducible 误译为\"可再生产的\"或\"可繁殖的\"，在学术语境中应译为\"可重复的\"或\"可复现的\"",
+          "将 be serious about 误译为\"对……很严肃\"，此处应译为\"认真对待\"或\"真心想要\"",
+          "将 that kind of science 中的 that 误译为\"那个\"，此处 that 指代前文所述的那种好的科学，译为\"这种\"更合适",
+          "忽略了两个 ensure 之间的修辞呼应关系，未能体现\"确保A就必须确保B\"的因果链"
+        ]
+      }
+    }
+  ]
+}

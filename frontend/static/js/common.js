@@ -6,6 +6,12 @@ const api = {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(body),
     }).then((r) => r.json()),
+  put: (u, body) =>
+    fetch(u, {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    }).then((r) => r.json()),
   del: (u, body) =>
     fetch(u, {
       method: 'DELETE',

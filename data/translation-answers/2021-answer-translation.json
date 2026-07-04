@@ -1,0 +1,487 @@
+{
+  "year": 2021,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "这些社会在走出战争时，其入学率大致保持在相关年龄群体的3%到5%的水平上，这一比率在战前的数十年间基本保持不变。",
+      "structureAnalysis": {
+        "sentencePattern": "SVO（主谓结构）+ 介词短语状语 + 定语从句",
+        "mainClause": "Those societies came out of the war with levels of enrollment（这些社会在走出战争时带着一定的入学率水平）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "that had been roughly constant at 3-5% of the relevant age groups during the decades before the war",
+            "function": "修饰先行词 levels of enrollment，说明入学率在战前数十年间的具体水平和稳定性"
+          }
+        ],
+        "modifiers": [
+          "with levels of enrollment：介词短语作伴随状语，说明这些社会走出战争时的状态",
+          "during the decades before the war：时间状语，修饰 had been constant",
+          "at 3-5% of the relevant age groups：介词短语作状语，说明 constant 的具体数值"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "came out of the war",
+          "phonetic": "/keɪm aʊt əv ðə wɔːr/",
+          "meaning": "走出战争，经历战争之后",
+          "usage": "come out of 此处表示\"从……中走出来\"，指这些社会在二战结束后的状态"
+        },
+        {
+          "word": "levels of enrollment",
+          "phonetic": "/ˈlevəlz əv ɪnˈrəʊlmənt/",
+          "meaning": "入学率，注册人数水平",
+          "usage": "enrollment 指\"入学、注册\"，levels of enrollment 指高等教育的入学人数或入学率"
+        },
+        {
+          "word": "roughly constant",
+          "phonetic": "/ˈrʌfli ˈkɒnstənt/",
+          "meaning": "大致恒定的，基本不变的",
+          "usage": "roughly 表示\"大致地、大约\"，constant 表示\"恒定的、不变的\""
+        },
+        {
+          "word": "relevant age groups",
+          "phonetic": "/ˈreləvənt eɪdʒ ɡruːps/",
+          "meaning": "相关年龄群体（指适龄接受高等教育的人群）",
+          "usage": "relevant 此处指\"与高等教育入学相关的\"，relevant age groups 特指18-24岁等高等教育适龄人群"
+        },
+        {
+          "word": "during the decades",
+          "phonetic": "/djʊəˈrɪŋ ðə ˈdekeɪdz/",
+          "meaning": "在数十年间",
+          "usage": "decades 为 decade（十年）的复数，during the decades before the war 意为\"在战前的数十年间\""
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "with 介词短语作伴随状语",
+          "explanation": "with + 名词短语作伴随状语，说明主句动作发生时的伴随状态。",
+          "inSentence": "came out of the war with levels of enrollment 中 with levels of enrollment 说明这些社会走出战争时伴随的状态——带着某种水平的入学率。"
+        },
+        {
+          "point": "过去完成时（had been）",
+          "explanation": "过去完成时表示在过去某一时间点之前已经存在的状态，此处指在战争结束之前入学率已经保持稳定数十年。",
+          "inSentence": "that had been roughly constant... during the decades before the war 表示在走出战争之前（即战争期间和战前数十年间），入学率一直保持稳定。"
+        },
+        {
+          "point": "定语从句修饰 levels of enrollment",
+          "explanation": "that 引导的定语从句修饰先行词 levels of enrollment，提供入学率的具体数据和时间范围。",
+          "inSentence": "that had been roughly constant at 3-5%... 从句说明了入学率在战前数十年间大致维持在3%到5%的水平。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Those societies came out of the war / with levels of enrollment / that had been roughly constant / at 3-5% of the relevant age groups / during the decades before the war.",
+        "restructuring": "英文主干为 Those societies came out of the war with...，后接 that 定语从句。中文将 with 伴随状语处理为时间/状态描写\"在走出战争时\"；将定语从句 from 后置修饰转化为独立的补充说明句，用\"这一比率\"回指前面的数据，使长句更易理解。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "that 定语从句较长，翻译时将其独立为一个分句\"这一比率在战前的数十年间基本保持不变\"，用\"这一比率\"回指前文的3%到5%，避免了过长的中文定语。"
+          },
+          {
+            "name": "语序调整",
+            "application": "at 3-5% of the relevant age groups 从定语从句内部的位置调整为紧跟\"入学率\"之后，先给出数据，再补充时间背景。"
+          },
+          {
+            "name": "增译法",
+            "application": "Those societies 译为\"这些社会\"，增加\"其\"使 with 的所属关系更明确；levels of enrollment 译为\"入学率\"而非\"入学水平\"，更符合中文教育术语习惯。"
+          }
+        ],
+        "pitfalls": [
+          "将 Those societies 误译为\"那些社团\"，society 此处指\"社会\"，Those societies 指前文提到的西方现代社会",
+          "将 came out of the war 误译为\"从战争中出来\"（字面翻译），应译为\"走出战争\"或\"经历战争之后\"",
+          "将 enrollment 误译为\"登记\"或\"注册\"（一般含义），在教育语境中应译为\"入学、注册入学\"",
+          "将 relevant age groups 误译为\"相关年龄段\"，应译为\"相关年龄群体\"或\"适龄人群\"",
+          "将 levels of enrollment 译为\"入学水平\"而非\"入学率\"，levels 此处更接近\"比率\"的含义"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "在这些社会中，接受高等教育的需求日益增长，并扩展到了那些在战前从未想过要上大学的群体和社会阶层。",
+      "structureAnalysis": {
+        "sentencePattern": "SVO（主谓结构）",
+        "mainClause": "the demand extended to groups and social classes（需求扩展到了群体和社会阶层）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句1",
+            "content": "that rose in those societies for entry to higher education",
+            "function": "修饰先行词 the demand，说明需求的来源和内容"
+          },
+          {
+            "type": "定语从句2",
+            "content": "that had not thought of attending a university before the war",
+            "function": "修饰先行词 groups and social classes，说明这些群体在战前的状态"
+          }
+        ],
+        "modifiers": [
+          "And：连词，承接上文",
+          "for entry to higher education：介词短语作定语，修饰 demand 中的 that rose 的内容"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "demand",
+          "phonetic": "/dɪˈmɑːnd/",
+          "meaning": "需求，要求",
+          "usage": "此处指社会对高等教育入学的需求，the demand for entry to higher education"
+        },
+        {
+          "word": "entry to",
+          "phonetic": "/ˈentri tuː/",
+          "meaning": "进入……的机会/资格",
+          "usage": "entry to higher education 指\"进入高等教育的机会\"，即接受高等教育"
+        },
+        {
+          "word": "extended to",
+          "phonetic": "/ɪkˈstendɪd tuː/",
+          "meaning": "扩展到，延伸到",
+          "usage": "extend to 表示\"延伸至、扩展到\"，此处指高等教育需求的范围扩大到了新的群体"
+        },
+        {
+          "word": "social classes",
+          "phonetic": "/ˈsəʊʃl ˈklɑːsɪz/",
+          "meaning": "社会阶层",
+          "usage": "指按经济地位、教育水平等划分的社会等级"
+        },
+        {
+          "word": "thought of attending",
+          "phonetic": "/θɔːt əv əˈtendɪŋ/",
+          "meaning": "想过要上（大学），考虑过就读",
+          "usage": "think of doing sth. 表示\"考虑做某事、想过做某事\""
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "两个定语从句分别修饰不同先行词",
+          "explanation": "句中有两个 that 定语从句，第一个修饰 the demand，第二个修饰 groups and social classes，需要准确识别各自的先行词。",
+          "inSentence": "第一个 that rose in those societies for entry to higher education 修饰 the demand；第二个 that had not thought of attending a university before the war 修饰 groups and social classes。"
+        },
+        {
+          "point": "过去完成时（had not thought of）",
+          "explanation": "had not thought of 表示在战前这一过去时间点之前从未产生过的想法，强调战前与战后的对比。",
+          "inSentence": "that had not thought of attending a university before the war 表示这些群体在战前从未考虑过上大学，暗示战后情况发生了变化。"
+        },
+        {
+          "point": "rose...extended 动词时态对比",
+          "explanation": "rose（一般过去时）和 extended（一般过去时）描述的是战后发生的一系列事件，rose 描述需求的产生，extended 描述需求的扩展。",
+          "inSentence": "the demand that rose... extended to... 中 rose 和 extended 均为一般过去时，分别描述需求\"兴起\"和\"扩展\"两个阶段。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "And the demand / that rose in those societies / for entry to higher education / extended to groups and social classes / that had not thought of attending a university / before the war.",
+        "restructuring": "英文主干为 the demand extended to groups and social classes，主语和宾语各有一个定语从句修饰。中文将主语 the demand 的定语从句 that rose... for entry to higher education 转化为独立的分句\"接受高等教育的需求日益增长\"；谓语 extended to 译为\"扩展到了\"；宾语的定语从句 that had not thought of... 前移为\"在战前从未想过要上大学的\"定语。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "the demand that rose in those societies for entry to higher education 中定语从句较长，将其从名词中分离，转化为独立的动宾结构\"接受高等教育的需求日益增长\"。"
+          },
+          {
+            "name": "语序调整",
+            "application": "that had not thought of attending a university before the war 从后置定语前移为\"在战前从未想过要上大学的\"前置定语，修饰\"群体和社会阶层\"。"
+          },
+          {
+            "name": "增译法",
+            "application": "rose 译为\"日益增长\"，增加了\"日益\"体现 rose 的渐进上升含义；extended to 译为\"扩展到了\"，增加\"了\"标记动作完成。"
+          }
+        ],
+        "pitfalls": [
+          "将第一个 that 从句的先行词误认为不是 the demand，导致句意理解错误",
+          "将 extended to 误译为\"延伸到\"（物理含义），此处应译为\"扩展到\"（范围扩大）",
+          "将 thought of attending 误译为\"想到参加\"（瞬间动作），think of 此处表示\"考虑过、想过要\"，强调一种意向",
+          "将 groups and social classes 误译为\"团体和社会课堂\"，groups 指\"群体\"，classes 指\"阶层\""
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "在许多西欧国家，高等教育的学生人数在20世纪60年代每五年翻一番，到70年代中期又在七年、八年或十年内再次翻番。",
+      "structureAnalysis": {
+        "sentencePattern": "SVO（主谓结构，并列谓语）",
+        "mainClause": "the numbers of students in higher education doubled... and doubled again...（高等教育学生人数翻了一番……又翻了一番）",
+        "subordinateClauses": [],
+        "modifiers": [
+          "in many countries of Western Europe：地点状语，置于句首",
+          "within five-year periods：介词短语作时间状语，修饰第一个 doubled",
+          "during the 1960s：时间状语，修饰第一个 doubled",
+          "in seven, eight, or 10 years：介词短语作时间状语，修饰第二个 doubled",
+          "by the middle of the 1970s：时间状语，修饰第二个 doubled，表示到70年代中期为止"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "doubled",
+          "phonetic": "/ˈdʌbld/",
+          "meaning": "翻一番，增加一倍",
+          "usage": "double 作不及物动词，表示\"加倍、翻倍\"，doubled 和 doubled again 说明连续两次翻番"
+        },
+        {
+          "word": "within five-year periods",
+          "phonetic": "/wɪˈθɪn faɪv jɪə ˈpɪəriədz/",
+          "meaning": "在五年期间内，每五年",
+          "usage": "within 表示\"在……之内\"，five-year periods 指以五年为一个周期"
+        },
+        {
+          "word": "higher education",
+          "phonetic": "/ˈhaɪər ˌedʒuˈkeɪʃn/",
+          "meaning": "高等教育",
+          "usage": "指大学及以上层次的教育"
+        },
+        {
+          "word": "Western Europe",
+          "phonetic": "/ˌwestən ˈjʊərəp/",
+          "meaning": "西欧",
+          "usage": "地理和政治概念，包括英国、法国、德国、意大利等西欧国家"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "并列谓语（doubled... and doubled again）",
+          "explanation": "同一个主语（the numbers of students）搭配两个并列的谓语动词（doubled 和 doubled again），描述两次翻番的过程。",
+          "inSentence": "the numbers... doubled within five-year periods during the 1960s and doubled again in seven, eight, or 10 years by the middle of the 1970s 两次 doubled 构成并列谓语。"
+        },
+        {
+          "point": "时间状语的层次",
+          "explanation": "句中有多个时间状语，需要理清层次：during the 1960s 修饰第一次翻番，by the middle of the 1970s 修饰第二次翻番。",
+          "inSentence": "第一次翻番的时间为 within five-year periods during the 1960s；第二次翻番的时间为 in seven, eight, or 10 years by the middle of the 1970s。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "in many countries of Western Europe, / the numbers of students in higher education / doubled within five-year periods / during the 1960s / and doubled again / in seven, eight, or 10 years / by the middle of the 1970s.",
+        "restructuring": "英文以地点状语开头，主干为 the numbers doubled... and doubled again...，各带不同的时间状语。中文基本保持原文语序：地点状语前置（\"在许多西欧国家\"），主语译为\"高等教育的学生人数\"，两次翻番用\"在60年代每五年翻一番\"和\"到70年代中期又……再次翻番\"分别表达。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "of Western Europe 从后置定语前移为\"西欧\"前置修饰\"国家\"；of students in higher education 调整为\"高等教育的学生人数\"，将后置定语前移。"
+          },
+          {
+            "name": "增译法",
+            "application": "within five-year periods 译为\"每五年\"，增加\"每\"来体现周期性含义；doubled again 译为\"再次翻番\"，增加\"再次\"强调这是第二次翻番。"
+          },
+          {
+            "name": "数词格式调整",
+            "application": "the 1960s 译为\"20世纪60年代\"，补充世纪信息使时间更明确；seven, eight, or 10 years 译为\"七年、八年或十年\"。"
+          }
+        ],
+        "pitfalls": [
+          "将 doubled 误译为\"加倍\"（乘法含义不明确），应明确译为\"翻一番\"或\"翻一倍\"",
+          "将 within five-year periods 误译为\"在一个五年计划内\"，five-year periods 此处指\"以五年为周期\"",
+          "将 by the middle of the 1970s 误译为\"到70年代中期之前\"，by 在此表示\"到……为止\"，即\"到70年代中期（已经完成了第二次翻番）\"",
+          "忽略 doubled again 中 again 的含义，遗漏\"再次\"这一关键信息"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "而当新入职的教职人员主要是刚从研究生学业中毕业的年轻男女时，他们在很大程度上决定了该院系的学术生活规范。",
+      "structureAnalysis": {
+        "sentencePattern": "主从复合句（时间状语从句 + 主句）",
+        "mainClause": "they largely define the norms of academic life in that faculty（他们在很大程度上决定了该院系学术生活的规范）",
+        "subordinateClauses": [
+          {
+            "type": "时间状语从句",
+            "content": "when the new staff are predominantly young men and women fresh from postgraduate study",
+            "function": "说明在什么条件下新教员会主导学术规范的制定"
+          }
+        ],
+        "modifiers": [
+          "predominantly：副词，修饰 are，表示\"主要地、占主导地位地\"",
+          "fresh from postgraduate study：形容词短语作后置定语，修饰 young men and women",
+          "largely：副词，修饰 define，表示\"在很大程度上\"",
+          "in that faculty：介词短语作地点状语，修饰 academic life"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "staff",
+          "phonetic": "/stɑːf/",
+          "meaning": "教职人员，教职工",
+          "usage": "此处指大学院系中的教学科研人员，new staff 指新入职的教职人员"
+        },
+        {
+          "word": "predominantly",
+          "phonetic": "/prɪˈdɒmɪnəntli/",
+          "meaning": "主要地，占主导地位地",
+          "usage": "表示在数量或重要性上占绝对多数"
+        },
+        {
+          "word": "fresh from",
+          "phonetic": "/freʃ frɒm/",
+          "meaning": "刚从……毕业的，新近来自……的",
+          "usage": "fresh from postgraduate study 意为\"刚从研究生阶段毕业的\"，强调刚完成学业的状态"
+        },
+        {
+          "word": "postgraduate study",
+          "phonetic": "/ˌpəʊstˈɡrædʒuət ˈstʌdi/",
+          "meaning": "研究生学业",
+          "usage": "指硕士或博士阶段的学术训练"
+        },
+        {
+          "word": "define",
+          "phonetic": "/dɪˈfaɪn/",
+          "meaning": "界定，确定，确立",
+          "usage": "此处不是\"下定义\"的含义，而是\"确立、形成\"，指新教员群体在塑造学术规范中起主导作用"
+        },
+        {
+          "word": "norms",
+          "phonetic": "/nɔːmz/",
+          "meaning": "规范，准则",
+          "usage": "the norms of academic life 指学术生活中的行为规范和惯例"
+        },
+        {
+          "word": "faculty",
+          "phonetic": "/ˈfækəlti/",
+          "meaning": "院系（英式用法），全体教员（美式用法）",
+          "usage": "此处 faculty 指大学的院系（如文学院、理学院），而非全体教员；该词在英美用法中有差异"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "when 引导的条件/时间从句",
+          "explanation": "when 在此不仅有时间含义，还带有条件含义，相当于\"当……的情况下\"。",
+          "inSentence": "when the new staff are predominantly young men and women... 既表示时间（当新教员入职时），也暗含条件（如果新教员主要是年轻人的话）。"
+        },
+        {
+          "point": "形容词短语作后置定语",
+          "explanation": "fresh from postgraduate study 为形容词短语，置于名词之后作后置定语，修饰 young men and women。",
+          "inSentence": "young men and women fresh from postgraduate study 中 fresh from postgraduate study 补充说明这些年轻人的身份——刚从研究生阶段毕业。"
+        },
+        {
+          "point": "副词 largely 的位置和功能",
+          "explanation": "largely 置于主语和谓语之间，修饰谓语动词 define，表示\"在很大程度上\"。",
+          "inSentence": "they largely define 中 largely 表示新教员在很大程度上（而非完全地）确立了学术规范。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "and when the new staff / are predominantly young men and women / fresh from postgraduate study, / they largely define / the norms of academic life / in that faculty.",
+        "restructuring": "英文以 when 时间/条件从句开头，后接主句。中文用\"而当……时\"对应 when 从句；从句中 fresh from postgraduate study 后置定语前移为\"刚从研究生学业中毕业的\"；主句中 largely define 译为\"在很大程度上决定了\"，将 largely 的程度含义明确化。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "fresh from postgraduate study 从后置定语前移为\"刚从研究生学业中毕业的\"前置定语，修饰\"年轻男女\"；in that faculty 前移为\"该院系的\"修饰\"学术生活规范\"。"
+          },
+          {
+            "name": "增译法",
+            "application": "staff 译为\"教职人员\"，增加\"教职\"使含义更明确；new staff 译为\"新入职的教职人员\"，增加\"入职\"补充语义；they 译为\"他们\"指代新教员。"
+          },
+          {
+            "name": "词性转换",
+            "application": "fresh 原为形容词（\"新鲜的\"），此处转化为副词性含义\"刚\"，修饰 from postgraduate study 的时间关系。"
+          }
+        ],
+        "pitfalls": [
+          "将 staff 误译为\"员工\"或\"职员\"，在大学语境中应译为\"教职人员\"",
+          "将 faculty 误译为\"全体教员\"（美式用法），此处从上下文看指\"院系\"（英式用法）",
+          "将 fresh from 误译为\"新鲜的\"，fresh from 为固定搭配，意为\"刚从……来的/毕业的\"",
+          "将 define 误译为\"下定义\"，此处意为\"确立、界定、塑造\"",
+          "将 predominantly 误译为\"显著地\"，应译为\"主要地、占多数地\""
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "高增长率增加了学术创新的机会；同时也削弱了在稳定或缓慢增长时期将教师和学生纳入学者共同体的那些形式和过程。",
+      "structureAnalysis": {
+        "sentencePattern": "并列复合句（两个并列主句，由分号连接）",
+        "mainClause": "并列句1：High growth rates increased the chances for academic innovation；并列句2：they also weakened the forms and processes",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "by which teachers and students are admitted into a community of scholars during periods of stability or slow growth",
+            "function": "修饰先行词 the forms and processes，说明这些形式和过程的功能"
+          }
+        ],
+        "modifiers": [
+          "for academic innovation：介词短语作定语，修饰 chances",
+          "also：副词，修饰 weakened，表示\"也、同时\"",
+          "during periods of stability or slow growth：时间状语，修饰 are admitted"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "growth rates",
+          "phonetic": "/ɡrəʊθ reɪts/",
+          "meaning": "增长率",
+          "usage": "指高等教育学生人数增长的速率"
+        },
+        {
+          "word": "academic innovation",
+          "phonetic": "/ˌækəˈdemɪk ˌɪnəˈveɪʃn/",
+          "meaning": "学术创新",
+          "usage": "指在学术研究、教学方法等方面的创新和变革"
+        },
+        {
+          "word": "weakened",
+          "phonetic": "/ˈwiːkənd/",
+          "meaning": "削弱，弱化",
+          "usage": "指使某种制度或惯例失去效力或重要性"
+        },
+        {
+          "word": "forms and processes",
+          "phonetic": "/fɔːmz ənd ˈprəʊsesɪz/",
+          "meaning": "形式和过程（指学术界的惯例和程序）",
+          "usage": "forms 指形式、惯例，processes 指过程、程序，两者并列表示学术界的整套制度规范"
+        },
+        {
+          "word": "admitted into",
+          "phonetic": "/ədˈmɪtɪd ˈɪntuː/",
+          "meaning": "被接纳进入",
+          "usage": "admit into 表示\"允许进入、接纳\"，此处指师生被学术共同体所接纳"
+        },
+        {
+          "word": "a community of scholars",
+          "phonetic": "/ə kəˈmjuːnəti əv ˈskɒləz/",
+          "meaning": "学者共同体，学术共同体",
+          "usage": "指由学者组成的学术群体或学术圈，具有共同的学术规范和价值观"
+        },
+        {
+          "word": "periods of stability",
+          "phonetic": "/ˈpɪəriədz əv stəˈbɪləti/",
+          "meaning": "稳定时期",
+          "usage": "与 slow growth 并列，指高等教育发展平稳的阶段"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "分号连接并列句",
+          "explanation": "分号用于连接两个语义紧密相关的独立句子，比 and 更紧凑，比句号更强调两者的关联。",
+          "inSentence": "分号前后两个分句形成对比：高增长率一方面增加了创新机会（正面），另一方面削弱了传统惯例（负面）。"
+        },
+        {
+          "point": "by which 引导的定语从句",
+          "explanation": "by which = by the forms and processes，which 指代先行词，by 表示方式或手段。",
+          "inSentence": "the forms and processes by which teachers and students are admitted... 意为\"通过这些形式和过程，师生被接纳进入学术共同体\"。"
+        },
+        {
+          "point": "increased... weakened 对比关系",
+          "explanation": "两个谓语动词形成对比：increased（增加）与 weakened（削弱），体现了高增长率的双重效应。",
+          "inSentence": "高增长率一方面 increased the chances for academic innovation（促进了创新），另一方面 weakened the forms and processes（削弱了传统），形成正反对比。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "High growth rates / increased the chances for academic innovation; / they also weakened / the forms and processes / by which teachers and students are admitted / into a community of scholars / during periods of stability or slow growth.",
+        "restructuring": "英文为分号连接的两个并列分句，第二个分句含较长的 by which 定语从句。中文保留了分号并列结构；第一个分句译为\"增加了……的机会\"；第二个分句中 by which 定语从句较长，采用前置定语的方式将其融入主句，将\"在稳定或缓慢增长时期\"前移为时间定语。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "during periods of stability or slow growth 从定语从句内部前移为\"在稳定或缓慢增长时期的\"定语，修饰\"形式和过程\"；by which... are admitted into... 整体前移为\"将……纳入……的\"定语结构。"
+          },
+          {
+            "name": "被动转主动",
+            "application": "teachers and students are admitted into a community of scholars 原文为被动语态，翻译时转为主动表达\"将教师和学生纳入学者共同体\"。"
+          },
+          {
+            "name": "指代明确化",
+            "application": "they 译为隐含主语（省略），在中文中通过\"同时也削弱了\"承接前句主语\"高增长率\"，无需重复\"它们\"。"
+          }
+        ],
+        "pitfalls": [
+          "将 chances 误译为\"机会\"（过于口语化），在此语境中译为\"机会\"或\"可能性\"均可，但需注意与 for academic innovation 的搭配",
+          "将 by which 误译为\"被它\"或\"通过它\"，by which 指\"通过那些形式和过程\"，翻译时应将先行词含义融入",
+          "将 a community of scholars 误译为\"一个学者的社区\"，community 此处为抽象概念\"共同体\"而非物理空间\"社区\"",
+          "将 weakened 误译为\"变弱了\"（不及物），此处为及物动词\"削弱了\"（宾语为 forms and processes）",
+          "忽略分号前后两个分句的正反对比关系，未能体现\"一方面增加……另一方面削弱……\"的语义张力"
+        ]
+      }
+    }
+  ]
+}

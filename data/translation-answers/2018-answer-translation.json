@@ -1,0 +1,491 @@
+{
+  "year": 2018,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "在他出生之时，欧洲正见证着宗教戏剧的消亡，以及在古典悲剧和喜剧的激励下新戏剧形式的诞生。",
+      "structureAnalysis": {
+        "sentencePattern": "SVO（主谓宾结构）",
+        "mainClause": "Europe was witnessing the passing... and the creation...（欧洲正见证……的消亡和……的诞生）",
+        "subordinateClauses": [],
+        "modifiers": [
+          "By the date of his birth：时间状语，置于句首，表示\"到他出生的时候\"",
+          "of the religious drama：介词短语作后置定语，修饰 the passing",
+          "under the incentive of classical tragedy and comedy：介词短语作状语，修饰 the creation of new forms，表示新形式产生的动因"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "witness",
+          "phonetic": "/ˈwɪtnəs/",
+          "meaning": "见证，目睹（此处用拟人手法，欧洲作为\"见证者\"）",
+          "usage": "witness 在此为及物动词，主语可以是地点或时间，表示\"某地/某时见证了……\"，翻译时常译为\"见证了……\"或\"经历了……\""
+        },
+        {
+          "word": "passing",
+          "phonetic": "/ˈpæsɪŋ/",
+          "meaning": "消亡，衰落，逝去",
+          "usage": "此处为名词，the passing of sth. 表示\"某事物的消亡/衰落\"，不可译为\"经过\""
+        },
+        {
+          "word": "incentive",
+          "phonetic": "/ɪnˈsentɪv/",
+          "meaning": "激励，刺激，推动力",
+          "usage": "under the incentive of 表示\"在……的激励/推动下\"，相当于 driven by 或 inspired by"
+        },
+        {
+          "word": "religious drama",
+          "phonetic": "/rɪˈlɪdʒəs ˈdrɑːmə/",
+          "meaning": "宗教戏剧（中世纪欧洲以圣经故事为题材的戏剧形式）",
+          "usage": "专有名词概念，包括奇迹剧（miracle plays）和神秘剧（mystery plays）等中世纪戏剧类型"
+        },
+        {
+          "word": "classical tragedy and comedy",
+          "phonetic": "/ˈklæsɪkl ˈtrædʒədi ənd ˈkɒmɪdi/",
+          "meaning": "古典悲剧和喜剧（指古希腊罗马的戏剧传统）",
+          "usage": "classical 此处指\"古希腊罗马的\"，而非\"经典的\"；tragedy 和 comedy 是西方戏剧的两大基本类型"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "过去进行时（was witnessing）",
+          "explanation": "过去进行时表示过去某一时刻正在进行的动作或状态，强调过程的持续性和渐进性。",
+          "inSentence": "Europe was witnessing 强调在\"他出生\"这个时间节点上，欧洲正经历着一个渐进的变化过程，即宗教戏剧的衰落和新形式的兴起是同时发生的持续性过程。"
+        },
+        {
+          "point": "并列宾语结构",
+          "explanation": "and 连接两个并列的宾语成分，形成对称结构，表达同时发生的两件事。",
+          "inSentence": "witnessing 后接两个并列宾语：the passing of the religious drama 和 the creation of new forms，通过 and 连接，体现了新旧交替的历史进程。"
+        },
+        {
+          "point": "拟人化表达",
+          "explanation": "将非人事物赋予人的行为能力，使表达更生动。",
+          "inSentence": "Europe was witnessing 将\"欧洲\"拟人化为主语，好像欧洲本身是一个有意识的观察者，这种表达在英语学术文体中十分常见。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "By the date of his birth / Europe was witnessing / the passing of the religious drama, / and the creation of new forms / under the incentive of classical tragedy and comedy.",
+        "restructuring": "英文原句的主干为 Europe was witnessing A and B，时间状语前置。中文同样采用时间状语前置的语序（\"在他出生之时\"），但将 witness 的两个并列宾语拆分为两个独立的动宾结构，使表达更符合中文节奏。under the incentive of 从后置定语位置前移为\"在……激励下\"的状语，放在\"新戏剧形式的诞生\"之前，符合中文\"先因后果\"的逻辑顺序。",
+        "techniques": [
+          {
+            "name": "词性转换",
+            "application": "the passing 和 the creation 均为名词化表达，翻译时转化为动词性结构\"……的消亡\"和\"……的诞生\"，既保留了原文名词的语法功能，又体现了中文偏动词的特点。"
+          },
+          {
+            "name": "增译法",
+            "application": "原文 creation of new forms 中的 new forms 较笼统，结合上下文语境增译为\"新戏剧形式\"，使指代更明确，属于语境性增译。"
+          },
+          {
+            "name": "语序调整",
+            "application": "under the incentive of classical tragedy and comedy 在原文中位于句末作后置修饰语，翻译时前移至\"新戏剧形式\"之前，译为\"在古典悲剧和喜剧的激励下\"，符合中文修饰语前置的习惯。"
+          }
+        ],
+        "pitfalls": [
+          "将 passing 误译为\"经过\"或\"流逝\"，忽略了此处 the passing of 表示\"消亡、衰落\"的含义",
+          "将 incentive 误译为\"奖励\"或\"奖金\"，忽略了其在文化语境中表示\"激励、推动力\"的抽象含义",
+          "将 his birth 脱离上下文语境，没有结合全文理解 his 指代莎士比亚",
+          "将 classical 误译为\"经典的\"而非\"古典的（古希腊罗马的）\""
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "任何上过文法学校的男孩都不会不知道，戏剧是一种曾为希腊和罗马带来荣耀的文学形式，而且也许还能为英国赢得荣誉。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾结构（含双重否定）",
+        "mainClause": "no boy could be ignorant（没有一个男孩会不知道）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "who went to a grammar school",
+            "function": "修饰主语 no boy，限定\"男孩\"的范围为\"上过文法学校的\""
+          },
+          {
+            "type": "宾语从句（that从句）",
+            "content": "that the drama was a form of literature which gave glory to Greece and Rome and might yet bring honor to England",
+            "function": "作形容词 ignorant 的宾语（be ignorant that...），说明\"不知道\"的具体内容"
+          },
+          {
+            "type": "定语从句",
+            "content": "which gave glory to Greece and Rome and might yet bring honor to England",
+            "function": "修饰先行词 literature（此处实指 a form of literature），说明这种文学形式的历史功绩和未来可能"
+          }
+        ],
+        "modifiers": []
+      },
+      "keyVocabulary": [
+        {
+          "word": "grammar school",
+          "phonetic": "/ˈɡræmər skuːl/",
+          "meaning": "文法学校（英国传统中等教育学校，教授拉丁语和古典文学）",
+          "usage": "英国教育体系中的特有概念，不可简单译为\"语法学校\"；在伊丽莎白时代，文法学校以教授拉丁文和古典文学为主"
+        },
+        {
+          "word": "ignorant",
+          "phonetic": "/ˈɪɡnərənt/",
+          "meaning": "不知道的，无知的",
+          "usage": "be ignorant that... 表示\"不知道……\"，与 no 构成双重否定，强调\"人人都知道\""
+        },
+        {
+          "word": "glory",
+          "phonetic": "/ˈɡlɔːri/",
+          "meaning": "荣耀，光辉",
+          "usage": "give glory to 表示\"为……带来荣耀\"，此处指戏剧艺术为古希腊罗马文明增添了光彩"
+        },
+        {
+          "word": "bring honor to",
+          "phonetic": "/brɪŋ ˈɒnər tuː/",
+          "meaning": "为……赢得荣誉",
+          "usage": "与前面的 gave glory to 构成平行结构，从过去荣耀延伸到未来荣耀"
+        },
+        {
+          "word": "might yet",
+          "phonetic": "/maɪt jet/",
+          "meaning": "也许还能，或许终将",
+          "usage": "might 表可能性，yet 表示\"仍然、尚且\"，合在一起表达一种尚未实现但有可能实现的未来预期"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "双重否定（no... could be ignorant）",
+          "explanation": "双重否定表示强烈的肯定语气。no boy... could be ignorant = every boy must know，语气比单纯的肯定句更强。",
+          "inSentence": "no boy who went to a grammar school could be ignorant 意为\"凡是上过文法学校的男孩，没有一个会不知道\"，即\"所有上过文法学校的男孩都知道\"。翻译时用\"都不会不知道\"保留了双重否定的强调效果。"
+        },
+        {
+          "point": "嵌套定语从句",
+          "explanation": "句中有两层定语从句层层嵌套：第一层 who went to a grammar school 修饰 boy，第二层 which gave glory to... 修饰 literature。",
+          "inSentence": "从句嵌套结构为：no boy [who went to a grammar school] could be ignorant that the drama was a form of literature [which gave glory to Greece and Rome and might yet bring honor to England]。翻译时需要理清层次，逐层展开。"
+        },
+        {
+          "point": "过去时与过去将来时的对比",
+          "explanation": "gave（过去时）与 might yet bring（过去将来时）形成时间对比，前者回顾历史功绩，后者展望未来可能。",
+          "inSentence": "which gave glory to Greece and Rome（已经为希腊罗马带来荣耀——过去）and might yet bring honor to England（也许还能为英国赢得荣誉——将来），体现了对英国戏剧未来成就的期许。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "no boy / who went to a grammar school / could be ignorant / that the drama was a form of literature / which gave glory to Greece and Rome / and might yet bring honor to England.",
+        "restructuring": "英文主干为 no boy could be ignorant that...，中间嵌套 who 定语从句修饰 boy，that 从句内又嵌套 which 定语从句。中文采用顺句驱动的策略，按照原文逻辑顺序逐层展开：先说\"男孩\"的条件（上过文法学校的），再用双重否定引出结论（都不会不知道），然后用宾语从句说明内容，最后将 which 从句译为并列分句。英汉语序基本一致，关键在于嵌套从句的层层展开。",
+        "techniques": [
+          {
+            "name": "双重否定保留",
+            "application": "no boy... could be ignorant 译为\"任何……的男孩都不会不知道\"，保留了原文双重否定的强调语气，比直译为\"所有……的男孩都知道\"更贴近原文风格。"
+          },
+          {
+            "name": "分译法",
+            "application": "which gave glory to Greece and Rome and might yet bring honor to England 原为一个定语从句，翻译时用\"而且\"将其拆分为两个并列分句，避免了中文长定语堆砌的问题。"
+          },
+          {
+            "name": "增译法",
+            "application": "which 定语从句的翻译中，增加了\"曾\"字标记过去时态（\"曾为希腊和罗马带来荣耀\"），增加了\"而且也许\"来连接后半句，使时态对比和逻辑关系更加清晰。"
+          }
+        ],
+        "pitfalls": [
+          "将 grammar school 误译为\"语法学校\"，忽略了其作为英国传统教育机构的特定含义，应译为\"文法学校\"",
+          "未能识别双重否定结构，将 no boy... could be ignorant 误译为\"有些男孩不知道\"，意思完全相反",
+          "将 might yet 误译为\"可能已经\"，混淆了 yet 在此处表示\"仍然、尚且\"的含义，忽略了将来时的时间指向",
+          "将 which 从句翻译为前置长定语（\"一种为希腊和罗马带来荣耀并且也许还能为英国赢得荣誉的文学形式\"），导致中文定语过长，不符合中文表达习惯"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "但是，专业剧团在其固定剧院中蓬勃发展，而具有文学抱负的大学生们也很快转向这些剧院，将其视为一种谋生之道。",
+      "structureAnalysis": {
+        "sentencePattern": "并列复合句（SVO + SVC）",
+        "mainClause": "并列句1：the professional companies prospered in their permanent theaters；并列句2：university men were quick to turn to these theaters",
+        "subordinateClauses": [],
+        "modifiers": [
+          "with literary ambitions：介词短语作后置定语，修饰 university men",
+          "as offering a means of livelihood：介词短语作方式状语/宾语补足语，说明这些剧院的功能",
+          "But：转折连词，连接上下文"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "professional companies",
+          "phonetic": "/prəˈfeʃənl ˈkʌmpəniz/",
+          "meaning": "专业剧团（以演戏为职业的演出团体）",
+          "usage": "company 此处指\"剧团、演出公司\"，不可译为\"公司\"；professional 强调以戏剧为职业"
+        },
+        {
+          "word": "prosper",
+          "phonetic": "/ˈprɒspər/",
+          "meaning": "繁荣，蓬勃发展，兴旺",
+          "usage": "不及物动词，常与 in 搭配，表示\"在……方面繁荣发展\""
+        },
+        {
+          "word": "permanent theaters",
+          "phonetic": "/ˈpɜːmənənt ˈθɪətəz/",
+          "meaning": "固定剧院（相对于巡回演出的临时场所）",
+          "usage": "permanent 强调\"固定的、永久性的\"，与当时巡回演出的流动剧团形成对比"
+        },
+        {
+          "word": "university men",
+          "phonetic": "/ˌjuːnɪˈvɜːsɪti men/",
+          "meaning": "受过大学教育的人，大学生",
+          "usage": "此处指伊丽莎白时代受过高等教育的文人学者，他们后来成为戏剧创作的重要力量"
+        },
+        {
+          "word": "literary ambitions",
+          "phonetic": "/ˈlɪtərəri æmˈbɪʃənz/",
+          "meaning": "文学抱负，文学志向",
+          "usage": "ambition 在此为褒义，指\"远大的文学理想和追求\""
+        },
+        {
+          "word": "a means of livelihood",
+          "phonetic": "/ə miːnz əv ˈlaɪvlihʊd/",
+          "meaning": "谋生之道，生计来源",
+          "usage": "means 此处为名词，表示\"手段、方式\"；livelihood 指\"生计、生活来源\""
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "并列句结构",
+          "explanation": "and 连接两个语义相关但主语不同的并列分句，前者谈专业剧团，后者谈大学生文人，两者共同指向剧院的繁荣。",
+          "inSentence": "第一个分句主语为 the professional companies，谓语为 prospered；第二个分句主语为 university men with literary ambitions，谓语为 were quick to turn to。"
+        },
+        {
+          "point": "be quick to do 结构",
+          "explanation": "be quick to do sth. 表示\"迅速做某事、很快就开始做某事\"，强调行动的敏捷和积极。",
+          "inSentence": "university men... were quick to turn to these theaters 表明大学生文人们迅速抓住了剧院提供的机会，体现了他们对文学事业的积极追求。"
+        },
+        {
+          "point": "as + 现在分词短语",
+          "explanation": "as offering... 在此作介词宾语或宾语补足语，说明 turn to 的目的或对 theaters 功能的认知。",
+          "inSentence": "turn to these theaters as offering a means of livelihood 意为\"转向这些剧院，将其视为提供谋生之道的场所\"。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "But / the professional companies prospered / in their permanent theaters, / and university men / with literary ambitions / were quick to turn to these theaters / as offering a means of livelihood.",
+        "restructuring": "英文为 and 连接的并列句，两个分句各有一个完整的主谓结构。中文同样采用并列句结构，用\"而\"连接两个分句。第二个分句中 with literary ambitions 从后置定语前移为\"具有文学抱负的\"前置定语；as offering a means of livelihood 独立成小句，译为\"将其视为一种谋生之道\"。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "with literary ambitions 在原文中位于 university men 之后作后置定语，翻译时前移为\"具有文学抱负的\"，置于\"大学生\"之前，符合中文定语前置习惯。"
+          },
+          {
+            "name": "分译法",
+            "application": "as offering a means of livelihood 原本依附于 turn to these theaters，翻译时独立为一个分句\"将其视为一种谋生之道\"，使句子更清晰。"
+          },
+          {
+            "name": "增译法",
+            "application": "prospered 译为\"蓬勃发展\"，增加了\"蓬勃\"一词来强化 prosper 的语义力度；in their permanent theaters 译为\"在其固定剧院中\"，增加了\"其\"字使指代更明确。"
+          }
+        ],
+        "pitfalls": [
+          "将 companies 误译为\"公司\"，在此语境中应译为\"剧团\"",
+          "将 university men 误译为\"大学里的人\"或\"大学人员\"，此处指\"受过大学教育的文人\"",
+          "将 turn to 误译为\"变成\"或\"转向\"（物理方向），此处应译为\"投向、投身于\"",
+          "忽略 as offering 的逻辑关系，将其误译为\"因为这些剧院提供了……\"，原文 as 表示的是\"将其视为\"的含义"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "一种本土文学戏剧已被创造出来，它与公共剧院的联盟已经建立，而且至少其一些伟大传统已经开始形成。",
+      "structureAnalysis": {
+        "sentencePattern": "并列句（三个被动句并列）",
+        "mainClause": "三个并列分句：①A native literary drama had been created ②its alliance with the public playhouses (had been) established ③at least some of its great traditions had been begun",
+        "subordinateClauses": [],
+        "modifiers": [
+          "native：形容词修饰 literary drama，表示\"本土的\"",
+          "with the public playhouses：介词短语修饰 alliance，表示\"与公共剧院的联盟\"",
+          "at least：副词短语修饰 some of its great traditions，表示\"至少\"",
+          "of its great traditions：介词短语作后置定语，修饰 some"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "native",
+          "phonetic": "/ˈneɪtɪv/",
+          "meaning": "本土的，本国的",
+          "usage": "此处指英国本土的戏剧，区别于此前受古典（希腊罗马）影响的戏剧形式"
+        },
+        {
+          "word": "literary drama",
+          "phonetic": "/ˈlɪtərəri ˈdrɑːmə/",
+          "meaning": "文学戏剧（具有文学价值的戏剧作品）",
+          "usage": "强调戏剧不仅是舞台表演，更是具有文学艺术价值的创作"
+        },
+        {
+          "word": "alliance",
+          "phonetic": "/əˈlaɪəns/",
+          "meaning": "联盟，结盟",
+          "usage": "its alliance with the public playhouses 指文学戏剧与公共剧院之间的合作关系"
+        },
+        {
+          "word": "public playhouses",
+          "phonetic": "/ˈpʌblɪk ˈpleɪhaʊzɪz/",
+          "meaning": "公共剧院（面向大众开放的戏剧演出场所）",
+          "usage": "playhouse 即 theater，指伊丽莎白时代向公众开放的剧院，如环球剧院（Globe Theatre）"
+        },
+        {
+          "word": "traditions",
+          "phonetic": "/trəˈdɪʃənz/",
+          "meaning": "传统（此处指戏剧创作中形成的经典范式和惯例）",
+          "usage": "great traditions 指在戏剧发展中形成的伟大创作传统和艺术惯例"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "过去完成时的被动语态（had been created/established/begun）",
+          "explanation": "过去完成时表示在过去某一时间点之前已经完成的动作，被动语态强调动作的承受者。三处过去完成时被动语态构成平行结构，强调在英国本土戏剧发展过程中已完成的一系列重大事件。",
+          "inSentence": "三个分句均使用 had been + 过去分词，形成平行结构，强调到某个过去时间点为止，这三件事都已完成：戏剧已被创造、联盟已建立、传统已开始形成。"
+        },
+        {
+          "point": "省略结构（ellipsis）",
+          "explanation": "在并列句中，如果后一个分句与前一个分句有相同的助动词，可以省略以避免重复。",
+          "inSentence": "第二个分句 its alliance with the public playhouses established 省略了 had been，完整形式为 its alliance... had been established，因为前面已出现过 had been created。"
+        },
+        {
+          "point": "平行结构（parallelism）",
+          "explanation": "三个并列分句使用相同的语法结构（过去完成时被动语态），形成整齐的平行结构，增强了句子的节奏感和气势。",
+          "inSentence": "A... had been created, its... established, and... had been begun 三个分句形式整齐，层层递进地展示英国本土戏剧发展的三大成就。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "A native literary drama had been created, / its alliance with the public playhouses established, / and at least some of its great traditions had been begun.",
+        "restructuring": "英文为三个并列的被动句，按时间顺序或逻辑递进排列。中文同样采用并列句结构，保留被动语态的翻译（用\"已被\"\"已经\"等标记词），按照原文顺序逐一展开。由于三个分句较短且结构平行，中文用逗号连接前两个分句，用\"而且\"连接第三个分句，体现递进关系。",
+        "techniques": [
+          {
+            "name": "被动保留",
+            "application": "三个分句均为被动语态，翻译时保留了被动含义，分别译为\"已被创造出来\"\"已经建立\"\"已经开始形成\"，用\"已\"字统一标记完成时态和被动意义。"
+          },
+          {
+            "name": "补全省略",
+            "application": "第二个分句省略了 had been，翻译时补全为\"已经建立\"，使中文表达完整。"
+          },
+          {
+            "name": "增译法",
+            "application": "begun 译为\"开始形成\"，增加了\"形成\"一词使\"开始\"有了明确的搭配对象；alliance 译为\"联盟\"时增加了\"它的\"使指代明确。"
+          }
+        ],
+        "pitfalls": [
+          "将 native 误译为\"本地的\"或\"原住民的\"，在此语境中应译为\"本土的\"，强调英国本土的戏剧传统",
+          "忽略第二个分句的省略结构，误将 established 当作过去时主动语态",
+          "将 begun 误译为\"开始\"（无宾语），在中文中\"开始\"需要搭配宾语，应译为\"开始形成\"或\"开始建立\"",
+          "将 at least some of its great traditions 误译为\"至少一些它的伟大传统\"，定语顺序不当，应译为\"至少其一些伟大传统\""
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "要认识到当时的戏剧活动有多么盛大，我们还必须进一步记住，大量的剧作已经失传，而且可能没有一位知名作家的全部作品得以留存至今。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾结构（含目的状语和并列宾语从句）",
+        "mainClause": "we must remember further（我们还必须进一步记住）",
+        "subordinateClauses": [
+          {
+            "type": "目的状语（不定式短语）",
+            "content": "To realize how great was the dramatic activity",
+            "function": "说明\"记住\"的目的，即为了认识到戏剧活动的规模之大"
+          },
+          {
+            "type": "宾语从句1（that从句）",
+            "content": "that hosts of plays have been lost",
+            "function": "remember 的第一个宾语，说明需要记住的第一件事"
+          },
+          {
+            "type": "宾语从句2（that从句）",
+            "content": "that probably there is no author of note whose entire work has survived",
+            "function": "remember 的第二个宾语，说明需要记住的第二件事"
+          },
+          {
+            "type": "定语从句",
+            "content": "whose entire work has survived",
+            "function": "修饰 author of note，限定\"知名作家\"的范围"
+          }
+        ],
+        "modifiers": [
+          "further：副词，修饰 remember，表示\"进一步\"",
+          "probably：副词，修饰整个第二个 that 从句，表示可能性"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "realize",
+          "phonetic": "/ˈrɪəlaɪz/",
+          "meaning": "认识到，意识到",
+          "usage": "此处表示\"充分认识到\"，强调对事物重要性的深刻理解"
+        },
+        {
+          "word": "dramatic activity",
+          "phonetic": "/drəˈmætɪk ækˈtɪvɪti/",
+          "meaning": "戏剧活动（指戏剧创作和演出的整体规模和繁荣程度）",
+          "usage": "此处指伊丽莎白时代戏剧创作和演出的整体活跃程度"
+        },
+        {
+          "word": "hosts of",
+          "phonetic": "/həʊsts əv/",
+          "meaning": "大量的，众多的",
+          "usage": "a host of / hosts of 表示\"大量的\"，相当于 a large number of，语气比 many 更强"
+        },
+        {
+          "word": "author of note",
+          "phonetic": "/ˈɔːθər əv nəʊt/",
+          "meaning": "知名作家，著名作家",
+          "usage": "of note 为固定搭配，表示\"著名的、有名的\"，相当于 notable/famous"
+        },
+        {
+          "word": "survived",
+          "phonetic": "/səˈvaɪvd/",
+          "meaning": "留存，保存下来（此处指作品流传至今）",
+          "usage": "survive 在此为不及物动词，表示\"存留下来、幸存\"，指作品经受住时间的考验而流传至今"
+        },
+        {
+          "word": "entire work",
+          "phonetic": "/ɪnˈtaɪə wɜːk/",
+          "meaning": "全部作品，完整著作",
+          "usage": "指某位作家的所有作品的完整集合"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "不定式短语作目的状语",
+          "explanation": "To + 动词原形放在句首，表示主句动作的目的。",
+          "inSentence": "To realize how great was the dramatic activity 为目的状语，说明 we must remember 的目的是为了认识戏剧活动的规模。"
+        },
+        {
+          "point": "倒装句（how great was the dramatic activity）",
+          "explanation": "在感叹句或宾语从句中，为了强调表语，可以将表语提前，形成部分倒装。",
+          "inSentence": "how great was the dramatic activity 中 was 置于主语 the dramatic activity 之前，形成倒装，强调 great 的程度。正常语序为 how great the dramatic activity was。"
+        },
+        {
+          "point": "there be 句型 + 定语从句",
+          "explanation": "there is no + 名词 + whose/that 从句，表示\"没有……的（人/物）\"。",
+          "inSentence": "there is no author of note whose entire work has survived 意为\"没有一位知名作家的全部作品留存下来\"。whose entire work has survived 是定语从句修饰 author。"
+        },
+        {
+          "point": "并列宾语从句",
+          "explanation": "remember 后接两个 that 引导的宾语从句，用 and 连接，说明需要记住的两件事。",
+          "inSentence": "remember further that... and that... 两个宾语从句并列，从两个角度说明戏剧活动规模之大：一是大量剧作失传，二是即使名家的全部作品也未能完整留存。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "To realize / how great was the dramatic activity, / we must remember further / that hosts of plays have been lost, / and that probably / there is no author of note / whose entire work has survived.",
+        "restructuring": "英文句首为不定式目的状语（含倒装宾语从句），主句为 we must remember，后接两个并列 that 宾语从句。中文基本保持原文语序：目的状语译为\"要认识到……\"，主句译为\"我们还必须进一步记住\"，两个宾语从句依次展开。倒装的 how great was the dramatic activity 在中文中还原为正常语序\"戏剧活动有多么盛大\"。",
+        "techniques": [
+          {
+            "name": "倒装还原",
+            "application": "how great was the dramatic activity 为倒装结构，翻译时还原为正常语序\"戏剧活动有多么盛大\"。"
+          },
+          {
+            "name": "增译法",
+            "application": "dramatic activity 译为\"戏剧活动\"时增加了\"当时的\"来明确时间指向；have been lost 译为\"已经失传\"，增加\"已经\"强调完成状态。"
+          },
+          {
+            "name": "双重否定转化",
+            "application": "there is no author of note whose entire work has survived 字面为\"没有一位知名作家其全部作品留存下来\"，可进一步转化为\"每一位知名作家都有作品失传\"的含义，但保留双重否定的形式更有力度。"
+          }
+        ],
+        "pitfalls": [
+          "将 how great was the dramatic activity 中的倒装结构误认为是疑问句",
+          "将 hosts of 误译为\"许多主持人\"，忽略了 hosts of 作为固定搭配表示\"大量的\"",
+          "将 author of note 误译为\"笔记作者\"，of note 是固定搭配，意为\"著名的\"",
+          "将 whose entire work has survived 中的 whose 指代错误，误认为指代 plays 而非 author",
+          "将 have been lost 误译为主动语态\"丢失了\"，应为被动含义\"已经失传\""
+        ]
+      }
+    }
+  ]
+}

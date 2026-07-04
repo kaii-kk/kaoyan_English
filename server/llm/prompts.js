@@ -36,15 +36,47 @@ const HTML_OUTPUT_TAIL = `
 ）`;
 
 function analyzeQuestion(ctx) {
-  return `你是一名考研英语辅导老师。请分析下面这道阅读题。
+  const allQuestions = ctx.allQuestions || [];
+  const currentIndex = ctx.questionIndex ?? 0;
+
+  // 把正确答案字母对应的真实单词一并注入（避免 LLM 把字母当单词）
+  let answerWithWord = ctx.answer || '(未知)';
+  if (ctx.answer && ctx.options) {
+    const letter = String(ctx.answer).trim().toUpperCase();
+    const idx = 'ABCD'.indexOf(letter);
+    const word = idx >= 0 ? ctx.options[idx] : '';
+    if (word) answerWithWord = `${letter}（即 "${word}"）`;
+  }
+
+  let questionsContext = '';
+  if (allQuestions.length > 0) {
+    questionsContext = `\n【所有题目】（当前第 ${currentIndex + 1} 题）\n` +
+      allQuestions.map((q, i) => {
+        const marker = i === currentIndex ? '▶ ' : '  ';
+        const opts = (q.options || []).map((o, oi) => `${'ABCD'[oi]}. ${o}`).join('\n');
+        // 题目的答案也补充真实单词（仅完型需要）
+        let answerLine = '';
+        if (q.answer) {
+          const l = String(q.answer).trim().toUpperCase();
+          const oi = 'ABCD'.indexOf(l);
+          const w = oi >= 0 ? (q.options || [])[oi] : '';
+          answerLine = w ? `\n答案：${l}（即 "${w}"）` : `\n答案：${l}`;
+        }
+        return `${marker}题${q.num || (i + 1)}：${q.stem}${opts ? '\n' + opts : ''}${answerLine}`;
+      }).join('\n');
+  }
+
+  return `你是一名考研英语辅导老师。请分析下面这道${ctx.sectionKind === 'cloze' ? '完形填空' : '阅读'}题。
 【年份/科目】${ctx.paperTitle || ''}
 【原文片段】
 ${ctx.passage || '(未提供原文，请基于题干分析)'}
-
-【题干】${ctx.stem}
+${questionsContext}
+【当前题干】${ctx.stem}
 【选项】
 ${(ctx.options || []).map((o, i) => `${'ABCD'[i]}. ${o}`).join('\n')}
-【正确答案】${ctx.answer || '(未知)'}
+【正确答案】${answerWithWord}
+
+注意：${ctx.sectionKind === 'cloze' ? '完型填空中正确答案已明确给出字母 + 对应真实单词，禁止猜测或编造其他答案。' : ''}
 
 请输出：
 1. 题型判断（主旨/细节/推断/词义/态度等）
@@ -55,23 +87,59 @@ ${(ctx.options || []).map((o, i) => `${'ABCD'[i]}. ${o}`).join('\n')}
 }
 
 function analyzePassage(ctx) {
-  return `你是一名考研英语辅导老师。请分析下面这篇阅读理解原文。
+  const allQuestions = ctx.allQuestions || [];
+
+  let questionsContext = '';
+  if (allQuestions.length > 0) {
+    questionsContext = '\n【本篇题目汇总】\n' +
+      allQuestions.map((q, i) => {
+        const opts = (q.options || []).map((o, oi) => `${'ABCD'[oi]}. ${o}`).join('\n');
+        // 完型题额外给出"答案字母 → 真实单词"映射，避免 LLM 猜错
+        let answerLine = '';
+        if (q.answer) {
+          const letter = String(q.answer).trim().toUpperCase();
+          const idx = 'ABCD'.indexOf(letter);
+          const word = idx >= 0 ? (q.options || [])[idx] : '';
+          answerLine = word ? `\n答案：${letter}（即 "${word}"）` : `\n答案：${letter}`;
+        }
+        return `题${q.num || (i + 1)}：${q.stem}${opts ? '\n' + opts : ''}${answerLine}`;
+      }).join('\n\n');
+  }
+
+  return `你是一名考研英语辅导老师。请分析下面这篇${ctx.sectionKind === 'cloze' ? '完形填空' : '阅读理解'}原文。
 【年份/科目】${ctx.paperTitle || ''}
 【原文】
 ${ctx.passage}
+${questionsContext}
+
+注意：${ctx.sectionKind === 'cloze' ? '完型填空中已为每题提供"答案字母 + 对应真实单词"，请直接使用该单词，禁止猜测或编造其他答案。' : ''}
 
 请输出：
 1. 文章主旨（一句话）
 2. 段落结构梳理
 3. 核心词汇与短语（含中文释义，5-8 个）
 4. 长难句提示（指出最值得拆解的 1-2 句）
+5. 题目解题提示${allQuestions.length > 0 ? `（本篇共 ${allQuestions.length} 题，注意题干关键词与原文的对应关系）` : ''}
 用中文，条理清晰。${NO_MARKDOWN_TAIL}`;
 }
 
 function analyzeSentence(ctx) {
+  let clozeContext = '';
+  if (ctx.clozeAnswers) {
+    // clozeAnswers 可能是 { "1": {letter: "B", word: "prone"} } 或旧格式 { "1": "B" }
+    const entries = Object.entries(ctx.clozeAnswers).map(([num, ans]) => {
+      if (typeof ans === 'string') return `第 ${num} 空 → ${ans}`;
+      if (ans && ans.word) return `第 ${num} 空 → "${ans.word}"（答案 ${ans.letter}）`;
+      return `第 ${num} 空 → ${JSON.stringify(ans)}`;
+    }).join('，');
+    clozeContext = `\n【完型填空答案（已从题目选项映射获得，禁止凭猜测）】${entries}`;
+  }
+
   return `你是一名考研英语语法老师。请拆解下面这个长难句。
-【句子】${ctx.sentence}
+【句子】${ctx.sentence}${clozeContext}
 ${ctx.passage ? `【上下文】${ctx.passage}` : ''}
+
+注意：句中形如 "__N__(单词)" 或 "[N=单词(字母)]" 的占位符表示完型填空第 N 空的真实答案（已经从题目选项中映射），请直接使用该单词/短语，禁止猜测或编造其他答案。
 
 请输出结构化 HTML：
 1. <h3>【参考译文】</h3> + <p>译文</p>

@@ -5,6 +5,11 @@ let currentMessages = []; // { id, role, content, imageUrl? }
 let pendingImageUrl = null; // image awaiting send in input area
 let essayPrompts = {}; // 从 config 加载的作文辅助提示词模板
 
+// 翻译引擎记忆
+const STORAGE_KEY_ENGINE = 'lastTranslateEngine';
+function loadLastEngine() { return localStorage.getItem(STORAGE_KEY_ENGINE); }
+function saveLastEngine(engine) { localStorage.setItem(STORAGE_KEY_ENGINE, engine); }
+
 // ── API ───────────────────────────────────────────────────────────────────
 
 const essayApi = {
@@ -60,6 +65,7 @@ async function init() {
   loadTranslateEngines();
   bindSelectionPopup();
   bindWordPopup();
+  loadTopicSelector();
 }
 
 async function loadEssayPrompts() {
@@ -200,6 +206,17 @@ function clearInputArea() {
 // ── Input area events ────────────────────────────────────────────────────
 
 function bindInputArea() {
+  // Clear all sessions
+  document.getElementById('clear-all-sessions')?.addEventListener('click', async () => {
+    if (!confirm('确定清空所有会话？此操作不可撤销。')) return;
+    await api.del('/api/essay/sessions/clear-all');
+    sessions = [];
+    activeSessionId = null;
+    currentMessages = [];
+    renderSessionList();
+    renderMessages();
+  });
+
   // New session
   document.getElementById('new-session').addEventListener('click', async () => {
     await essayApi.createSession();
@@ -504,6 +521,94 @@ function escapeHtml(s) {
   return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
+// 加载作文题目选择器
+async function loadTopicSelector() {
+  const content = document.getElementById('topic-selector-content');
+  const toggle = document.getElementById('toggle-topic-selector');
+  if (!content) return;
+
+  // 作文题目列表（根据uploads文件夹中的文件）
+  const topics = [
+    { year: 1998, label: '1998', img: '/uploads/1998-d.png' },
+    { year: 1999, label: '1999', img: '/uploads/1999-d.png' },
+    { year: 2000, label: '2000', img: '/uploads/2000-d.png' },
+    { year: 2001, label: '2001', img: '/uploads/2001-d.png' },
+    { year: 2002, label: '2002', img: '/uploads/2002-d.png' },
+    { year: 2003, label: '2003', img: '/uploads/2003-d.png' },
+    { year: 2004, label: '2004', img: '/uploads/2004-d.png' },
+    { year: 2005, label: '2005-1', img: '/uploads/2005-d-1.png' },
+    { year: 2005, label: '2005-2', img: '/uploads/2005-d-2.png' },
+    { year: 2006, label: '2006-1', img: '/uploads/2006-d-1.png' },
+    { year: 2006, label: '2006-2', img: '/uploads/2006-d-2.png' },
+    { year: 2007, label: '2007-1', img: '/uploads/2007-d-1.png' },
+    { year: 2007, label: '2007-2', img: '/uploads/2007-d-2.png' },
+    { year: 2008, label: '2008-1', img: '/uploads/2008-d-1.png' },
+    { year: 2008, label: '2008-2', img: '/uploads/2008-d-2.png' },
+    { year: 2009, label: '2009-1', img: '/uploads/2009-d-1.png' },
+    { year: 2009, label: '2009-2', img: '/uploads/2009-d-2.png' },
+    { year: 2010, label: '2010-1', img: '/uploads/2010-D-1.png' },
+    { year: 2010, label: '2010-2', img: '/uploads/2010-D-2.png' },
+    { year: 2011, label: '2011-1', img: '/uploads/2011-D-1.png' },
+    { year: 2011, label: '2011-2', img: '/uploads/2011-D-2.png' },
+    { year: 2012, label: '2012-1', img: '/uploads/2012-D-1.png' },
+    { year: 2012, label: '2012-2', img: '/uploads/2012-D-2.png' },
+    { year: 2013, label: '2013-1', img: '/uploads/2013-D-1.png' },
+    { year: 2013, label: '2013-2', img: '/uploads/2013-D-2.png' },
+    { year: 2014, label: '2014-1', img: '/uploads/2014-D-1.png' },
+    { year: 2014, label: '2014-2', img: '/uploads/2014-D-2.png' },
+    { year: 2015, label: '2015-1', img: '/uploads/2015-D-1.png' },
+    { year: 2015, label: '2015-2', img: '/uploads/2015-D-2.png' },
+    { year: 2016, label: '2016-1', img: '/uploads/2016-D-1.png' },
+    { year: 2016, label: '2016-2', img: '/uploads/2016-D-2.png' },
+    { year: 2017, label: '2017-1', img: '/uploads/2017-D-1.png' },
+    { year: 2017, label: '2017-2', img: '/uploads/2017-D-2.png' },
+    { year: 2018, label: '2018-1', img: '/uploads/2018-D-1.png' },
+    { year: 2018, label: '2018-2', img: '/uploads/2018-D-2.png' },
+    { year: 2019, label: '2019-1', img: '/uploads/2019-D-1.png' },
+    { year: 2019, label: '2019-2', img: '/uploads/2019-D-2.png' },
+    { year: 2020, label: '2020-1', img: '/uploads/2020-D-1.png' },
+    { year: 2020, label: '2020-2', img: '/uploads/2020-D-2.png' },
+    { year: 2021, label: '2021-1', img: '/uploads/2021-D-1.png' },
+    { year: 2021, label: '2021-2', img: '/uploads/2021-D-2.png' },
+    { year: 2022, label: '2022-1', img: '/uploads/2022-D-1.png' },
+    { year: 2022, label: '2022-2', img: '/uploads/2022-D-2.png' },
+    { year: 2023, label: '2023-1', img: '/uploads/2023-D-1.png' },
+    { year: 2023, label: '2023-2', img: '/uploads/2023-D-2.png' },
+    { year: 2024, label: '2024-1', img: '/uploads/2024-D-1.png' },
+    { year: 2025, label: '2025-1', img: '/uploads/2025-D-1.png' },
+    { year: 2025, label: '2025-2', img: '/uploads/2025-D-2.png' },
+    { year: 2026, label: '2026-1', img: '/uploads/2026-D-1.png' },
+    { year: 2026, label: '2026-2', img: '/uploads/2026-D-2.png' },
+  ];
+
+  content.innerHTML = topics.map(t =>
+    `<button class="essay-topic-btn px-2 py-1 rounded border border-slate-200 dark:border-slate-600 text-xs hover:bg-slate-100 dark:hover:bg-slate-700 transition" data-img="${t.img}" title="${t.label}">${t.label}</button>`
+  ).join('');
+
+  // 绑定点击事件：显示图片到消息区并聚焦输入框
+  content.querySelectorAll('.essay-topic-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const imgUrl = btn.dataset.img;
+      const label = btn.textContent;
+      // 创建用户消息显示图片
+      const userMsg = { id: makeId(), role: 'user', content: `【${label}】`, imageUrl: imgUrl };
+      currentMessages.push(userMsg);
+      renderMessages();
+      // 聚焦输入框，等待用户输入并发送
+      document.getElementById('input-editor').focus();
+    });
+  });
+
+  // 收起/展开（带提示）
+  toggle?.addEventListener('click', () => {
+    const hidden = content.classList.toggle('hidden');
+    toggle.textContent = hidden ? '展开 ▼' : '收起 ▲';
+    // 展开/收起提示区域
+    const tipEl = document.getElementById('topic-tip');
+    if (tipEl) tipEl.classList.toggle('hidden', hidden);
+  });
+}
+
 // 加载翻译引擎列表到下拉选择器
 async function loadTranslateEngines() {
   try {
@@ -516,6 +621,11 @@ async function loadTranslateEngines() {
       opt.textContent = e;
       sel.appendChild(opt);
     });
+    // 恢复上次选择的引擎
+    const lastEngine = loadLastEngine();
+    if (lastEngine) sel.value = lastEngine;
+    // 监听选择变化并保存
+    sel.addEventListener('change', () => saveLastEngine(sel.value));
   } catch {
     // 引擎列表加载失败不影响主功能
   }

@@ -1,0 +1,498 @@
+{
+  "year": 2011,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "艾伦的贡献在于，他选取了我们大家都认同的一个假设——即因为我们不是机器人，所以我们能控制自己的思想——并揭示了其错误的本质。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表（SVC）+ 并列不定式",
+        "mainClause": "Allen's contribution was to take an assumption...and reveal its erroneous nature（主句骨干：主语contribution + 系动词was + 表语to take...and (to) reveal...）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句（省略that/which）",
+            "content": "we all share",
+            "function": "修饰assumption，省略了关系代词"
+          },
+          {
+            "type": "同位语从句",
+            "content": "that because we are not robots we therefore control our thoughts",
+            "function": "解释assumption的具体内容"
+          },
+          {
+            "type": "原因状语从句",
+            "content": "because we are not robots",
+            "function": "在同位语从句中说明原因"
+          }
+        ],
+        "modifiers": [
+          "\"to take an assumption...and (to) reveal its erroneous nature\" 两个并列不定式作表语",
+          "\"its erroneous nature\"中its指代assumption",
+          "\"we all share\"省略关系词的定语从句，修饰assumption"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "contribution",
+          "phonetic": "/ˌkɒntrɪˈbjuːʃən/",
+          "meaning": "贡献",
+          "usage": "Allen's contribution指艾伦在思想上的贡献或贡献所在"
+        },
+        {
+          "word": "assumption",
+          "phonetic": "/əˈsʌmpʃən/",
+          "meaning": "假设，假定",
+          "usage": "an assumption we all share即「我们大家都认同的一个假设」"
+        },
+        {
+          "word": "erroneous",
+          "phonetic": "/ɪˈrəʊniəs/",
+          "meaning": "错误的，不正确的",
+          "usage": "erroneous nature意为「错误的本质/性质「，指该假设从根本上就是错的"
+        },
+        {
+          "word": "reveal",
+          "phonetic": "/rɪˈviːl/",
+          "meaning": "揭示，揭露",
+          "usage": "reveal its erroneous nature意为「揭示其错误的本质」"
+        },
+        {
+          "word": "robot",
+          "phonetic": "/ˈrəʊbɒt/",
+          "meaning": "机器人",
+          "usage": "此处比喻人不是像机器人那样被程序控制的，从而引出人能控制自己思想的假设"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "两个并列不定式作表语（to take...and reveal...）",
+          "explanation": "was后面接两个并列的不定式：to take an assumption...和(to) reveal its erroneous nature。第二个不定式省略了to。",
+          "inSentence": "was to take an assumption...and reveal its erroneous nature，艾伦做了两件事：选取假设并揭示其错误"
+        },
+        {
+          "point": "省略关系词的定语从句",
+          "explanation": "an assumption we all share = an assumption (that/which) we all share。关系代词在从句中作宾语时可以省略。",
+          "inSentence": "assumption we all share中省略了that/which，we all share修饰assumption"
+        },
+        {
+          "point": "that同位语从句中包含because...therefore...因果结构",
+          "explanation": "同位语从句中嵌套了because引导的原因状语从句，therefore连接结果。",
+          "inSentence": "that because we are not robots we therefore control our thoughts，因为不是机器人，所以能控制思想"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Allen's contribution was / to take an assumption we all share / that because we are not robots we therefore control our thoughts / and reveal its erroneous nature. 依据：按主句/第一个不定式/同位语从句/第二个不定式切分",
+        "restructuring": "英文长句包含嵌套结构：assumption后有定语从句和同位语从句，然后才接reveal。中文用破折号将assumption的同位语内容括起来，使结构层次清晰。「was to take...and reveal...」译为「在于……选取了……并揭示了……「。",
+        "techniques": [
+          {
+            "name": "破折号分隔",
+            "application": "用破折号将assumption的同位语内容括起来，避免中文句子过长难以理解"
+          },
+          {
+            "name": "增译法",
+            "application": "增加「他「使主语更明确；增加「即「引出同位语内容"
+          },
+          {
+            "name": "语序调整",
+            "application": "将take...and reveal的并列关系译为「选取了……并揭示了……「，用「并「连接两个动作"
+          }
+        ],
+        "pitfalls": [
+          "句子主干被多个从句嵌套打断，容易迷失结构——需先抓住to take...and reveal两个并列不定式",
+          "\"its」指代assumption，不可误指为其他名词",
+          "\"contribution」在此不是「捐款「，而是「贡献/功绩」"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "虽然我们也许能够仅凭显意识来维持控制的幻觉，但在现实中我们却不断面临这样一个问题：「为什么我无法让自己做这件事或实现那个目标？」",
+      "structureAnalysis": {
+        "sentencePattern": "While引导的让步状语从句 + 主句（被动语态SVO）",
+        "mainClause": "we are continually faced with a question（主句骨干：主语we + 谓语are faced with + 宾语a question）",
+        "subordinateClauses": [
+          {
+            "type": "让步状语从句",
+            "content": "while we may be able to sustain the illusion of control through the conscious mind alone",
+            "function": "表示让步，「虽然……」"
+          }
+        ],
+        "modifiers": [
+          "\"through the conscious mind alone\" 介词短语作方式状语，修饰sustain",
+          "\"alone\"强调「仅仅、只「，限定为显意识",
+          "\"in reality\" 介词短语作状语，与while从句形成对比",
+          "\"continually\" 副词修饰are faced with，强调持续不断",
+          "冒号后引号内的问句是a question的具体内容"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "sustain",
+          "phonetic": "/səˈsteɪn/",
+          "meaning": "维持，保持",
+          "usage": "sustain the illusion意为「维持幻觉「，暗示这种控制感是虚幻的"
+        },
+        {
+          "word": "illusion",
+          "phonetic": "/ɪˈluːʒən/",
+          "meaning": "幻觉，错觉",
+          "usage": "the illusion of control意为「控制的幻觉「，即人们自以为能控制思想的错觉"
+        },
+        {
+          "word": "conscious mind",
+          "phonetic": "/ˈkɒnʃəs maɪnd/",
+          "meaning": "显意识，有意识的思维",
+          "usage": "与unconscious mind（潜意识）相对。conscious mind alone指仅靠显意识"
+        },
+        {
+          "word": "in reality",
+          "phonetic": "/ɪn riˈælɪti/",
+          "meaning": "在现实中",
+          "usage": "与illusion形成对比，强调真实情况"
+        },
+        {
+          "word": "be faced with",
+          "phonetic": "/biː feɪst wɪð/",
+          "meaning": "面临，面对",
+          "usage": "be faced with a question意为「面临一个问题」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "While引导的让步状语从句",
+          "explanation": "while表示「虽然、尽管「，与主句的in reality形成对比。从句说能维持幻觉，主句说现实中不断受到质疑。",
+          "inSentence": "while we may be able to sustain the illusion...译为「虽然……也许能维持……」"
+        },
+        {
+          "point": "be faced with（被动语态表示状态）",
+          "explanation": "be faced with虽为被动形式，但已固定化为表示「面临、面对「的状态。continually强调这种面对的持续性。",
+          "inSentence": "we are continually faced with a question意为「我们不断面临一个问题」"
+        },
+        {
+          "point": "through...alone（仅凭……）",
+          "explanation": "alone放在名词后，意为「仅仅、只「，限定前面的名词。through the conscious mind alone = only through the conscious mind。",
+          "inSentence": "through the conscious mind alone译为「仅凭显意识」"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "while we may be able to sustain the illusion of control / through the conscious mind alone, / in reality / we are continually faced with a question: / \"Why cannot I make myself do this or achieve that?\" 依据：按让步从句/方式状语/主句状语/主句主干/引语内容切分",
+        "restructuring": "英文while从句与主句通过in reality形成转折对比。中文用「虽然……但……「的句式对应。through the conscious mind alone译为「仅凭显意识「前置到sustain之前。引号内的问句直接翻译，保留问句形式。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "through the conscious mind alone从句末移至sustain之前，译为「仅凭显意识来维持」"
+          },
+          {
+            "name": "对比显化",
+            "application": "用「虽然……但……「显化while与in reality的转折对比关系"
+          },
+          {
+            "name": "直译保留形式",
+            "application": "引号内的问句直接翻译，保留其疑问形式和第一人称视角"
+          }
+        ],
+        "pitfalls": [
+          "\"while」在此表示让步「虽然「，非时间「当……时」",
+          "\"conscious mind」需准确译为「显意识「或「有意识的思维「，与「潜意识「区分",
+          "\"alone」的位置和功能（修饰conscious mind而非整个短语）需正确理解"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "这似乎是为漠视需要帮助的人进行辩护，为剥削行为进行开脱，为上层人士的优越和底层人士的卑微寻找借口。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表（SVC），含并列的表语",
+        "mainClause": "This seems a justification...and a rationalization...（主句骨干：主语This + 系动词seems + 表语a justification and a rationalization）",
+        "subordinateClauses": [],
+        "modifiers": [
+          "\"for neglect of those in need\" 介词短语作justification的后置定语",
+          "\"of exploitation\" 介词短语作rationalization的后置定语",
+          "\"of the superiority of those at the top\" 介词短语，与exploitation并列或进一步说明rationalization的内容",
+          "\"and the inferiority of those at the bottom\" 与the superiority并列",
+          "\"those in need\" = people who are in need，需要帮助的人",
+          "\"those at the top/bottom\" = 处于上层/底层的人"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "justification",
+          "phonetic": "/ˌdʒʌstɪfɪˈkeɪʃən/",
+          "meaning": "正当理由，辩护",
+          "usage": "a justification for neglect即「为漠视……的正当理由/辩护」"
+        },
+        {
+          "word": "rationalization",
+          "phonetic": "/ˌræʃənəlaɪˈzeɪʃən/",
+          "meaning": "合理化，找借口",
+          "usage": "a rationalization of exploitation即「为剥削行为的合理化/开脱「。含贬义，指为不合理的行为找借口"
+        },
+        {
+          "word": "neglect",
+          "phonetic": "/nɪˈɡlekt/",
+          "meaning": "忽视，漠视",
+          "usage": "neglect of those in need意为「对需要帮助的人的漠视」"
+        },
+        {
+          "word": "exploitation",
+          "phonetic": "/ˌeksplɔɪˈteɪʃən/",
+          "meaning": "剥削",
+          "usage": "指利用他人谋取私利的行为。rationalization of exploitation意为「为剥削开脱」"
+        },
+        {
+          "word": "superiority / inferiority",
+          "phonetic": "/ˌsuːpɪəriˈɒrɪti / ˌɪnfɪəriˈɒrɪti/",
+          "meaning": "优越/卑微，优势/劣势",
+          "usage": "两个反义词形成对比：上层人的优越感与底层人的卑微地位"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "并列的表语结构（a justification...and a rationalization...）",
+          "explanation": "seems后接两个并列的表语名词，分别由不同的介词短语修饰。两个of短语层层展开，结构较为复杂。",
+          "inSentence": "This seems a justification for...and a rationalization of...of...，This是Allen观点被误读后的结果"
+        },
+        {
+          "point": "those + 后置修饰 = 名词短语",
+          "explanation": "those in need = people who are in need；those at the top/bottom = people who are at the top/bottom。those替代people。",
+          "inSentence": "those in need（需要帮助的人）、those at the top（上层人士）、those at the bottom（底层人士）"
+        },
+        {
+          "point": "of短语的层层修饰",
+          "explanation": "a rationalization of exploitation, of the superiority...and the inferiority...中，后面的of短语可以理解为与exploitation并列的rationalization的修饰成分，也可理解为exploitation的具体表现。",
+          "inSentence": "rationalization后接多个of短语，从不同角度说明被合理化的对象"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "This seems a justification / for neglect of those in need, / and a rationalization of exploitation, / of the superiority of those at the top / and the inferiority of those at the bottom. 依据：按主句表语1/修饰短语/表语2/修饰短语1/修饰短语2切分",
+        "restructuring": "英文This seems后接两个并列名词及其多个of/for修饰短语。中文拆为三个「为……「的排比结构：「为漠视……辩护「、「为剥削……开脱「、「为……寻找借口「，使层次分明、节奏整齐。This需结合上文理解为Allen观点的误读。",
+        "techniques": [
+          {
+            "name": "排比结构",
+            "application": "将justification和rationalization及其修饰语转化为三个「为……「的排比句，增强节奏感"
+          },
+          {
+            "name": "词义区分",
+            "application": "justification译为「辩护「，rationalization译为「开脱「，区分两个近义词的微妙差异"
+          },
+          {
+            "name": "those短语具体化",
+            "application": "those in need译为「需要帮助的人「，those at the top译为「上层人士「，those at the bottom译为「底层人士」"
+          }
+        ],
+        "pitfalls": [
+          "\"justification」和「rationalization」需区分翻译，前者偏「辩护/正当理由「，后者偏「合理化/找借口」",
+          "of短语的层次关系容易混淆，需仔细分辨修饰对象",
+          "\"This」指代上文Allen的观点被表面解读后的印象，需结合语境理解"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "环境似乎是为了激发出我们最好的一面而设计的，而如果我们觉得自己受到了「不公待遇「，那么我们就不会开始有意识地努力摆脱现状。",
+      "structureAnalysis": {
+        "sentencePattern": "并列句：主系表（SVC）+ and + 条件句+主句",
+        "mainClause": "circumstances seem to be designed...（第一分句）+ we are unlikely to begin...（第二分句主句）",
+        "subordinateClauses": [
+          {
+            "type": "条件状语从句",
+            "content": "if we feel that we have been \"wronged\"",
+            "function": "在第二分句中设定条件"
+          },
+          {
+            "type": "宾语从句",
+            "content": "that we have been \"wronged\"",
+            "function": "作feel的宾语，说明感觉的内容"
+          }
+        ],
+        "modifiers": [
+          "\"to bring out the best in us\" 不定式短语作目的状语",
+          "\"to be designed\" 不定式被动形式，暗示有某种设计者（命运/自然等）",
+          "\"a conscious effort\" 形容词conscious修饰effort，指「有意识的努力」",
+          "\"to escape from our situation\" 不定式短语作effort的后置定语",
+          "\"then\" 与if呼应，引出条件句的结果"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "bring out",
+          "phonetic": "/brɪŋ aʊt/",
+          "meaning": "激发，使显现",
+          "usage": "bring out the best in us意为「激发出我们最好的一面」"
+        },
+        {
+          "word": "designed",
+          "phonetic": "/dɪˈzaɪnd/",
+          "meaning": "被设计的，被安排的",
+          "usage": "be designed to do意为「被设计来做……「，暗示环境的安排有其目的"
+        },
+        {
+          "word": "wronged",
+          "phonetic": "/rɒŋd/",
+          "meaning": "受到不公对待的，受委屈的",
+          "usage": "be wronged意为「受到不公正对待「。引号表示这是当事人的主观感受"
+        },
+        {
+          "word": "conscious effort",
+          "phonetic": "/ˈkɒnʃəs ˈefət/",
+          "meaning": "有意识的努力",
+          "usage": "conscious修饰effort，强调主动的、自觉的努力"
+        },
+        {
+          "word": "unlikely",
+          "phonetic": "/ʌnˈlaɪkli/",
+          "meaning": "不太可能的",
+          "usage": "be unlikely to do意为「不太可能做某事」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "seem to be designed to do（似乎被设计来做……）",
+          "explanation": "seem后接不定式，表示「似乎/好像「。to be designed为被动不定式，to bring out为目的状语。",
+          "inSentence": "circumstances seem to be designed to bring out the best in us，环境似乎被安排来激发我们最好的一面"
+        },
+        {
+          "point": "if...then...条件句",
+          "explanation": "if引导条件从句，then引出结果。then在口语和书面语中可省略，但此处保留以增强逻辑性。",
+          "inSentence": "if we feel...then we are unlikely to...，感到被亏待就不会努力改变"
+        },
+        {
+          "point": "have been wronged（现在完成时被动语态）",
+          "explanation": "现在完成时被动语态，表示过去的遭遇对现在的影响。",
+          "inSentence": "we have been \"wronged\"表示「我们受到了不公正对待「（且这种感受持续影响现在）"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "circumstances seem to be designed / to bring out the best in us, / and if we feel that we have been \"wronged\" / then we are unlikely to begin / a conscious effort to escape from our situation. 依据：按第一分句/目的状语/条件从句/结果主句/定语切分",
+        "restructuring": "英文and连接两个分句。中文用「而「衔接，保留对比意味。seem to be designed to bring out译为「似乎是为了……而设计的「，将被动转为主动语序。if...then...译为「如果……那么……「。wronged加引号保留，表明是主观感受。",
+        "techniques": [
+          {
+            "name": "被动转主动",
+            "application": "be designed to bring out译为「是为了……而设计的「，更符合中文表达"
+          },
+          {
+            "name": "保留引号",
+            "application": "\"wronged」保留引号，译为「不公待遇「，暗示这是当事人的主观判断而非客观事实"
+          },
+          {
+            "name": "意译法",
+            "application": "bring out the best in us译为「激发出我们最好的一面「，自然流畅"
+          }
+        ],
+        "pitfalls": [
+          "\"wronged」的引号不可省略，它暗示这是一种主观的、可能错误的感受",
+          "\"designed」的被动含义需体现——环境「被「某种力量设计",
+          "\"conscious effort」不可译为「良心的努力「，conscious意为「有意识的/自觉的」"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "积极的一面在于，知道一切取决于我们自己，就蕴含着种种可能性；过去我们是种种局限的专家，而现在我们变成了掌控可能性的大师。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表（SVC）+ 分号连接的并列句（含where对比从句）",
+        "mainClause": "The upside is the possibilities...（第一分句）+ we become authorities of what is possible（第二分句主句）",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "that everything is up to us",
+            "function": "作knowing的宾语，说明知道的内容"
+          },
+          {
+            "type": "地点/对比状语从句",
+            "content": "where before we were experts in the array of limitations",
+            "function": "where引出对比，与now形成时间对比"
+          },
+          {
+            "type": "宾语从句",
+            "content": "what is possible",
+            "function": "作of的宾语，说明authorities的范围"
+          }
+        ],
+        "modifiers": [
+          "\"contained in knowing that everything is up to us\" 过去分词短语作possibilities的后置定语",
+          "\"in the array of limitations\" 介词短语作experts的后置定语",
+          "\"before\"与\"now\"形成时间对比",
+          "\"the array of\"意为「一系列、种种」"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "upside",
+          "phonetic": "/ˈʌpsaɪd/",
+          "meaning": "积极的一面，好处",
+          "usage": "与downside相对。the upside is...意为「积极的一面在于……」"
+        },
+        {
+          "word": "contained in",
+          "phonetic": "/kənˈteɪnd ɪn/",
+          "meaning": "蕴含在……中",
+          "usage": "possibilities contained in knowing...意为「蕴含在认知中的可能性」"
+        },
+        {
+          "word": "up to us",
+          "phonetic": "/ʌp tuː ʌs/",
+          "meaning": "取决于我们",
+          "usage": "be up to sb.意为「取决于某人/由某人决定」"
+        },
+        {
+          "word": "array",
+          "phonetic": "/əˈreɪ/",
+          "meaning": "一系列，大量",
+          "usage": "the array of limitations意为「种种/一系列局限」"
+        },
+        {
+          "word": "authorities",
+          "phonetic": "/ɔːˈθɒrɪtiz/",
+          "meaning": "权威，大师",
+          "usage": "authorities of what is possible意为「可能性的权威/大师「，与experts形成对比"
+        },
+        {
+          "word": "experts",
+          "phonetic": "/ˈekspɜːts/",
+          "meaning": "专家，行家",
+          "usage": "experts in the array of limitations带有讽刺意味——对局限了如指掌却不去突破"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "过去分词短语作后置定语",
+          "explanation": "contained in knowing that...修饰possibilities，相当于which are contained in knowing that...。",
+          "inSentence": "the possibilities contained in knowing that everything is up to us，可能性蕴含在「一切取决于我们「的认知中"
+        },
+        {
+          "point": "where引导的对比从句",
+          "explanation": "where在此不表地点，而引出一种对比情况，与now形成before...now...的对比结构。",
+          "inSentence": "where before we were experts...now we become authorities...，before与now对比过去的消极和现在的积极"
+        },
+        {
+          "point": "what引导的名词性从句",
+          "explanation": "what is possible是名词性从句，作of的宾语，意为「一切可能的（事物）「。",
+          "inSentence": "authorities of what is possible意为「掌控可能性的权威」"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The upside is the possibilities / contained in knowing that everything is up to us; / where before we were experts in the array of limitations, / now we become authorities of what is possible. 依据：按主句表语/定语/对比从句/主句切分",
+        "restructuring": "英文分号前后两部分。前半句：The upside is the possibilities contained in knowing...转化为「积极的一面在于，知道……就蕴含着种种可能性「。后半句：where before...now...译为「过去……而现在……「的对比结构。experts和authorities的对比需体现——「局限的专家「vs」可能性的大师「。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将contained in knowing...定语转化为「知道……就蕴含着……「的动词短语，使中文更流畅"
+          },
+          {
+            "name": "对比结构",
+            "application": "where before...now...译为「过去……而现在……「，突出转变和对比"
+          },
+          {
+            "name": "意译法",
+            "application": "experts in the array of limitations译为「种种局限的专家「；authorities of what is possible译为「掌控可能性的大师「，体现从消极到积极的转变"
+          }
+        ],
+        "pitfalls": [
+          "\"where」在此表示对比而非地点，不可译为「在……的地方」",
+          "\"contained in」需准确理解为「蕴含在……中「，而非「包含在……中」",
+          "\"experts」和「authorities」的对比含义（贬义的「局限专家「vs褒义的「可能性大师「）需体现"
+        ]
+      }
+    }
+  ]
+}

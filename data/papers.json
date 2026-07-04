@@ -15959,6 +15959,612 @@
           "prompt": "Write an essay of 160-200 words based on the following drawing. In your essay you should describe the drawing briefly, explain its intended meaning, and give your comments.\n[table: 2014-2023年全国居民平均每百户年末主要耐用消费品拥有量（空调、洗衣机、电冰箱）]\n近年来全国居民平均每百户年末主要耐用消费品拥有量"
         }
       ]
+    },
+    {
+      "id": "2026-1",
+      "year": 2026,
+      "examType": "english1",
+      "title": "2026年考研英语一",
+      "sourceUrl": "https://pastpapers.cn/paper/2026-1",
+      "pdfUrl": null,
+      "sections": [
+        {
+          "kind": "cloze",
+          "title": "完形填空",
+          "passage": "While AI has significantly expanded our aesthetic horizons — from personalised beauty recommendations to algorithmically generated art — it simultaneously carries the potential to __1__ our perception of beauty. On the one hand, AI-powered tools __2__ individuals to experiment with appearances in ways previously unimaginable. Virtual try-on applications, for instance, allow users to __3__ different looks without any physical commitment, fostering creativity and self-expression. Moreover, AI can identify unique aesthetic __4__ that resonate deeply with individual preferences, creating experiences that are both personalised and visually __5__.\nOn the other hand, the __6__ of AI in shaping beauty ideals raises significant ethical concerns. When algorithms are trained on datasets that __7__ a narrow range of facial features and skin tones, they risk reinforcing __8__ standards of attractiveness. This technological mediation of beauty can lead to a __9__ self-image, particularly among younger demographics who are most __10__ to digital content. The pressure to conform to AI-generated ideals may __11__ anxiety, body dissatisfaction, and a sense of __12__ from one's natural appearance.\nFurthermore, the commercialisation of AI beauty tools often prioritises profit over __13__. Companies may exploit insecurities to drive engagement and sales, __14__ the very issues they claim to address. As these technologies become increasingly __15__ in daily life, it becomes essential to develop frameworks that ensure their responsible use. Balancing innovation with ethical __16__ requires collaboration among technologists, psychologists, and policymakers. Ultimately, while AI holds the promise to __17__ our understanding of beauty in remarkable ways, it must not __18__ the authentic human experience of self-acceptance and genuine aesthetic __19__. The challenge lies in __20__ AI as a tool for empowerment rather than a source of unrealistic expectations.",
+          "questions": [
+            {
+              "num": 1,
+              "stem": "",
+              "options": [
+                "Still",
+                "Therefore",
+                "Afterward",
+                "Instead"
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 2,
+              "stem": "",
+              "options": [
+                "persuade",
+                "restrict",
+                "forbid",
+                "enable"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 3,
+              "stem": "",
+              "options": [
+                "apply",
+                "explore",
+                "design",
+                "remove"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 4,
+              "stem": "",
+              "options": [
+                "products",
+                "standards",
+                "combinations",
+                "measurements"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 5,
+              "stem": "",
+              "options": [
+                "stimulating",
+                "appealing",
+                "demanding",
+                "confusing"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 6,
+              "stem": "",
+              "options": [
+                "development",
+                "application",
+                "influence",
+                "absence"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 7,
+              "stem": "",
+              "options": [
+                "reflect",
+                "exclude",
+                "create",
+                "ignore"
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 8,
+              "stem": "",
+              "options": [
+                "universal",
+                "objective",
+                "flexible",
+                "unrealistic"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 9,
+              "stem": "",
+              "options": [
+                "distorted",
+                "balanced",
+                "enhanced",
+                "authentic"
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 10,
+              "stem": "",
+              "options": [
+                "resistant",
+                "accustomed",
+                "indifferent",
+                "vulnerable"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 11,
+              "stem": "",
+              "options": [
+                "relieve",
+                "mask",
+                "express",
+                "trigger"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 12,
+              "stem": "",
+              "options": [
+                "relief",
+                "escape",
+                "disconnection",
+                "protection"
+              ],
+              "answer": "D"
+            },
+            {
+              "num": 13,
+              "stem": "",
+              "options": [
+                "efficiency",
+                "innovation",
+                "well-being",
+                "competition"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 14,
+              "stem": "",
+              "options": [
+                "amplifying",
+                "resolving",
+                "identifying",
+                "overlooking"
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 15,
+              "stem": "",
+              "options": [
+                "specialized",
+                "embedded",
+                "isolated",
+                "restricted"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 16,
+              "stem": "",
+              "options": [
+                "standards",
+                "profits",
+                "concerns",
+                "practices"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 17,
+              "stem": "",
+              "options": [
+                "challenge",
+                "limit",
+                "enrich",
+                "simplify"
+              ],
+              "answer": "C"
+            },
+            {
+              "num": 18,
+              "stem": "",
+              "options": [
+                "complement",
+                "replace",
+                "improve",
+                "reflect"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 19,
+              "stem": "",
+              "options": [
+                "production",
+                "appreciation",
+                "evaluation",
+                "transformation"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 20,
+              "stem": "",
+              "options": [
+                "harnessing",
+                "controlling",
+                "monitoring",
+                "limiting"
+              ],
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "kind": "reading",
+          "title": "阅读理解 Part A",
+          "subtexts": [
+            {
+              "title": "Text 1",
+              "passage": "Donkeys have been humanity's reliable companions for millennia, carrying loads across harsh terrains and serving as indispensable working animals in many parts of the world. Yet their origins have long puzzled researchers. While horses were known to have been domesticated in multiple events across Eurasia, the story of donkey domestication remained remarkably unclear — until now. A groundbreaking study published in Science has finally shed light on this mystery, tracing all modern donkeys back to a single domestication event in East Africa roughly 7,000 years ago.\n\"DNA is a kind of biological testimony to the past,\" said Samantha Brooks, a co-author of the study at the University of Florida. While written accounts from ancient travellers and traders offer glimpses of how donkeys were used, they cannot reveal where or when domestication first occurred. Only through genetic analysis could the team reconstruct the deep history of these animals, uncovering a far more precise origin story than historical records alone could provide.\nThe researchers analysed the genomes of 207 modern donkeys from 31 countries, alongside DNA from 15 wild equid species and 31 ancient donkey remains. By comparing genetic variations across these samples, they reconstructed the donkey family tree and identified a single point of divergence — the moment when wild African asses were first tamed. From East Africa, donkeys spread into northeast Africa, the Arabian Peninsula, and eventually across Europe and Asia, reaching new continents roughly 2,500 years after their initial domestication.\nFreda Kreier, writing in Science News, noted that the timing of domestication may have been linked to environmental changes in the Sahara region. Ludovic Orlando of Paul Sabatier University in France suggested that as the Sahara became increasingly arid, pastoralist communities may have sought more resilient animals for transport and trade. Donkeys, with their remarkable ability to endure heat and survive on sparse vegetation, would have been ideal candidates for this role.\nThe study also highlighted significant gaps in current knowledge. No donkey genomes from south of the equator have been published, leaving the history of donkeys in sub-Saharan Africa largely unexplored. The researchers emphasised that further archaeological and genetic work is needed to fill these gaps, particularly in regions where donkeys continue to play a vital role in daily life. Understanding the genetic diversity of donkeys could inform modern breeding programmes and help these animals adapt to the challenges posed by climate change.",
+              "questions": [
+                {
+                  "num": 21,
+                  "stem": "What can be learned about donkeys from Paragraph 1?",
+                  "options": [
+                    "They were a mystery to human ancestors.",
+                    "They were domesticated in a single event.",
+                    "They were tamed earlier than horses.",
+                    "They were vividly portrayed by ancient travellers."
+                  ],
+                  "answer": "C"
+                },
+                {
+                  "num": 22,
+                  "stem": "What is the message conveyed in Brooks' statement?",
+                  "options": [
+                    "Early habitats are easily traceable.",
+                    "DNA sequences are easy to read.",
+                    "Written accounts have limited value for research.",
+                    "Genetic analysis provides insights into the past."
+                  ],
+                  "answer": "D"
+                },
+                {
+                  "num": 23,
+                  "stem": "In their study, the researchers investigated how donkeys ____.",
+                  "options": [
+                    "spread across continents over time",
+                    "survived alongside pastoralist herders",
+                    "developed unique behavioral traits",
+                    "adapted to extreme environments"
+                  ],
+                  "answer": "A"
+                },
+                {
+                  "num": 24,
+                  "stem": "As to why the original domestication of donkeys happened, Orlando ____.",
+                  "options": [
+                    "challenged conventional ideas",
+                    "offered a possible explanation",
+                    "called for more Sahara evidence",
+                    "held a different view from Kreier"
+                  ],
+                  "answer": "B"
+                },
+                {
+                  "num": 25,
+                  "stem": "What do the authors think their research could help with?",
+                  "options": [
+                    "Protecting wildlife species.",
+                    "Improving donkey management.",
+                    "Recovering early donkey types.",
+                    "Raising climate change awareness."
+                  ],
+                  "answer": "B"
+                }
+              ]
+            },
+            {
+              "title": "Text 2",
+              "passage": "Southern California has long been synonymous with the entertainment industry, but in recent years, Hollywood has struggled to maintain its dominance as film and television production increasingly migrates to other regions. While the glamour of Los Angeles persists, the economic realities of filmmaking have shifted dramatically, leaving local workers and institutions grappling with an uncertain future.\nThe Art Directors Guild, one of Hollywood's most influential labour organisations, recently suspended a prestigious training programme, citing widespread unemployment among its members. The statement accompanying the decision painted a sobering picture of an industry in decline, where skilled professionals find themselves unable to secure steady work despite their expertise and dedication.\nThis trend is hardly new. Since the 1950s, production has been gradually decentralising, but the current wave of departures is particularly acute. States across the country have aggressively courted filmmakers with generous tax incentives, and none has been more successful than Georgia. The state now offers up to 30 percent in transferable tax credits, with an additional 10 percent base credit increase for productions that include a Georgia promotional logo. These incentives have transformed Atlanta into a thriving production hub, drawing projects that might otherwise have been filmed in California.\nThe rise of streaming platforms initially seemed to promise a new golden age for television, with companies like Netflix, Amazon, and Apple pouring billions into original content. The era of Peak TV saw an unprecedented number of scripted series produced each year, reaching 481 in 2023. However, as streaming services shifted their focus from subscriber growth to profitability, the number of new shows has begun to decline sharply, with industry analysts projecting a drop to the low 300s in the coming years.\nIf Southern California fails to maintain competitive production levels, the region risks losing not just jobs but an entire ecosystem of creative talent. Writers, directors, designers, and technicians may increasingly relocate to where the work is, further eroding the state's position as the entertainment capital of the world. The California Film Commission and Film LA have called for enhanced incentives and greater coordination among government agencies to stem the tide.",
+              "questions": [
+                {
+                  "num": 26,
+                  "stem": "The Art Directors Guild's statement reveals ____.",
+                  "options": [
+                    "people's reduced interest in film",
+                    "film workers' nostalgia for the past",
+                    "the appeal of Southern California",
+                    "the gloomy situation of Hollywood"
+                  ],
+                  "answer": "D"
+                },
+                {
+                  "num": 27,
+                  "stem": "The example of Georgia is used to illustrate the efforts to ____.",
+                  "options": [
+                    "lure production with tax incentives",
+                    "drive improvements in film facilities",
+                    "stimulate competition among states",
+                    "collect funds for film and TV making"
+                  ],
+                  "answer": "A"
+                },
+                {
+                  "num": 28,
+                  "stem": "Peak TV passed its peak as ____.",
+                  "options": [
+                    "streamers lost their technical advantages",
+                    "streamers changed their strategic priorities",
+                    "subscribers grew wary of large platforms",
+                    "subscribers were unhappy with new shows"
+                  ],
+                  "answer": "B"
+                },
+                {
+                  "num": 29,
+                  "stem": "According to Paragraph 6, California's entertainment industry might face ____.",
+                  "options": [
+                    "a decline in product quality",
+                    "a demand for foreign talent",
+                    "a brain drain to other places",
+                    "a dramatic rise in labor costs"
+                  ],
+                  "answer": "C"
+                },
+                {
+                  "num": 30,
+                  "stem": "The author concludes the text by emphasizing that California should strive to ____.",
+                  "options": [
+                    "maintain its position in the industry",
+                    "attract more investment than it had",
+                    "pursue a higher standard of production",
+                    "strengthen coordination with other states"
+                  ],
+                  "answer": "A"
+                }
+              ]
+            },
+            {
+              "title": "Text 3",
+              "passage": "When wireless technology first emerged in the early twentieth century, it was hailed as a revolutionary force that would transform how people accessed information and entertainment. Sir John Reith, the first Director-General of the BBC, envisioned radio as a means to bring culture and education to every household, democratising knowledge in ways that had never before been possible. Yet even as radio connected millions, it also began to reshape the social fabric in unexpected ways.\nAn exhibition at the Bodleian Library in Oxford explored the profound cultural impact of broadcasting, tracing its evolution from a novelty to an essential part of daily life. The exhibition revealed how radio not only transmitted music and news but also fundamentally altered people's relationship with the world around them, creating new forms of shared experience while simultaneously changing the nature of private contemplation.\nIn the early days of wireless, listening was often a communal activity. Families would gather around a single receiver, sharing the experience of a broadcast together. Beatty Rubens, a social observer of the era, noted how this practice created bonds between listeners but also observed that something was lost in the transition from live performance to mediated consumption. Winifred Gill, writing about her own experience, reflected on how the intimacy of live music was replaced by the convenience — and isolation — of listening alone.\nResearch into contemporary listening habits reveals a complex picture. While traditional radio audiences have declined in some demographics, podcast listenership has surged, suggesting that the appetite for audio content remains strong. Studies show that younger audiences are particularly drawn to on-demand formats that allow them to curate their own listening experiences, selecting precisely what they want to hear and when. This shift from scheduled broadcasting to personalised playlists raises questions about serendipity and the value of encountering content one might not have actively sought out.\nThe tension between communal and individual listening is not new. As early as 1939, a woman was recorded lamenting that after getting a wireless set, she had lost the \"neighbourly habit of talking on the brush handle\" — the informal chats she used to have with her neighbour while doing household chores. The wireless had drawn her indoors, replacing conversation with broadcasting.\nToday, as smartphones and streaming services offer ever more personalised audio experiences, one might wonder whether the tradition of shared listening — whether around a family radio or in a concert hall — is becoming an endangered practice. The technology that once connected communities may now be contributing to their fragmentation, as each listener retreats into a private sonic world.",
+              "questions": [
+                {
+                  "num": 31,
+                  "stem": "What can be learned about wireless technology from Reith?",
+                  "options": [
+                    "It promoted accessibility to culture.",
+                    "It damaged interpersonal relations.",
+                    "It demonstrated human ingenuity.",
+                    "It caused cultural isolation."
+                  ],
+                  "answer": "A"
+                },
+                {
+                  "num": 32,
+                  "stem": "What was the theme of the exhibition at the Bodleian in Oxford?",
+                  "options": [
+                    "Radio's impact on culture and society.",
+                    "The role of radio in music education.",
+                    "The process of broadcasting innovation.",
+                    "Pioneers in the field of broadcasting."
+                  ],
+                  "answer": "A"
+                },
+                {
+                  "num": 33,
+                  "stem": "It is indicated in Paragraph 4 that ____.",
+                  "options": [
+                    "research on listening habits is inadequate",
+                    "radio retains its charm in the digital age",
+                    "listeners gain more from on-demand formats",
+                    "broadcasting content has remained consistent"
+                  ],
+                  "answer": "C"
+                },
+                {
+                  "num": 34,
+                  "stem": "The expression \"talking on the brush handle\" refers to ____.",
+                  "options": [
+                    "making noise while working",
+                    "casual chat with neighbours",
+                    "starting a quarrel",
+                    "humming a tune"
+                  ],
+                  "answer": "B"
+                },
+                {
+                  "num": 35,
+                  "stem": "What does the author intend to express in the last paragraph?",
+                  "options": [
+                    "Technology should serve a clear purpose.",
+                    "Actions are needed to revive shared listening.",
+                    "Adolescents should limit social media use.",
+                    "Innovations deserve a cautious attitude."
+                  ],
+                  "answer": "D"
+                }
+              ]
+            },
+            {
+              "title": "Text 4",
+              "passage": "In the early 1980s, Tom Swetnam was a young researcher studying tree rings in the forests of the American Southwest when he stumbled upon something unexpected. The ancient trees he was examining bore scars from hundreds of past fires — evidence that the landscape had burned frequently and regularly for centuries. Yet the forests around him showed no sign of recent fire. This revelation challenged the prevailing assumption that wildfires were purely destructive events to be suppressed at all costs, and it would go on to reshape our understanding of forest ecology.\nSubsequent research confirmed that low-severity fires played a crucial ecological role in many North American forest ecosystems. By consuming accumulated dead wood and undergrowth, these fires reduced the fuel loads that could otherwise feed catastrophic blazes. They also thinned out dense stands of young trees, allowing sunlight to reach the forest floor and promoting biodiversity. The fires helped control the spread of insect-borne diseases and created a more open, park-like landscape that supported a wider range of plant and animal species.\nSwetnam and his colleagues went on to build an extensive database of fire history across the western United States, known as the North American tree-ring fire-scar network (NAFSN). This remarkable resource now contains records from hundreds of sites, some stretching back more than a thousand years. A landmark study published in 2022 analysed data from the network and found that over the past several decades, fire-suppressed forests had experienced less than 25 percent of the fire frequency that would have occurred naturally. The consequences were profound: without regular burning, fuel had accumulated to dangerous levels, setting the stage for the increasingly severe wildfires that now plague the region.\nKelly Martin, a fire ecologist with the National Park Service, has argued that decades of aggressive fire suppression, combined with the accelerating effects of climate change, have created conditions in which even the most well-resourced firefighting efforts may prove inadequate. The very strategies that once protected communities and forests are now being overwhelmed by fires of unprecedented intensity and scale.\nIn Yosemite National Park, park managers have embraced prescribed burns as a key management tool. By deliberately setting controlled fires under carefully monitored conditions, they aim to reduce fuel build-up and restore the natural fire regime that sustained these forests for millennia. The programme has shown promising results, with treated areas demonstrating greater resilience when unplanned wildfires do occur.\nSusan Prichard, a forest ecologist at the University of Washington, has warned that climate change is making the challenge even more difficult. Rising temperatures and prolonged droughts are creating conditions in which wildfires burn hotter, spread faster, and are harder to contain. She argues that without a significant expansion of prescribed burning and other proactive management strategies, the forests of the future may look fundamentally different from those we know today.",
+              "questions": [
+                {
+                  "num": 36,
+                  "stem": "What was Swetnam surprised by according to Paragraph 1?",
+                  "options": [
+                    "The scarcity of tree-ring research.",
+                    "Ancient European firefighting methods.",
+                    "1970s forest management policies.",
+                    "The prevalence of precolonial wildfires."
+                  ],
+                  "answer": "D"
+                },
+                {
+                  "num": 37,
+                  "stem": "What does Paragraph 2 mainly focus on?",
+                  "options": [
+                    "The causes of past forest burns.",
+                    "The treatment of diseased trees.",
+                    "The benefits of low-severity fires.",
+                    "The importance of forest ecosystems."
+                  ],
+                  "answer": "C"
+                },
+                {
+                  "num": 38,
+                  "stem": "What did the study find about wildfires over the past few decades?",
+                  "options": [
+                    "Their intensity has fluctuated greatly.",
+                    "Their frequency has decreased significantly.",
+                    "Their threat has been underestimated.",
+                    "Their records have been misinterpreted."
+                  ],
+                  "answer": "B"
+                },
+                {
+                  "num": 39,
+                  "stem": "What can be inferred about modern firefighting?",
+                  "options": [
+                    "It needs better workforce training.",
+                    "Its effectiveness is publicly questioned.",
+                    "Traditional tactics may be rendered useless.",
+                    "It makes severe fires harder to extinguish."
+                  ],
+                  "answer": "D"
+                },
+                {
+                  "num": 40,
+                  "stem": "What would both Martin and Prichard agree on?",
+                  "options": [
+                    "Predicting large wildfires is feasible.",
+                    "Assessing planned burns is urgent.",
+                    "Prescribed burns are necessary.",
+                    "Doubling fire detection efforts is rewarding."
+                  ],
+                  "answer": "C"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "newtype",
+          "title": "新题型",
+          "passage": "[A] And just read a single poem. In his Oxford lectures, Seamus Heaney described how a poem draws a picture of reality while simultaneously setting up a contradiction with the reader's own experience. The negotiation between what the text presents and what the reader brings to it is central to the meaning of poetry. Forget self-help books; reading is self-help in action.\n[B] But for the most part, this isn't what the business community does. Many business professionals rarely read newspapers or magazines in depth, let alone books. They get their information from peers and industry events, or perhaps pick up a business book before a long flight. Some of these books are 'business car crash' stories — tales of corporate failure like Theranos, Purdue, or WeWork — but the broader intellectual landscape offers far more. A vast ocean awaits, bountiful with simmering ideas, mental adventure, and imaginative refreshment.\n[C] Neuroscientists have been at pains to demonstrate that the pleasure a book provides isn't indulgence; it's good for you. Reading keeps you better informed, improves concentration, and enhances social understanding — qualities that are useful as we struggle to understand friends, neighbours, customers, and colleagues in an increasingly complex world.\n[D] Reading is cheap, easy, and fun. It liberates the imagination in ways that no other activity can match. All work and no play, as the saying goes, makes Jack — or Jill — dull.\n[E] We live in a golden age of science writing. Never before has it been so accessible and exciting. Physicist Carlo Rovelli and others have shown that scientific discovery, when communicated well, can captivate readers with its unpredictability and wonder, opening windows onto truths about the universe that are stranger and more beautiful than fiction.\n[F] So stay in more, sit down — and read a book. Instead of rushing to yet another networking event or conference, consider that the most valuable ideas might come not from the person sitting next to you, but from a writer you've never met, speaking across time and space.\n[G] Reading makes you more helpful to others, less prone to prejudice, and more capable of understanding perspectives different from your own. Studies have even linked regular reading — particularly of physical books rather than digital texts — with increased longevity. The benefits are real and measurable.\n[H] Any fiction. Free from the tyranny of algorithms, surrender to the narrative voice of another human being. Modern — Sebastian Barry, Olga Tokarczuk. Classic — Virginia Woolf, James Baldwin. Genre — Stephen King, Margaret Atwood, Georges Simenon. Fiction invites you to loiter unseen in the lives of others.",
+          "questions": [
+            {
+              "num": 41,
+              "stem": "For Questions 41-45, choose the most suitable paragraphs from the list A-H and fill them into the numbered boxes to form a coherent text. Paragraphs F, H and C have been correctly placed.",
+              "options": [
+                "[A]",
+                "[B]",
+                "[C]",
+                "[D]",
+                "[E]",
+                "[F]",
+                "[G]",
+                "[H]"
+              ],
+              "answer": "B"
+            },
+            {
+              "num": 42,
+              "stem": "",
+              "options": [
+                "[A]",
+                "[B]",
+                "[C]",
+                "[D]",
+                "[E]",
+                "[F]",
+                "[G]",
+                "[H]"
+              ],
+              "answer": "E"
+            },
+            {
+              "num": 43,
+              "stem": "",
+              "options": [
+                "[A]",
+                "[B]",
+                "[C]",
+                "[D]",
+                "[E]",
+                "[F]",
+                "[G]",
+                "[H]"
+              ],
+              "answer": "A"
+            },
+            {
+              "num": 44,
+              "stem": "",
+              "options": [
+                "[A]",
+                "[B]",
+                "[C]",
+                "[D]",
+                "[E]",
+                "[F]",
+                "[G]",
+                "[H]"
+              ],
+              "answer": "G"
+            },
+            {
+              "num": 45,
+              "stem": "",
+              "options": [
+                "[A]",
+                "[B]",
+                "[C]",
+                "[D]",
+                "[E]",
+                "[F]",
+                "[G]",
+                "[H]"
+              ],
+              "answer": "D"
+            }
+          ]
+        },
+        {
+          "kind": "translation",
+          "title": "翻译",
+          "passage": "Scientific literacy has long been regarded as a cornerstone of modern science education, yet its meaning has evolved considerably since the term was first adopted nearly 80 years ago.\nTracing the history of the term, we can see how the definition of scientific literacy has shifted over time, muddying the waters when it comes to determining the goals of science education.\nThe concept gained prominence in the 1940s, when educators began to argue that all citizens needed a basic understanding of science to participate fully in a democratic society.\nA return to that version of scientific literacy, which focused more on teaching what science is and how it works and less on memorizing scientific facts, seems like something society today desperately needs.\nEarlier efforts to promote science education date back to the late nineteenth century, when the 'general science' movement sought to make science accessible to all students, not just those destined for university.\nEducators advanced the idea of having students complete detailed laboratory exercises in high schools in the belief that such work was beneficial primarily as a way to enhance logical reasoning and observational skills.\nHowever, these early initiatives failed to gain lasting traction, and it was not until the 1940s that the push for universal science education truly took hold.\nIt wasn't until the phrase 'scientific literacy' came along in the 1940s that science had the formidable slogan it needed to command public attention and make improving science education an important national goal.\nThe urgency was driven in part by the demands of wartime, which exposed significant gaps in the scientific knowledge of the general population.\nThe intense focus on scientific literacy in the United States originally grew out of the critical role of science and technology during World War II, as well as the perceived deficiencies of American soldiers.",
+          "questions": [
+            {
+              "num": 46,
+              "stem": "Tracing the history of the term, we can see how the definition of scientific literacy has shifted over time, muddying the waters when it comes to determining the goals of science education."
+            },
+            {
+              "num": 47,
+              "stem": "A return to that version of scientific literacy, which focused more on teaching what science is and how it works and less on memorizing scientific facts, seems like something society today desperately needs."
+            },
+            {
+              "num": 48,
+              "stem": "Educators advanced the idea of having students complete detailed laboratory exercises in high schools in the belief that such work was beneficial primarily as a way to enhance logical reasoning and observational skills."
+            },
+            {
+              "num": 49,
+              "stem": "It wasn't until the phrase 'scientific literacy' came along in the 1940s that science had the formidable slogan it needed to command public attention and make improving science education an important national goal."
+            },
+            {
+              "num": 50,
+              "stem": "The intense focus on scientific literacy in the United States originally grew out of the critical role of science and technology during World War II, as well as the perceived deficiencies of American soldiers."
+            }
+          ]
+        },
+        {
+          "kind": "writing_a",
+          "title": "写作 A（小作文）",
+          "prompt": "Read the following email from your friend Paul and write him a reply.\n\nHi Li Ming,\nI was really moved by the Chinese families' handwritten letters you posted yesterday. They are priceless! Could you please tell me a bit more about them? And are they currently on public display somewhere? I'm very keen to see them in person. Thanks.\nYours,\nPaul\n\nWrite your answer in about 100 words on the ANSWER SHEET.\nDo not use your own name in the email; use 'Li Ming' instead."
+        },
+        {
+          "kind": "writing_b",
+          "title": "写作 B（大作文）",
+          "prompt": "Write an essay based on the charts below. In your essay, you should\n1) describe the charts briefly,\n2) interpret the charts, and\n3) give your comments.\n\n[图表1（饼图）：一项关于养老机器人的消费者接受度和首要关注点的调查\n不接受: 27.90%\n部分接受: 32.80%\n完全接受: 39.30%]\n\n[图表2（柱状图）：消费者关注点\n安全: 46.30%\n价格: 24.90%\n便利: 10.70%]\n\nWrite your answer in 160-200 words on the ANSWER SHEET."
+        }
+      ]
     }
   ]
 }

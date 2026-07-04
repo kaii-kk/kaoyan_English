@@ -1,0 +1,543 @@
+{
+  "year": 2001,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "届时将出现由机器人主持的电视脱口秀节目，还将有安装了污染监测器的汽车，一旦汽车违规排放，监测器就会使其熄火停驶。",
+      "structureAnalysis": {
+        "sentencePattern": "存在句（There be句型，含并列主语）",
+        "mainClause": "There will be television chat shows...and cars...",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "that will disable them when they offend",
+            "function": "修饰pollution monitors，说明监测器的功能"
+          },
+          {
+            "type": "时间状语从句",
+            "content": "when they offend",
+            "function": "修饰disable，说明disable发生的条件/时间"
+          }
+        ],
+        "modifiers": [
+          "hosted by robots：过去分词短语作后置定语，修饰television chat shows",
+          "with pollution monitors：介词短语作后置定语，修饰cars",
+          "them：代词指代cars",
+          "they：代词指代cars（汽车排放超标）"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "chat show",
+          "phonetic": "/tʃæt ʃoʊ/",
+          "meaning": "脱口秀节目、访谈节目",
+          "usage": "电视节目类型名称，hosted by robots强调其未来性质"
+        },
+        {
+          "word": "host",
+          "phonetic": "/hoʊst/",
+          "meaning": "主持（节目）",
+          "usage": "此处作动词，hosted by robots表示'由机器人主持'"
+        },
+        {
+          "word": "pollution monitor",
+          "phonetic": "/pəˈluːʃən ˈmɒnɪtər/",
+          "meaning": "污染监测器",
+          "usage": "技术术语，指安装在汽车上监测排放水平的设备"
+        },
+        {
+          "word": "disable",
+          "phonetic": "/dɪsˈeɪbl/",
+          "meaning": "使停止运转、使失效",
+          "usage": "此处指使汽车引擎停止工作，而非使人'致残'"
+        },
+        {
+          "word": "offend",
+          "phonetic": "/əˈfend/",
+          "meaning": "违规、违反标准",
+          "usage": "此处为技术语境用法，指汽车排放超标'违规'，而非一般的'冒犯'"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "There will be存在句的将来时",
+          "explanation": "There be句型的将来时态，用于描述未来将出现的事物",
+          "inSentence": "There will be television chat shows...and cars...描述未来将出现的新事物"
+        },
+        {
+          "point": "that定语从句嵌套when时间从句",
+          "explanation": "that从句修饰pollution monitors，其内部又嵌套when时间从句，形成多层修饰",
+          "inSentence": "monitors [that will disable them [when they offend]]"
+        },
+        {
+          "point": "代词的指代链",
+          "explanation": "them指代cars，they也指代cars，代词在同一句中保持指代一致性",
+          "inSentence": "that will disable them (cars) when they (cars) offend"
+        },
+        {
+          "point": "过去分词短语作定语",
+          "explanation": "hosted by robots为过去分词短语修饰chat shows，表示被动关系",
+          "inSentence": "television chat shows hosted by robots"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "There will be television chat shows / hosted by robots, / and cars with pollution monitors / that will disable them / when they offend.",
+        "restructuring": "英语There will be A and B的并列结构在汉语中拆为两个分句'届时将出现...，还将有...'。英语hosted by robots的后置定语在汉语中前置为'由机器人主持的'。英语that从句中的when嵌套在汉语中拆为独立短句'一旦汽车违规排放，监测器就会使其熄火停驶'，降低句子复杂度。offend在技术语境中需具体化为'违规排放'。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将that定语从句中的when时间从句拆为独立短句，用'一旦...就...'的句式表达"
+          },
+          {
+            "name": "定语前置",
+            "application": "hosted by robots前置为'由机器人主持的'"
+          },
+          {
+            "name": "指代显化",
+            "application": "将them和they的指代对象cars显化为'汽车'，避免汉语中的指代模糊"
+          },
+          {
+            "name": "词义具体化",
+            "application": "offend具体化为'违规排放'，disable具体化为'使其熄火停驶'"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'届时'使将来时态在汉语中更加明确"
+          }
+        ],
+        "pitfalls": [
+          "offend误译为'冒犯、得罪'，在技术语境中应为'违规、超标'",
+          "disable误译为'使残疾'，在汽车语境中应为'使停止运转/熄火'",
+          "them和they的指代不清，未能明确两者都指代cars",
+          "chat show误译为'聊天节目'，标准译法为'脱口秀/访谈节目'"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "儿童将玩装有性格芯片的玩具娃娃，具有内置性格的计算机将被视为工作伙伴而非工具，人们将在气味电视机前休闲放松，数字时代将随之到来。",
+      "structureAnalysis": {
+        "sentencePattern": "并列句（四个并列分句描述未来场景）",
+        "mainClause": "Children will play...computers will be regarded...relaxation will be...and digital age will have arrived",
+        "subordinateClauses": [],
+        "modifiers": [
+          "equipped with personality chips：过去分词短语作后置定语，修饰dolls",
+          "with in-built personalities：介词短语作后置定语，修饰computers",
+          "rather than tools：比较短语，与workmates形成取舍对照",
+          "in front of smell television：介词短语作地点状语",
+          "smell television：复合名词，指能释放气味的电视"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "personality chip",
+          "phonetic": "/ˌpɜːrsəˈnæləti tʃɪp/",
+          "meaning": "性格芯片",
+          "usage": "科技术语，指赋予玩具或机器人模拟性格特征的微型芯片"
+        },
+        {
+          "word": "in-built",
+          "phonetic": "/ˈɪn bɪlt/",
+          "meaning": "内置的、内嵌的",
+          "usage": "等同于built-in，修饰personalities表示计算机内在的性格特征"
+        },
+        {
+          "word": "workmate",
+          "phonetic": "/ˈwɜːrkmeɪt/",
+          "meaning": "工作伙伴、同事",
+          "usage": "与tools形成对比，强调计算机从工具向伙伴角色的转变"
+        },
+        {
+          "word": "smell television",
+          "phonetic": "/smel ˈtelɪvɪʒən/",
+          "meaning": "气味电视、嗅觉电视",
+          "usage": "未来科技概念，指能够释放与画面匹配气味的电视设备"
+        },
+        {
+          "word": "digital age",
+          "phonetic": "/ˈdɪdʒɪtl eɪdʒ/",
+          "meaning": "数字时代",
+          "usage": "指以数字技术为核心的时代"
+        },
+        {
+          "word": "rather than",
+          "phonetic": "/ˈræðər ðæn/",
+          "meaning": "而非、而不是",
+          "usage": "表示取舍关系，肯定前者否定后者"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "四个并列分句的平行结构",
+          "explanation": "四个分句用逗号分隔，最后一个用and连接，形成平行描述未来生活不同方面的排比结构",
+          "inSentence": "Children will play..., computers will be regarded..., relaxation will be..., and digital age will have arrived"
+        },
+        {
+          "point": "将来完成时will have arrived",
+          "explanation": "第四个分句使用将来完成时，表示到那时已经完成的动作，强调数字时代的全面到来",
+          "inSentence": "digital age will have arrived，完成时态暗示到那时数字时代已全面实现"
+        },
+        {
+          "point": "rather than取舍结构",
+          "explanation": "rather than表示'而非'，用于对比两种不同的认知或对待方式",
+          "inSentence": "regarded as workmates rather than tools强调从工具到伙伴的角色转变"
+        },
+        {
+          "point": "过去分词短语作后置定语",
+          "explanation": "equipped with personality chips修饰dolls，表示'装备了...的'",
+          "inSentence": "dolls equipped with personality chips"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Children will play with dolls / equipped with personality chips, / computers with in-built personalities / will be regarded as workmates rather than tools, / relaxation will be in front of smell television, / and digital age will have arrived.",
+        "restructuring": "英语四个并列分句在汉语中保持并列结构，用逗号分隔。英语equipped with的后置定语在汉语中前置为'装有...的'。英语relaxation will be的抽象主语在汉语中需增译'人们'使语义完整。英语将来完成时will have arrived在汉语中用'将随之到来'表达。",
+        "techniques": [
+          {
+            "name": "定语前置",
+            "application": "equipped with personality chips前置为'装有性格芯片的'"
+          },
+          {
+            "name": "增译法",
+            "application": "在relaxation will be前增译'人们'，使汉语句子的主语具象化"
+          },
+          {
+            "name": "被动转主动",
+            "application": "will be regarded as译为'将被视为'，保留被动但符合汉语习惯"
+          },
+          {
+            "name": "顺译法",
+            "application": "四个并列分句按照原文顺序依次翻译，保持排比的节奏感"
+          }
+        ],
+        "pitfalls": [
+          "dolls误译为'洋娃娃'，应为'玩具娃娃'以更加中性",
+          "personality chips误译为'人格芯片'，'性格芯片'更符合玩具语境",
+          "smell television误译为'闻到电视'，应理解为'气味电视/嗅觉电视'",
+          "will have arrived的完成时含义被忽略，仅译为'将到来'而非'将已经到来'"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "皮尔森汇集了世界各地数百位研究人员的成果，编制出一份独一无二的千年技术年表，其中给出了我们可以期待数百项重大突破和发现发生的最晚时间。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（含目的状语和嵌套定语从句）",
+        "mainClause": "Pearson has pieced together the work of hundreds of researchers around the world",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "that gives the latest dates when we can expect hundreds of key breakthroughs and discoveries to take place",
+            "function": "修饰a unique millennium technology calendar"
+          },
+          {
+            "type": "定语从句（嵌套在第一个定语从句中）",
+            "content": "when we can expect hundreds of key breakthroughs and discoveries to take place",
+            "function": "修饰dates，说明这些日期是什么"
+          }
+        ],
+        "modifiers": [
+          "to produce a unique millennium technology calendar：不定式短语作目的状语",
+          "around the world：介词短语作后置定语修饰researchers",
+          "of hundreds of researchers：介词短语修饰the work",
+          "the latest：形容词修饰dates，表示'最晚的'"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "piece together",
+          "phonetic": "/piːs təˈɡeðər/",
+          "meaning": "汇集、拼凑、整合",
+          "usage": "短语动词，指将分散的信息或成果整合为统一的整体"
+        },
+        {
+          "word": "millennium",
+          "phonetic": "/mɪˈleniəm/",
+          "meaning": "千年、千禧年",
+          "usage": "millennium technology calendar指预测新千年技术发展的年表"
+        },
+        {
+          "word": "calendar",
+          "phonetic": "/ˈkælɪndər/",
+          "meaning": "年表、时间表",
+          "usage": "此处不是普通日历，而是标注预测突破时间节点的技术时间表"
+        },
+        {
+          "word": "latest",
+          "phonetic": "/ˈleɪtɪst/",
+          "meaning": "最晚的、最迟的",
+          "usage": "此处不是'最新的'，而是'最晚的'时间，即预测突破发生的最迟时间"
+        },
+        {
+          "word": "breakthrough",
+          "phonetic": "/ˈbreɪkθruː/",
+          "meaning": "突破、重大进展",
+          "usage": "科技语境中指重大的科学或技术突破"
+        },
+        {
+          "word": "unique",
+          "phonetic": "/juˈniːk/",
+          "meaning": "独一无二的、独特的",
+          "usage": "强调该年表的独创性和前所未有的性质"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "不定式作目的状语",
+          "explanation": "to produce...说明pieced together the work的目的，即整合研究成果的目的是为了编制年表",
+          "inSentence": "has pieced together...to produce a unique millennium technology calendar"
+        },
+        {
+          "point": "that定语从句嵌套when定语从句",
+          "explanation": "that从句修饰calendar，内部又包含when从句修饰dates，形成嵌套的定语从句结构",
+          "inSentence": "calendar [that gives the latest dates [when we can expect...to take place]]"
+        },
+        {
+          "point": "expect...to do结构",
+          "explanation": "expect hundreds of key breakthroughs...to take place使用expect sb./sth. to do的被动形式",
+          "inSentence": "we can expect hundreds of key breakthroughs and discoveries to take place"
+        },
+        {
+          "point": "现在完成时has pieced together",
+          "explanation": "现在完成时表示过去的动作对现在产生影响，强调Pearson已完成这一整合工作",
+          "inSentence": "Pearson has pieced together the work..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Pearson has pieced together / the work of hundreds of researchers around the world / to produce a unique millennium technology calendar / that gives the latest dates / when we can expect hundreds of key breakthroughs and discoveries / to take place.",
+        "restructuring": "英语不定式目的状语to produce在汉语中用连动结构'...编制出...'处理。英语嵌套的that和when定语从句在汉语中需要拆解：that从句用'其中给出了...'的独立分句处理，when从句融入前面的表述。latest dates在汉语中需结合语境译为'最晚时间'而非'最新日期'。",
+        "techniques": [
+          {
+            "name": "连动结构",
+            "application": "将to produce...译为连动句'汇集了...，编制出...'，使目的关系隐含在动词序列中"
+          },
+          {
+            "name": "拆句法",
+            "application": "将嵌套的that从句拆为'其中给出了...'的独立分句"
+          },
+          {
+            "name": "词义辨析",
+            "application": "latest在此处辨析为'最晚的'（指时间的最迟界限）而非'最新的'"
+          },
+          {
+            "name": "词义选择",
+            "application": "piece together译为'汇集'而非'拼凑'，体现学术工作的严谨性"
+          }
+        ],
+        "pitfalls": [
+          "latest误译为'最新的'，在语境中应为'最晚的'（预测突破发生的最迟时间）",
+          "piece together误译为'拼凑'（带贬义），应为'汇集、整合'",
+          "calendar误译为'日历'，应为'年表/时间表'",
+          "嵌套从句处理不当，将that和when从句混为一体"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "但皮尔森指出，那仅仅是人机融合的开始：\"这将是融合这一漫长过程的开端，在下个世纪末之前，这一过程将最终造就完全电子化的人。\"",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（含插入语和直接引语中的定语从句）",
+        "mainClause": "that is only the start of man-machine integration",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "that will ultimately lead to a fully electronic human before the end of the next century",
+            "function": "修饰the long process of integration，说明融合过程的最终结果"
+          }
+        ],
+        "modifiers": [
+          "Pearson points out：插入语，说明信息来源",
+          "only：副词修饰the start，强调仅仅是开始",
+          "ultimately：副词修饰lead to，表示'最终'",
+          "fully：副词修饰electronic，表示'完全地'",
+          "before the end of the next century：时间状语，设定最终实现的时间框架"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "integration",
+          "phonetic": "/ˌɪntɪˈɡreɪʃən/",
+          "meaning": "融合、整合、一体化",
+          "usage": "man-machine integration指人类与机器的深度融合"
+        },
+        {
+          "word": "ultimately",
+          "phonetic": "/ˈʌltɪmətli/",
+          "meaning": "最终、终究",
+          "usage": "表示经过长期发展后的最终结果"
+        },
+        {
+          "word": "fully electronic human",
+          "phonetic": "/ˈfʊli ɪlekˈtrɒnɪk ˈhjuːmən/",
+          "meaning": "完全电子化的人",
+          "usage": "未来学概念，指人类的意识或身体完全被电子技术替代或增强"
+        },
+        {
+          "word": "point out",
+          "phonetic": "/pɔɪnt aʊt/",
+          "meaning": "指出、指明",
+          "usage": "报道性动词，用于引述某人的观点或评论"
+        },
+        {
+          "word": "process",
+          "phonetic": "/ˈprɒses/",
+          "meaning": "过程、进程",
+          "usage": "the long process of integration指融合的漫长过程"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "插入语Pearson points out",
+          "explanation": "在主语that和谓语is之间插入引述动词，说明信息的来源，这种结构在新闻报道和引述文中常见",
+          "inSentence": "But that, Pearson points out, is only the start..."
+        },
+        {
+          "point": "冒号引出直接引语",
+          "explanation": "冒号后为Pearson的原话引用，对前文的the start进行进一步阐述",
+          "inSentence": "man-machine integration: \"It will be the beginning...\""
+        },
+        {
+          "point": "that定语从句",
+          "explanation": "that will ultimately lead to...修饰the long process of integration，说明过程的最终走向",
+          "inSentence": "the long process of integration that will ultimately lead to..."
+        },
+        {
+          "point": "lead to的因果表达",
+          "explanation": "lead to表示'导致、引向'，用于描述过程性因果关系",
+          "inSentence": "that will ultimately lead to a fully electronic human"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "But that, / Pearson points out, / is only the start of man-machine integration: / \"It will be the beginning / of the long process of integration / that will ultimately lead to a fully electronic human / before the end of the next century.\"",
+        "restructuring": "英语插入语Pearson points out在汉语中提前为'但皮尔森指出'。英语直接引语中的长定语从句that will ultimately lead to...在汉语中拆为独立分句。英语before the end of the next century在定语从句末尾，汉语中可提前至'最终'之前。英语lead to a fully electronic human在汉语中用'造就完全电子化的人'的动宾结构表达。",
+        "techniques": [
+          {
+            "name": "插入语前置",
+            "application": "将Pearson points out从主语和谓语之间的插入位置提前为'但皮尔森指出'"
+          },
+          {
+            "name": "拆句法",
+            "application": "将that定语从句拆为独立分句'这一过程将最终造就...'"
+          },
+          {
+            "name": "语序调整",
+            "application": "before the end of the next century从句末提前到'最终'之前，形成'在下个世纪末之前，这一过程将最终...'"
+          },
+          {
+            "name": "增译法",
+            "application": "在'融合'后增译'这一'使过程指代更加明确"
+          }
+        ],
+        "pitfalls": [
+          "that（句首）的指代不清，需联系上文理解为'那件事/那个突破'",
+          "integration误译为'整合'，在人机语境中'融合'更贴切",
+          "fully electronic human误译为'全电子人类'，应为'完全电子化的人'",
+          "lead to误译为'通向'，应为'导致、造就'的因果含义"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "家用电器也将变得如此智能化，以至于控制和操作它们将导致一种新的心理疾病的爆发——厨房狂躁症。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（so...that...结果状语从句）",
+        "mainClause": "home appliances will also become so smart",
+        "subordinateClauses": [
+          {
+            "type": "结果状语从句",
+            "content": "that controlling and operating them will result in the breakout of a new psychological disorder—kitchen rage",
+            "function": "so smart that...表示'如此...以至于...'的结果关系"
+          }
+        ],
+        "modifiers": [
+          "also：副词修饰become，表示'也'",
+          "so：程度副词修饰smart，与that从句构成so...that...结构",
+          "controlling and operating them：动名词短语作that从句的主语",
+          "kitchen rage：破折号引出同位语，解释a new psychological disorder的具体名称"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "home appliances",
+          "phonetic": "/hoʊm əˈplaɪənsɪz/",
+          "meaning": "家用电器",
+          "usage": "统称厨房电器、洗衣机、冰箱等家庭使用的电器设备"
+        },
+        {
+          "word": "smart",
+          "phonetic": "/smɑːrt/",
+          "meaning": "智能化的、智能的",
+          "usage": "科技语境中指设备具有自主判断和学习能力"
+        },
+        {
+          "word": "breakout",
+          "phonetic": "/ˈbreɪkaʊt/",
+          "meaning": "爆发、突发",
+          "usage": "此处指心理疾病的突然爆发或大面积出现"
+        },
+        {
+          "word": "psychological disorder",
+          "phonetic": "/ˌsaɪkəˈlɒdʒɪkəl dɪsˈɔːrdər/",
+          "meaning": "心理疾病、心理障碍",
+          "usage": "心理学术语，指心理功能的异常状态"
+        },
+        {
+          "word": "kitchen rage",
+          "phonetic": "/ˈkɪtʃɪn reɪdʒ/",
+          "meaning": "厨房狂躁症",
+          "usage": "作者创造的新术语，指因操作智能厨房设备而产生的愤怒和挫败感"
+        },
+        {
+          "word": "result in",
+          "phonetic": "/rɪˈzʌlt ɪn/",
+          "meaning": "导致、造成",
+          "usage": "表示因果关系，引出结果"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "so...that...结果状语从句",
+          "explanation": "so+形容词+that从句构成结果状语，表示'如此...以至于...'，强调程度导致的结果",
+          "inSentence": "so smart that controlling and operating them will result in...强调智能化程度之高反而导致负面结果"
+        },
+        {
+          "point": "动名词短语作主语",
+          "explanation": "controlling and operating them作为动名词短语充当that从句的主语",
+          "inSentence": "controlling and operating them will result in...，两个并列的动名词作主语"
+        },
+        {
+          "point": "破折号引出同位语/解释",
+          "explanation": "破折号后的kitchen rage是a new psychological disorder的具体名称，起解释说明作用",
+          "inSentence": "a new psychological disorder—kitchen rage"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "And home appliances will also become so smart / that controlling and operating them / will result in the breakout / of a new psychological disorder—kitchen rage.",
+        "restructuring": "英语so...that...结构在汉语中用'如此...以至于...'的对应句式处理。英语动名词短语controlling and operating them作主语，汉语中保留动名词性质译为'控制和操作它们'。破折号在汉语中保留，引出疾病的具体名称。kitchen rage为创造性术语，需译为'厨房狂躁症'并保留破折号解释结构。",
+        "techniques": [
+          {
+            "name": "对应句式",
+            "application": "so...that...直接对应为'如此...以至于...'的汉语结构"
+          },
+          {
+            "name": "保留标点",
+            "application": "保留破折号引出疾病名称，维持原文的幽默和讽刺效果"
+          },
+          {
+            "name": "新词翻译",
+            "application": "kitchen rage译为'厨房狂躁症'，采用意译加术语化的方式创造对应新词"
+          },
+          {
+            "name": "顺译法",
+            "application": "整个句子按照原文语序顺译，因果逻辑自然流畅"
+          }
+        ],
+        "pitfalls": [
+          "so...that...误译为因果关系'因为...所以...'，应为程度-结果关系'如此...以至于...'",
+          "smart误译为'聪明的'，在电器语境中应为'智能化的'",
+          "breakout误译为'突围、越狱'，应为'爆发'",
+          "kitchen rage误译为'厨房愤怒'过于直白，应术语化为'厨房狂躁症'"
+        ]
+      }
+    }
+  ]
+}

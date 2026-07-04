@@ -1,0 +1,519 @@
+{
+  "year": 1998,
+  "questions": [
+    {
+      "num": 31,
+      "translation": "但更为重要的是，这是科学家能够观测到的最遥远的过去，因为他们所看到的是150亿年前存在的图案和结构。",
+      "structureAnalysis": {
+        "sentencePattern": "并列复合句（for连接因果关系的两个分句）",
+        "mainClause": "it was the farthest (that scientists had been able to look into the past)",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "that scientists had been able to look into the past",
+            "function": "修饰the farthest，限定科学家所能追溯的时间范围"
+          },
+          {
+            "type": "主语从句",
+            "content": "what they were seeing",
+            "function": "作for引导的原因分句的主语"
+          },
+          {
+            "type": "定语从句",
+            "content": "that existed 15 billion years ago",
+            "function": "修饰the patterns and structures"
+          }
+        ],
+        "modifiers": [
+          "But even more important：插入性评注短语，表示转折和递进，强调后文信息的重要性",
+          "for：并列连词，引出原因说明，相当于'因为'",
+          "15 billion years ago：时间状语，修饰existed"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "farthest",
+          "phonetic": "/ˈfɑːrðɪst/",
+          "meaning": "最远的（far的最高级），此处指时间维度上最久远的过去",
+          "usage": "the farthest用作表语，后接定语从句修饰；在翻译中需结合语境译为'最遥远的过去'"
+        },
+        {
+          "word": "patterns",
+          "phonetic": "/ˈpætərnz/",
+          "meaning": "图案、模式、花样，此处指宇宙微波背景辐射中的温度分布图案",
+          "usage": "与structures并列，指宇宙早期的物质分布规律"
+        },
+        {
+          "word": "structures",
+          "phonetic": "/ˈstrʌktʃərz/",
+          "meaning": "结构、构造，此处指宇宙大尺度结构",
+          "usage": "天文学语境中指星系、星系团等大尺度物质的组织形式"
+        },
+        {
+          "word": "look into",
+          "phonetic": "/lʊk ˈɪntuː/",
+          "meaning": "回溯、探究、追溯",
+          "usage": "look into the past意为'回溯过去'，此处用空间隐喻表达时间追溯"
+        },
+        {
+          "word": "for",
+          "phonetic": "/fɔːr/",
+          "meaning": "因为（并列连词）",
+          "usage": "for作并列连词时引出补充性原因说明，语气较because更书面化，常置于主句之后"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "for引导的原因并列句",
+          "explanation": "for作为并列连词连接两个独立分句，对前文进行原因补充说明，不同于because引导的从属原因状语从句，for更侧重推断性理由",
+          "inSentence": "for what they were seeing were the patterns and structures...引出'更为重要'的原因"
+        },
+        {
+          "point": "what引导的主语从句",
+          "explanation": "what在从句中充当宾语，整个what从句作谓语动词were的主语，表达'他们所看到的东西'",
+          "inSentence": "what they were seeing were the patterns and structures中，what从句作主语，谓语用复数were与表语patterns and structures一致"
+        },
+        {
+          "point": "定语从句修饰最高级",
+          "explanation": "that引导的定语从句修饰the farthest，最高级后的定语从句用于限定范围和程度",
+          "inSentence": "the farthest that scientists had been able to look into the past，that从句说明farthest的具体含义"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "But even more important, / it was the farthest / that scientists had been able to look into the past, / for what they were seeing / were the patterns and structures / that existed 15 billion years ago.",
+        "restructuring": "英语for引导的原因分句置于句末，汉语译为'因为'前置至主句之前或紧随其后。what主语从句在英语中独立成主语成分，汉语中译为'他们所看到的'作定语修饰。英语it was the farthest为强调式表达，汉语转为'这是...最遥远的过去'的表述。",
+        "techniques": [
+          {
+            "name": "增译法",
+            "application": "在'最遥远'后增译'的过去'，使the farthest的隐含意义显化，符合汉语表意完整的需要"
+          },
+          {
+            "name": "顺译法",
+            "application": "for引导的原因分句按照原文语序译为'因为...'，紧跟主句，逻辑衔接自然"
+          },
+          {
+            "name": "词性转换",
+            "application": "important为形容词，译为'重要的是'，将形容词转为汉语的评注性短语"
+          }
+        ],
+        "pitfalls": [
+          "误将for理解为介词而非并列连词，导致逻辑关系判断错误",
+          "忽略it was the farthest中farthest的时间含义，仅译为空间距离上的'最远'",
+          "将what they were seeing误译为主谓结构而非主语从句"
+        ]
+      }
+    },
+    {
+      "num": 32,
+      "translation": "这些巨大云系的存在，对于首先在20世纪20年代提出的大爆炸理论维持其作为宇宙主导解释的地位来说，几乎是必需的。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓结构（含复杂不定式目的状语和插入语）",
+        "mainClause": "The existence of the giant clouds was virtually required",
+        "subordinateClauses": [],
+        "modifiers": [
+          "for the Big Bang...to maintain its reign as the dominant explanation of the cosmos：不定式复合结构作目的/结果状语，for引出逻辑主语",
+          "first put forward in the 1920s：过去分词短语作插入语（非限制性定语），修饰the Big Bang",
+          "virtually：副词修饰required，表示'几乎、事实上'",
+          "as the dominant explanation of the cosmos：介词短语作reign的定语或方式状语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "virtually",
+          "phonetic": "/ˈvɜːrtʃuəli/",
+          "meaning": "几乎、事实上、实际上",
+          "usage": "修饰required，强调必要性程度极高，接近于'绝对必需'"
+        },
+        {
+          "word": "reign",
+          "phonetic": "/reɪn/",
+          "meaning": "统治、支配地位",
+          "usage": "maintain its reign意为'维持其支配地位'，此处用比喻手法描述理论的主导地位"
+        },
+        {
+          "word": "dominant",
+          "phonetic": "/ˈdɒmɪnənt/",
+          "meaning": "主导的、支配的、占优势的",
+          "usage": "修饰explanation，指大爆炸理论在宇宙学解释中的主导地位"
+        },
+        {
+          "word": "cosmos",
+          "phonetic": "/ˈkɒzmɒs/",
+          "meaning": "宇宙（强调有序整体）",
+          "usage": "与universe同义但更强调宇宙的有序性和整体性，常用于学术语境"
+        },
+        {
+          "word": "put forward",
+          "phonetic": "/pʊt ˈfɔːrwərd/",
+          "meaning": "提出（理论、假说等）",
+          "usage": "学术用语，用于描述理论的首次提出，past participle形式作定语"
+        },
+        {
+          "word": "required",
+          "phonetic": "/rɪˈkwaɪərd/",
+          "meaning": "被需要的、必需的",
+          "usage": "被动语态，be required for sth. to do sth.表示'对于...做...是必需的'"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "for...to do不定式复合结构",
+          "explanation": "for引出逻辑主语，to do表示目的或结果。for the Big Bang to maintain its reign即'为了让大爆炸理论维持其地位'",
+          "inSentence": "was required for the Big Bang to maintain its reign构成'被要求以便...'的逻辑关系"
+        },
+        {
+          "point": "过去分词短语作非限制性定语（插入语）",
+          "explanation": "first put forward in the 1920s以逗号隔开，对the Big Bang进行补充说明，功能相当于非限制性定语从句which was first put forward in the 1920s",
+          "inSentence": "插入在the Big Bang和to maintain之间，翻译时需调整位置"
+        },
+        {
+          "point": "被动语态",
+          "explanation": "was required采用被动语态，英语学术文体中常用被动句突出客观性",
+          "inSentence": "The existence...was required，主语是'存在'这一事实而非施动者"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The existence of the giant clouds / was virtually required / for the Big Bang, / first put forward in the 1920s, / to maintain its reign / as the dominant explanation of the cosmos.",
+        "restructuring": "英语中插入语first put forward in the 1920s位于the Big Bang之后，汉语中需前置为'20世纪20年代首先提出的大爆炸理论'。英语for...to do目的结构在句末，汉语中需提前处理为'对于...来说是必需的'的句式。英语被动语态转为汉语的主动表达。",
+        "techniques": [
+          {
+            "name": "被动转主动",
+            "application": "was required译为'是必需的'，将英语被动句转为汉语的判断句式"
+          },
+          {
+            "name": "前置定语法",
+            "application": "将插入语first put forward in the 1920s转化为前置定语'首先在20世纪20年代提出的'，修饰'大爆炸理论'"
+          },
+          {
+            "name": "语序调整",
+            "application": "英语for...to maintain在句末表目的，汉语调整为'对于...维持...来说是必需的'，将目的成分提前"
+          },
+          {
+            "name": "拆句法",
+            "application": "将长句拆为'这些巨大云系的存在'和'对于大爆炸理论...是必需的'两个层次，降低翻译句的信息密度"
+          }
+        ],
+        "pitfalls": [
+          "将for误判为介词'为了'而非不定式逻辑主语引导词，导致句意理解偏差",
+          "忽略virtually的限定作用，将required译为绝对化的'必须'",
+          "reign一词译为'统治'过于生硬，应结合语境译为'地位'或'主导地位'"
+        ]
+      }
+    },
+    {
+      "num": 33,
+      "translation": "在南极使用地面探测器和气球携带的仪器进行工作的天体物理学家正逐步逼近这些结构，不久就可能报告他们的发现。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（含并列谓语）",
+        "mainClause": "Astrophysicists are closing in on such structures, and may report their findings soon",
+        "subordinateClauses": [],
+        "modifiers": [
+          "working with ground-based detectors at the South Pole and balloon-borne instruments：现在分词短语作后置定语，修饰Astrophysicists",
+          "ground-based：复合形容词，修饰detectors，意为'地面的'",
+          "balloon-borne：复合形容词，修饰instruments，意为'气球携带的'",
+          "at the South Pole：介词短语作地点状语，修饰working或限定ground-based detectors的位置",
+          "soon：时间副词，修饰may report"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "astrophysicist",
+          "phonetic": "/ˌæstroʊˈfɪzɪsɪst/",
+          "meaning": "天体物理学家",
+          "usage": "astro-（星体）+ physicist（物理学家），专门研究天体物理现象的科学家"
+        },
+        {
+          "word": "ground-based",
+          "phonetic": "/ˈɡraʊnd beɪst/",
+          "meaning": "地面的、陆基的",
+          "usage": "复合形容词，与space-based（太空基的）相对，指设在地面的观测设备"
+        },
+        {
+          "word": "balloon-borne",
+          "phonetic": "/bəˈluːn bɔːrn/",
+          "meaning": "气球携带的、气球运载的",
+          "usage": "复合形容词，borne为bear的过去分词，指由气球运载的科学仪器"
+        },
+        {
+          "word": "close in on",
+          "phonetic": "/kloʊz ɪn ɒn/",
+          "meaning": "逼近、接近、逐步靠近",
+          "usage": "短语动词，常用于描述逐步接近目标或真相的过程"
+        },
+        {
+          "word": "detector",
+          "phonetic": "/dɪˈtektər/",
+          "meaning": "探测器、检测器",
+          "usage": "科学仪器术语，指用于探测特定信号或现象的设备"
+        },
+        {
+          "word": "findings",
+          "phonetic": "/ˈfaɪndɪŋz/",
+          "meaning": "发现、研究结果",
+          "usage": "学术用语，通常用复数形式，指科学研究的发现和结论"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "现在分词短语作后置定语",
+          "explanation": "working with...instruments是现在分词短语修饰主语Astrophysicists，表示正在进行的动作或持续的状态，相当于who are working with...",
+          "inSentence": "working with ground-based detectors...balloon-borne instruments修饰Astrophysicists，说明他们的工作方式"
+        },
+        {
+          "point": "并列谓语结构",
+          "explanation": "and连接两个并列谓语are closing in on和may report，主语相同但动作不同",
+          "inSentence": "are closing in on such structures, and may report their findings soon"
+        },
+        {
+          "point": "复合形容词",
+          "explanation": "ground-based和balloon-borne都是名词+过去分词构成的复合形容词，用于简洁表达修饰关系",
+          "inSentence": "ground-based detectors（地面探测器）和balloon-borne instruments（气球携带的仪器）"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Astrophysicists / working with ground-based detectors at the South Pole / and balloon-borne instruments / are closing in on such structures, / and may report their findings soon.",
+        "restructuring": "英语的现在分词短语working with...位于主语之后作定语，汉语中需转为前置修饰成分'在...进行工作的天体物理学家'。英语and连接的并列谓语在汉语中用逗号隔开，保持流畅性。at the South Pole在英语中修饰整个working短语，汉语中前置为'在南极'。",
+        "techniques": [
+          {
+            "name": "定语前置",
+            "application": "将working with...的长定语转为汉语前置修饰语'在南极使用...进行工作的天体物理学家'"
+          },
+          {
+            "name": "分译法",
+            "application": "将并列谓语拆为两个短句：'正逐步逼近这些结构'和'不久就可能报告他们的发现'"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'使用'一词使ground-based detectors的操作方式更加明确"
+          }
+        ],
+        "pitfalls": [
+          "将working with...误解为伴随状语而非定语，导致主语和修饰关系混乱",
+          "close in on误译为'关闭'，应理解为'逼近、接近'",
+          "balloon-borne误译为'气球诞生的'，borne应理解为'携带的、运载的'"
+        ]
+      }
+    },
+    {
+      "num": 34,
+      "translation": "如果这些小热点看起来与预期的一致，那将是又一个科学理论的胜利，即大爆炸理论的一种完善——被称为暴涨宇宙论的理论。",
+      "structureAnalysis": {
+        "sentencePattern": "条件复合句（if引导条件状语从句 + 主句含同位语）",
+        "mainClause": "that will be a triumph for yet another scientific idea",
+        "subordinateClauses": [
+          {
+            "type": "条件状语从句",
+            "content": "If the small hot spots look as expected",
+            "function": "表示假设条件，as expected为省略式比较从句"
+          }
+        ],
+        "modifiers": [
+          "a refinement of the Big Bang called the inflationary universe theory：同位语短语，解释说明yet another scientific idea的具体内容",
+          "called the inflationary universe theory：过去分词短语作定语，修饰a refinement",
+          "as expected：省略式比较状语从句，完整形式为as (they were) expected (to look)"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "hot spots",
+          "phonetic": "/hɒt spɒts/",
+          "meaning": "热点，此处指宇宙微波背景辐射中的温度异常区域",
+          "usage": "天文学术语，指宇宙早期微小温度涨落区域"
+        },
+        {
+          "word": "triumph",
+          "phonetic": "/ˈtraɪʌmf/",
+          "meaning": "胜利、巨大成功",
+          "usage": "be a triumph for表示'是...的胜利/成功'，强调理论被证实"
+        },
+        {
+          "word": "refinement",
+          "phonetic": "/rɪˈfaɪnmənt/",
+          "meaning": "改进、完善、精细化",
+          "usage": "指对已有理论的进一步改进和精确化，此处指暴涨理论对大爆炸理论的补充"
+        },
+        {
+          "word": "inflationary",
+          "phonetic": "/ɪnˈfleɪʃənəri/",
+          "meaning": "暴涨的、膨胀的",
+          "usage": "天文学术语，inflationary universe theory即'暴涨宇宙论'"
+        },
+        {
+          "word": "yet another",
+          "phonetic": "/jet əˈnʌðər/",
+          "meaning": "又一个、再一个",
+          "usage": "强调在已有成就基础上又增加一个新的例证，带有递进和强调语气"
+        },
+        {
+          "word": "as expected",
+          "phonetic": "/æz ɪkˈspektɪd/",
+          "meaning": "如预期的那样、与预期一致",
+          "usage": "省略式结构，完整形式为as was/were expected"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "if引导的条件状语从句",
+          "explanation": "if从句表示真实条件（第一类条件句），主句用will表示将来结果的确定性",
+          "inSentence": "If the small hot spots look as expected, that will be a triumph..."
+        },
+        {
+          "point": "同位语结构",
+          "explanation": "逗号后的名词短语对前面的名词进行解释说明，起到具体化和补充的作用",
+          "inSentence": "a refinement of the Big Bang called the inflationary universe theory是yet another scientific idea的同位语"
+        },
+        {
+          "point": "as引导的比较状语从句（省略式）",
+          "explanation": "as expected是省略的比较从句，省略了主语和系动词，保留过去分词",
+          "inSentence": "look as expected中as expected修饰look，表示'看起来如预期'"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "If the small hot spots look as expected, / that will be a triumph / for yet another scientific idea, / a refinement of the Big Bang / called the inflationary universe theory.",
+        "restructuring": "英语同位语a refinement...位于句末，汉语中需通过'即'或破折号将其与先行成分连接。called引导的过去分词定语在英语中后置，汉语中前置为'被称为...的'。英语条件句和主句的语序在汉语中基本保持一致。",
+        "techniques": [
+          {
+            "name": "顺译法",
+            "application": "if条件句在前、主句在后，与汉语'如果...那么...'的语序一致，可直接顺译"
+          },
+          {
+            "name": "同位语处理法",
+            "application": "用'即'和破折号连接同位语，使a refinement...与scientific idea的关系显化"
+          },
+          {
+            "name": "定语前置",
+            "application": "called the inflationary universe theory前置为'被称为暴涨宇宙论的'"
+          },
+          {
+            "name": "增译法",
+            "application": "在'完善'后增译'理论'二字使'大爆炸理论的一种完善——被称为暴涨宇宙论的理论'表达更完整"
+          }
+        ],
+        "pitfalls": [
+          "将refinement误译为'精炼'而非'完善/改进'，在天文学语境中不够准确",
+          "忽略yet another的递进含义，仅译为'另一个'",
+          "as expected误译为'像期待的那样'，过于口语化"
+        ]
+      }
+    },
+    {
+      "num": 35,
+      "translation": "宇宙膨胀论虽然听起来似乎有些离奇，但它却是粒子物理学中一些备受尊重的理论在科学上合理的推论，而且近十年来大部分时间里许多天体物理学家都确信它是正确的。",
+      "structureAnalysis": {
+        "sentencePattern": "让步状语从句（倒装式）+ 并列主句",
+        "mainClause": "cosmic inflation is a scientifically plausible consequence... AND many astrophysicists have been convinced... that it is true",
+        "subordinateClauses": [
+          {
+            "type": "让步状语从句（倒装）",
+            "content": "Odd though it sounds",
+            "function": "表示让步，相当于Although it sounds odd"
+          },
+          {
+            "type": "宾语从句",
+            "content": "that it is true",
+            "function": "作have been convinced的宾语，表示确信的内容"
+          }
+        ],
+        "modifiers": [
+          "scientifically：副词修饰plausible，表示'在科学上'",
+          "of some respected ideas in elementary particle physics：介词短语作consequence的定语",
+          "for the better part of a decade：时间状语，修饰have been convinced",
+          "elementary particle physics：基本粒子物理学，限定理论所属领域"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "cosmic inflation",
+          "phonetic": "/ˈkɒzmɪk ɪnˈfleɪʃən/",
+          "meaning": "宇宙暴涨、宇宙膨胀",
+          "usage": "天文学术语，指宇宙极早期的指数级膨胀"
+        },
+        {
+          "word": "plausible",
+          "phonetic": "/ˈplɔːzəbl/",
+          "meaning": "合理的、可信的",
+          "usage": "scientifically plausible意为'在科学上站得住脚的、合理的'"
+        },
+        {
+          "word": "consequence",
+          "phonetic": "/ˈkɒnsɪkwəns/",
+          "meaning": "结果、推论、逻辑后果",
+          "usage": "此处指理论推导的逻辑结果，而非日常意义上的'后果'"
+        },
+        {
+          "word": "respected",
+          "phonetic": "/rɪˈspektɪd/",
+          "meaning": "受尊敬的、受重视的",
+          "usage": "修饰ideas，表示这些理论在学术界受到认可和尊重"
+        },
+        {
+          "word": "elementary particle physics",
+          "phonetic": "/ˌelɪˈmentri ˈpɑːrtɪkl ˈfɪzɪks/",
+          "meaning": "基本粒子物理学",
+          "usage": "物理学分支名称，研究构成物质的最基本粒子"
+        },
+        {
+          "word": "the better part of",
+          "phonetic": "/ðə ˈbetər pɑːrt əv/",
+          "meaning": "大部分、大半",
+          "usage": "固定搭配，for the better part of a decade意为'近十年的大部分时间'"
+        },
+        {
+          "word": "convinced",
+          "phonetic": "/kənˈvɪnst/",
+          "meaning": "确信的、深信不疑的",
+          "usage": "be convinced that...表示'确信...'，强调经过思考后的坚定信念"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "倒装让步状语从句（adj. + though/as + S + V）",
+          "explanation": "将表语形容词Odd提前至though之前构成倒装，表示让步关系，等同于Although it sounds odd。这种结构强调让步意义，文体较为正式",
+          "inSentence": "Odd though it sounds = Although it sounds odd，odd为表语前置"
+        },
+        {
+          "point": "被动语态表示状态",
+          "explanation": "have been convinced使用现在完成时被动语态，表示从过去持续到现在的确信状态",
+          "inSentence": "many astrophysicists have been convinced for...that it is true"
+        },
+        {
+          "point": "and连接并列主句",
+          "explanation": "and连接两个独立的主句，前句说明理论的科学合理性，后句说明科学界的接受程度",
+          "inSentence": "cosmic inflation is... AND many astrophysicists have been convinced..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Odd though it sounds, / cosmic inflation is a scientifically plausible consequence / of some respected ideas in elementary particle physics, / and many astrophysicists have been convinced / for the better part of a decade / that it is true.",
+        "restructuring": "英语倒装让步句Odd though it sounds在汉语中还原为正常的'虽然...但是...'结构。英语长介词短语of some respected ideas...后置修饰consequence，汉语中前置为'...的推论'。英语宾语从句that it is true位于句末，汉语中提前至convinced之后。for the better part of a decade时间状语在英语中位于宾语从句之前，汉语中前置为'近十年来大部分时间里'。",
+        "techniques": [
+          {
+            "name": "倒装还原法",
+            "application": "将Odd though it sounds还原为'虽然听起来离奇'的正常语序表达"
+          },
+          {
+            "name": "定语前置",
+            "application": "of some respected ideas in elementary particle physics转为前置定语'粒子物理学中一些备受尊重的理论的'"
+          },
+          {
+            "name": "词性转换",
+            "application": "consequence（名词）译为'推论'，将抽象名词具体化为学术语境中的'逻辑推论'"
+          },
+          {
+            "name": "分译法",
+            "application": "将and连接的两个并列主句译为两个独立的短句，用'而且'连接"
+          },
+          {
+            "name": "增译法",
+            "application": "在'离奇'前增译'似乎'，使Odd的语气更加委婉"
+          }
+        ],
+        "pitfalls": [
+          "Odd though误译为'尽管奇怪'，缺少让步语气'虽然...离奇'",
+          "consequence误译为'后果'，在科学语境中应为'推论、结果'",
+          "the better part of a decade误译为'十年中更好的部分'，应为'近十年的大部分时间'",
+          "respected ideas误译为'受尊敬的想法'，在学术语境中应为'备受认可的理论'"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "year": 2012,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "在物理学中，有一种方法将这种追求统一的冲动推向了极致，试图寻求一种万有理论——一个能够解释我们所见一切的单一生成方程。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ and连接的并列谓语",
+        "mainClause": "one approach takes...and seeks...（主句骨干：主语one approach + 并列谓语takes和seeks）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句（省略that/which）",
+            "content": "we see",
+            "function": "修饰all，省略了关系代词that/which"
+          }
+        ],
+        "modifiers": [
+          "\"In physics\" 介词短语作地点/领域状语",
+          "\"for unification\" 介词短语作impulse的后置定语",
+          "\"to its extreme\" 介词短语作结果/程度状语，修饰takes",
+          "\"a single generative equation for all we see\" 同位语，解释a theory of everything",
+          "\"for all we see\" 介词短语作equation的后置定语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "impulse",
+          "phonetic": "/ˈɪmpʌls/",
+          "meaning": "冲动，驱动力",
+          "usage": "impulse for unification即「追求统一的冲动「，指科学研究中寻求统一的内在动力"
+        },
+        {
+          "word": "unification",
+          "phonetic": "/ˌjuːnɪfɪˈkeɪʃən/",
+          "meaning": "统一，一体化",
+          "usage": "指将不同的理论或现象统一在一个框架下。物理学中寻求统一理论是重要的科学目标"
+        },
+        {
+          "word": "extreme",
+          "phonetic": "/ɪkˈstriːm/",
+          "meaning": "极端",
+          "usage": "take...to its extreme意为「将……推向极端」"
+        },
+        {
+          "word": "theory of everything",
+          "phonetic": "/ˈθɪəri əv ˈevriθɪŋ/",
+          "meaning": "万有理论，万物理论",
+          "usage": "物理学术语，指能够解释宇宙中所有物理现象的终极理论"
+        },
+        {
+          "word": "generative",
+          "phonetic": "/ˈdʒenərətɪv/",
+          "meaning": "生成的，产生性的",
+          "usage": "generative equation意为「生成方程「，指能够推导出所有现象的基础方程"
+        },
+        {
+          "word": "equation",
+          "phonetic": "/ɪˈkweɪʒən/",
+          "meaning": "方程，等式",
+          "usage": "数学术语，a single generative equation即「一个单一的生成方程」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "take...to its extreme（将……推向极端）",
+          "explanation": "固定搭配，意为「将某事物发展到极端/极致「。its指代impulse，即把追求统一的冲动推到最极致。",
+          "inSentence": "takes this impulse for unification to its extreme，将追求统一的冲动推向极致"
+        },
+        {
+          "point": "同位语（破折号解释）",
+          "explanation": "a single generative equation for all we see是a theory of everything的同位语，用破折号（原文无标点，语义上是同位关系）引出具体解释。",
+          "inSentence": "a theory of everything, (即) a single generative equation for all we see，后者具体说明了万有理论的含义"
+        },
+        {
+          "point": "省略关系代词的定语从句",
+          "explanation": "all we see = all (that) we see，关系代词that在从句中作宾语时省略。",
+          "inSentence": "for all we see即「对于我们看到的一切「，all后省略了that"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "In physics, / one approach takes this impulse for unification to its extreme, / and seeks a theory of everything / — a single generative equation for all we see. 依据：按领域状语/第一个谓语结构/第二个谓语/同位语切分",
+        "restructuring": "英文一个句子含并列谓语和同位语。中文增加「有一种「使one approach更自然。impulse for unification译为「追求统一的冲动「。同位语部分用破折号引出，明确解释关系。all we see译为「我们所见一切「，将省略的定语从句显化。",
+        "techniques": [
+          {
+            "name": "增译法",
+            "application": "增加「有一种「和「试图「使中文更自然流畅；增加破折号明确同位语关系"
+          },
+          {
+            "name": "意译法",
+            "application": "impulse for unification译为「追求统一的冲动「，将抽象概念具体化"
+          },
+          {
+            "name": "术语翻译",
+            "application": "theory of everything译为「万有理论「（标准物理学术语）；generative equation译为「生成方程」"
+          }
+        ],
+        "pitfalls": [
+          "\"theory of everything」是物理学术语，需译为「万有理论「或「万物理论」",
+          "\"generative」不可译为「生殖的「，在学术语境中意为「生成的」",
+          "同位语关系需明确——a single generative equation是对theory of everything的解释"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "在此，达尔文主义似乎提供了正当的依据，因为如果全人类拥有共同的起源，那么似乎有理由认为，文化的多样性也可以追溯到更为受限的初始状态。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ for引导的原因状语从句（内含if条件句）",
+        "mainClause": "Darwinism seems to offer justification（主句骨干：主语Darwinism + 谓语seems to offer + 宾语justification）",
+        "subordinateClauses": [
+          {
+            "type": "原因状语从句",
+            "content": "for if all humans share common origins, it seems reasonable to suppose that cultural diversity could also be traced to more constrained beginnings",
+            "function": "由for引导，说明主句论断的理由"
+          },
+          {
+            "type": "条件状语从句",
+            "content": "if all humans share common origins",
+            "function": "在原因从句中设定条件"
+          },
+          {
+            "type": "宾语从句",
+            "content": "that cultural diversity could also be traced to more constrained beginnings",
+            "function": "作suppose的宾语，说明假设的内容"
+          }
+        ],
+        "modifiers": [
+          "\"Here\"副词作状语，指在上文讨论的语境中",
+          "\"it seems reasonable\"中it为形式主语，真正主语是to suppose...",
+          "\"more constrained\"比较级修饰beginnings",
+          "\"to more constrained beginnings\"介词短语作traced的补语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "Darwinism",
+          "phonetic": "/ˈdɑːwɪnɪzəm/",
+          "meaning": "达尔文主义",
+          "usage": "指达尔文的进化论思想，特别是自然选择的理论。此处用来论证文化多样性的起源"
+        },
+        {
+          "word": "justification",
+          "phonetic": "/ˌdʒʌstɪfɪˈkeɪʃən/",
+          "meaning": "正当理由，依据",
+          "usage": "offer justification意为「提供依据/正当理由「，指为某种观点提供理论支撑"
+        },
+        {
+          "word": "common origins",
+          "phonetic": "/ˈkɒmən ˈɒrɪdʒɪnz/",
+          "meaning": "共同的起源",
+          "usage": "指人类在进化论意义上的共同祖先"
+        },
+        {
+          "word": "traced to",
+          "phonetic": "/treɪst tuː/",
+          "meaning": "追溯到",
+          "usage": "be traced to意为「可以追溯到「，指某事物可以追索到其起源"
+        },
+        {
+          "word": "constrained",
+          "phonetic": "/kənˈstreɪnd/",
+          "meaning": "受限的，有限的",
+          "usage": "more constrained beginnings指「更为受限的初始状态「，暗示文化起源的有限性"
+        },
+        {
+          "word": "cultural diversity",
+          "phonetic": "/ˈkʌltʃərəl daɪˈvɜːsɪti/",
+          "meaning": "文化多样性",
+          "usage": "指不同人类社会在文化上的丰富差异"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "for引导的原因状语从句",
+          "explanation": "for作为并列连词，引出补充说明的原因，语气比because弱，常用于书面语。",
+          "inSentence": "for if all humans share common origins...引出达尔文主义提供依据的理由"
+        },
+        {
+          "point": "it作形式主语（it seems reasonable to suppose）",
+          "explanation": "it为形式主语，真正的主语是不定式to suppose that...。it seems reasonable to suppose意为「似乎有理由假设「。",
+          "inSentence": "it seems reasonable to suppose that cultural diversity could also be traced to..."
+        },
+        {
+          "point": "be traced to（被动语态+介词to）",
+          "explanation": "be traced to表示「可以被追溯到……「，to后接追溯的终点/起源。",
+          "inSentence": "cultural diversity could also be traced to more constrained beginnings"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Here, / Darwinism seems to offer justification, / for if all humans share common origins, / it seems reasonable to suppose / that cultural diversity could also be traced / to more constrained beginnings. 依据：按状语/主句/原因从句含条件/形式主语结构/宾语从句/介词短语切分",
+        "restructuring": "英文for引导原因从句，其中嵌套if条件句。中文用「因为如果……那么……「的框架处理。it seems reasonable to suppose译为「似乎有理由认为「。traced to more constrained beginnings译为「追溯到更为受限的初始状态「，将抽象概念具体化。",
+        "techniques": [
+          {
+            "name": "语序保持",
+            "application": "保持原文「主句+for原因+if条件「的语序，用「因为如果……那么……「衔接"
+          },
+          {
+            "name": "词义选择",
+            "application": "justification在此译为「正当的依据「；beginnings译为「初始状态「而非「开始」"
+          },
+          {
+            "name": "增译法",
+            "application": "增加「那么「使if...then逻辑更显化"
+          }
+        ],
+        "pitfalls": [
+          "\"for」在此是并列连词「因为「，不是介词",
+          "\"constrained beginnings」是抽象表达，需具体化为「受限的初始状态「或「有限的开端」",
+          "\"Here」不是「这里「，而是「在此（语境中）/在这一点上」"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "从共性中筛选出独特性，也许能使我们理解复杂的文化行为是如何产生的，以及是什么在进化或认知层面上引导着这些行为。",
+      "structureAnalysis": {
+        "sentencePattern": "不定式短语作主语 + 主谓宾（SVO）",
+        "mainClause": "To filter out...might enable us to understand...（主句骨干：主语To filter out... + 谓语might enable + 宾语us + 宾补to understand）",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句1（由how引导）",
+            "content": "how complex cultural behavior arose",
+            "function": "作understand的宾语，说明理解的内容之一"
+          },
+          {
+            "type": "宾语从句2（由what引导）",
+            "content": "what guides it in evolutionary or cognitive terms",
+            "function": "作understand的宾语，与how从句并列"
+          },
+          {
+            "type": "名词性从句（what引导）",
+            "content": "what is unique",
+            "function": "作filter out的宾语"
+          },
+          {
+            "type": "名词性从句（what引导）",
+            "content": "what is shared",
+            "function": "作from的宾语"
+          }
+        ],
+        "modifiers": [
+          "\"from what is shared\" 介词短语与filter out搭配，表示筛选的来源",
+          "\"in evolutionary or cognitive terms\" 介词短语作状语，修饰guides",
+          "\"complex\" 形容词修饰cultural behavior"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "filter out",
+          "phonetic": "/ˈfɪltə aʊt/",
+          "meaning": "筛选出，过滤出",
+          "usage": "filter A out from B意为「从B中筛选出A」。filter out what is unique from what is shared即「从共性中筛选出独特性」"
+        },
+        {
+          "word": "enable",
+          "phonetic": "/ɪˈneɪbl/",
+          "meaning": "使……能够",
+          "usage": "enable sb. to do sth.使某人能够做某事"
+        },
+        {
+          "word": "arose",
+          "phonetic": "/əˈrəʊz/",
+          "meaning": "产生，出现",
+          "usage": "arise的过去式，how complex cultural behavior arose即「复杂的文化行为是如何产生的」"
+        },
+        {
+          "word": "in...terms",
+          "phonetic": "/ɪn tɜːmz/",
+          "meaning": "在……方面/层面上",
+          "usage": "in evolutionary or cognitive terms意为「在进化或认知层面上/从进化或认知的角度」"
+        },
+        {
+          "word": "cognitive",
+          "phonetic": "/ˈkɒɡnɪtɪv/",
+          "meaning": "认知的",
+          "usage": "cognitive constraints/terms指认知方面的限制/层面"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "不定式短语作主语",
+          "explanation": "To filter out what is unique from what is shared整个不定式短语作句子的主语。主语较长，谓语might enable紧跟其后。",
+          "inSentence": "To filter out what is unique from what is shared might enable us...，不定式短语作主语"
+        },
+        {
+          "point": "what引导的名词性从句",
+          "explanation": "what is unique和what is shared都是what引导的名词性从句，分别作filter out的宾语和from的宾语。",
+          "inSentence": "what is unique（独特的事物）from what is shared（共同的事物）"
+        },
+        {
+          "point": "how和what引导的并列宾语从句",
+          "explanation": "understand后接how和what引导的两个并列宾语从句，分别说明「如何产生「和「什么在引导「。",
+          "inSentence": "understand how...arose and what guides it...，两个从句从不同角度说明理解的内容"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "To filter out what is unique from what is shared / might enable us to understand / how complex cultural behavior arose / and what guides it / in evolutionary or cognitive terms. 依据：按主语不定式/谓语和宾语/第一个宾语从句/第二个宾语从句/状语切分",
+        "restructuring": "英文不定式主语较长。中文将filter out...from...译为「从……中筛选出……「的中文惯用句式。enable us to understand译为「使我们理解「。两个宾语从句用「以及「连接。in...terms译为「在……层面上「。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将filter A out from B调整为中文的「从B中筛选出A」，先说来源再说目标"
+          },
+          {
+            "name": "名词化处理",
+            "application": "what is unique和what is shared分别译为「独特性「和「共性「，将从句名词化"
+          },
+          {
+            "name": "意译法",
+            "application": "in evolutionary or cognitive terms译为「在进化或认知层面上「，简洁明了"
+          }
+        ],
+        "pitfalls": [
+          "\"filter out A from B」的结构需正确理解——是从B（共性）中筛出A（独特性）",
+          "\"in...terms」不可直译为「用……术语「，应译为「在……层面上/从……角度」",
+          "\"what is unique」和「what is shared」需准确对应，不可混淆"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "第二种方法由约书亚·格林伯格提出，采用了更具经验主义的方法来研究语言的普遍性，他识别出许多语言共有的特征（尤其是在词序方面），这些特征被认为反映了由认知限制所产生的倾向。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ 现在分词短语 + 非限制性定语从句",
+        "mainClause": "The second takes a more empirical approach to universality（主句骨干：主语The second + 谓语takes + 宾语approach）",
+        "subordinateClauses": [
+          {
+            "type": "非限制性定语从句",
+            "content": "which are considered to represent biases that result from cognitive constraints",
+            "function": "修饰traits，进一步说明这些特征的含义"
+          },
+          {
+            "type": "定语从句",
+            "content": "that result from cognitive constraints",
+            "function": "修饰biases，说明倾向的来源"
+          }
+        ],
+        "modifiers": [
+          "\"by Joshua Greenberg\" 介词短语作The second的后置定语/插入语",
+          "\"more empirical\" 比较级修饰approach",
+          "\"to universality\" 介词短语修饰approach",
+          "\"identifying traits...shared by many languages\" 现在分词短语作伴随状语",
+          "\"(particularly in word order)\" 插入语，补充说明traits的突出方面",
+          "\"shared by many languages\" 过去分词短语作traits的后置定语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "empirical",
+          "phonetic": "/ɪmˈpɪrɪkəl/",
+          "meaning": "经验主义的，实证的",
+          "usage": "empirical approach意为「经验主义/实证的方法「，强调基于观察和数据而非理论推导"
+        },
+        {
+          "word": "universality",
+          "phonetic": "/ˌjuːnɪvɜːˈsælɪti/",
+          "meaning": "普遍性",
+          "usage": "指语言中的普遍现象或共性。approach to universality即「研究普遍性的方法」"
+        },
+        {
+          "word": "traits",
+          "phonetic": "/treɪts/",
+          "meaning": "特征，特点",
+          "usage": "linguistic traits即语言特征。identifying traits意为「识别出特征」"
+        },
+        {
+          "word": "biases",
+          "phonetic": "/ˈbaɪəsɪz/",
+          "meaning": "倾向，偏向",
+          "usage": "此处指语言中由认知因素导致的系统性倾向，非贬义的「偏见」"
+        },
+        {
+          "word": "cognitive constraints",
+          "phonetic": "/ˈkɒɡnɪtɪv kənˈstreɪnts/",
+          "meaning": "认知限制",
+          "usage": "指人类认知能力的局限性对语言结构的制约"
+        },
+        {
+          "word": "word order",
+          "phonetic": "/wɜːd ˈɔːdə/",
+          "meaning": "词序",
+          "usage": "语言学术语，指句子中词语的排列顺序"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "现在分词短语作伴随状语",
+          "explanation": "identifying traits...为现在分词短语，与主句谓语takes同时发生，说明采取实证方法的具体表现。",
+          "inSentence": "takes a more empirical approach..., identifying traits...，identifying说明了采取实证方法后的具体做法"
+        },
+        {
+          "point": "过去分词短语作后置定语",
+          "explanation": "shared by many languages为过去分词短语修饰traits，表示被动关系——被许多语言共同拥有的特征。",
+          "inSentence": "traits shared by many languages即「许多语言共有的特征」"
+        },
+        {
+          "point": "嵌套的定语从句",
+          "explanation": "which从句修饰traits，其中又嵌套that从句修饰biases，形成层层修饰。",
+          "inSentence": "traits..., which are considered to represent biases that result from cognitive constraints，两层定语从句嵌套"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The second, by Joshua Greenberg, / takes a more empirical approach to universality, / identifying traits (particularly in word order) shared by many languages, / which are considered to represent biases / that result from cognitive constraints. 依据：按主语和插入语/主句谓语宾语/分词短语/定语从句1/定语从句2切分",
+        "restructuring": "英文长句含主句、分词短语和两层嵌套定语从句。中文拆分处理：先用「由……提出「处理插入语，再译主句，然后用「他识别出「引出分词短语，最后用「这些特征被认为反映了……「展开定语从句。括号内容可保持括号或融入句中。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将一个长句拆分为多个短句：「第二种方法由……提出「、「采用了……「、「他识别出……「、「这些特征被认为……」"
+          },
+          {
+            "name": "增译法",
+            "application": "增加「他「引出identifying的主语；增加「研究「使approach to universality更完整"
+          },
+          {
+            "name": "定语从句转化",
+            "application": "which从句转化为以「这些特征「为主语的独立句子，避免中文定语过长"
+          }
+        ],
+        "pitfalls": [
+          "\"The second」指代上文的第二种方法，需明确",
+          "\"biases」在此为学术术语「倾向/偏向「，非日常用语中的「偏见」",
+          "嵌套定语从句层次较多，需分清修饰关系，避免混淆"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "乔姆斯基的语法理论应当展示出语言变化的模式，这些模式独立于语言谱系或贯穿谱系的演变路径；而格林伯格式的普遍性理论则预测特定类型的词序关系之间存在着紧密的相互依存关系。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ whereas引导的对比从句",
+        "mainClause": "Chomsky's grammar should show patterns of language change（主句骨干：主语grammar + 谓语should show + 宾语patterns）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "that are independent of the family tree or the pathway tracked through it",
+            "function": "修饰patterns，说明这些模式的特征"
+          },
+          {
+            "type": "对比状语从句",
+            "content": "whereas Greenbergian universality predicts strong codependencies between particular types of word-order relations",
+            "function": "由whereas引导，与主句形成对比"
+          }
+        ],
+        "modifiers": [
+          "\"of language change\" 介词短语作patterns的后置定语",
+          "\"independent of\" 形容词短语作表语，修饰patterns",
+          "\"tracked through it\" 过去分词短语作pathway的后置定语",
+          "\"it\"指代the family tree",
+          "\"between particular types of word-order relations\" 介词短语修饰codependencies"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "grammar",
+          "phonetic": "/ˈɡræmə/",
+          "meaning": "语法理论",
+          "usage": "此处指乔姆斯基的普遍语法理论（Universal Grammar），非一般的「语法」"
+        },
+        {
+          "word": "family tree",
+          "phonetic": "/ˈfæmɪli triː/",
+          "meaning": "谱系，语系树",
+          "usage": "语言学术语，指语言的家族谱系关系。如印欧语系的谱系图"
+        },
+        {
+          "word": "pathway",
+          "phonetic": "/ˈpɑːθweɪ/",
+          "meaning": "路径，演变路径",
+          "usage": "the pathway tracked through it指「贯穿谱系的演变路径」"
+        },
+        {
+          "word": "whereas",
+          "phonetic": "/weərˈæz/",
+          "meaning": "然而，而",
+          "usage": "连接两个对比的分句。此处对比乔姆斯基和格林伯格两种理论的不同预测"
+        },
+        {
+          "word": "codependencies",
+          "phonetic": "/ˌkəʊdɪˈpendənsiz/",
+          "meaning": "相互依存关系",
+          "usage": "co-前缀表示「共同、相互「。codependencies指词序关系之间的相互依赖性"
+        },
+        {
+          "word": "Greenbergian",
+          "phonetic": "/ɡriːnˈbɜːdʒiən/",
+          "meaning": "格林伯格式的",
+          "usage": "由Greenberg（人名）派生的形容词，指格林伯格的理论方法"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "whereas引导的对比从句",
+          "explanation": "whereas意为「然而、而「，连接两个对比的分句，常用于学术写作中比较不同观点或理论。",
+          "inSentence": "...should show patterns...independent of..., whereas...predicts strong codependencies...，两种理论预测截然相反"
+        },
+        {
+          "point": "independent of（独立于……）",
+          "explanation": "形容词短语independent后接of引出独立的对象。are independent of意为「不依赖于……/独立于……「。",
+          "inSentence": "patterns that are independent of the family tree or the pathway，语言变化的模式不依赖于谱系关系"
+        },
+        {
+          "point": "过去分词短语作后置定语（tracked through it）",
+          "explanation": "tracked through it修饰pathway，表示「被追溯/贯穿……的路径「。it指代the family tree。",
+          "inSentence": "the pathway tracked through it即「贯穿谱系的（演变）路径」"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Chomsky's grammar should show patterns of language change / that are independent of the family tree or the pathway tracked through it, / whereas / Greenbergian universality predicts strong codependencies / between particular types of word-order relations. 依据：按主句/定语从句/对比连接词/对比从句主干/修饰成分切分",
+        "restructuring": "英文whereas连接两个对比分句。中文用「……而……「对应，用分号分隔。that定语从句转化为「这些模式「开头的独立句子。independent of译为「独立于「。pathway tracked through it需将it明确为「谱系「。Greenbergian universality译为「格林伯格式的普遍性理论「。",
+        "techniques": [
+          {
+            "name": "对比结构",
+            "application": "用「……；而……则……「的结构显化whereas的对比关系"
+          },
+          {
+            "name": "定语从句分译",
+            "application": "that从句用「这些模式「复指，独立成句，避免中文定语过长"
+          },
+          {
+            "name": "代词明确化",
+            "application": "tracked through it中的it明确译为「谱系「，避免指代不清"
+          }
+        ],
+        "pitfalls": [
+          "\"whereas」的对比功能需充分体现，不可省略或弱化",
+          "\"independent of」和「codependencies」构成核心对比——独立vs相互依存",
+          "\"family tree」在语言学语境中是「语言谱系/语系树「，非一般意义的「家谱」",
+          "\"it」指代family tree，不可误指为其他名词"
+        ]
+      }
+    }
+  ]
+}

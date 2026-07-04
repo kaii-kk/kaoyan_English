@@ -1,0 +1,556 @@
+{
+  "year": 2002,
+  "questions": [
+    {
+      "num": 41,
+      "translation": "困难之一在于，几乎所有被称为行为科学的学科都继续将行为归因于心理状态、情感、性格特征、人性等等。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表结构（that引导表语从句）",
+        "mainClause": "One difficulty is that...",
+        "subordinateClauses": [
+          {
+            "type": "表语从句",
+            "content": "that almost all of what is called behavioral science continues to trace behavior to states of mind, feelings, traits of character, human nature, and so on",
+            "function": "作is的表语，说明one difficulty的具体内容"
+          },
+          {
+            "type": "主语从句（嵌套在表语从句中）",
+            "content": "what is called behavioral science",
+            "function": "作almost all of的宾语，即'被称为行为科学的（东西/学科）'"
+          }
+        ],
+        "modifiers": [
+          "almost：副词修饰all，表示'几乎'",
+          "called behavioral science：过去分词短语作定语修饰what（所被称为行为科学的）",
+          "states of mind, feelings, traits of character, human nature, and so on：并列名词短语作trace...to的宾语，构成归因的列举"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "behavioral science",
+          "phonetic": "/bɪˈheɪvjərəl ˈsaɪəns/",
+          "meaning": "行为科学",
+          "usage": "指研究人类行为的各门学科，包括心理学、社会学等"
+        },
+        {
+          "word": "trace...to",
+          "phonetic": "/treɪs tuː/",
+          "meaning": "将...追溯到、将...归因于",
+          "usage": "trace behavior to...表示'将行为归因于...'，是因果溯源的学术表达"
+        },
+        {
+          "word": "states of mind",
+          "phonetic": "/steɪts əv maɪnd/",
+          "meaning": "心理状态、精神状态",
+          "usage": "指人的情绪、态度、信念等内在心理状况"
+        },
+        {
+          "word": "traits of character",
+          "phonetic": "/treɪts əv ˈkærəktər/",
+          "meaning": "性格特征、品格特质",
+          "usage": "trait指特质、特征，character指性格、品性"
+        },
+        {
+          "word": "human nature",
+          "phonetic": "/ˈhjuːmən ˈneɪtʃər/",
+          "meaning": "人性、人的本性",
+          "usage": "哲学和心理学概念，指人类与生俱来的基本属性"
+        },
+        {
+          "word": "and so on",
+          "phonetic": "/ænd soʊ ɒn/",
+          "meaning": "等等、诸如此类",
+          "usage": "表示列举未尽，暗示还有更多类似的归因因素"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "that引导的表语从句",
+          "explanation": "that从句作系动词is的表语，说明主语one difficulty的具体内容",
+          "inSentence": "One difficulty is that almost all of...，that从句完整说明困难所在"
+        },
+        {
+          "point": "what引导的主语从句（嵌套使用）",
+          "explanation": "what is called behavioral science在表语从句中充当of的宾语，what=the thing which",
+          "inSentence": "almost all of what is called behavioral science = 几乎所有被称为行为科学的（学科/领域）"
+        },
+        {
+          "point": "trace...to...的归因结构",
+          "explanation": "trace A to B表示'将A追溯到B/将A归因于B'，是学术文体中常用的因果归因表达",
+          "inSentence": "continues to trace behavior to states of mind...将行为归因于心理状态等"
+        },
+        {
+          "point": "并列名词短语的列举",
+          "explanation": "四个名词短语states of mind, feelings, traits of character, human nature用逗号并列，以and so on收尾，构成完整的归因列举",
+          "inSentence": "trace behavior to A, B, C, D, and so on"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "One difficulty is / that almost all of what is called behavioral science / continues to trace behavior to / states of mind, feelings, traits of character, human nature, and so on.",
+        "restructuring": "英语One difficulty is that...在汉语中转为'困难之一在于，...'的句式。what is called behavioral science在汉语中用'被称为行为科学的（学科）'的被动结构处理。trace...to...译为'将...归因于...'，保持学术归因的逻辑。并列列举在汉语中用顿号分隔。",
+        "techniques": [
+          {
+            "name": "表语从句转述",
+            "application": "将that表语从句用'困难之一在于，...'引出，使is that结构自然转化为汉语"
+          },
+          {
+            "name": "被动保留",
+            "application": "what is called保留被动形式译为'被称为...的'，因为汉语中'被称为'是常用表达"
+          },
+          {
+            "name": "术语翻译",
+            "application": "trace...to...准确译为'将...归因于...'，符合学术归因的汉语表达"
+          },
+          {
+            "name": "顿号并列",
+            "application": "四个并列名词短语在汉语中用顿号'心理状态、情感、性格特征、人性'分隔"
+          }
+        ],
+        "pitfalls": [
+          "trace...to误译为'追踪到'，应为'归因于'",
+          "what is called误译为'什么被叫做'，应为'被称为...的（学科）'",
+          "states of mind误译为'思想状态'，应为'心理状态'",
+          "traits of character误译为'角色特征'，character在此处意为'性格'而非'角色'"
+        ]
+      }
+    },
+    {
+      "num": 42,
+      "translation": "行为科学发展缓慢，部分原因是其解释要素似乎常常可以直接观察到，部分原因是其他类型的解释一直难以找到。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（主句 + partly because...and partly because...并列原因从句）",
+        "mainClause": "The behavioral sciences have been slow to change",
+        "subordinateClauses": [
+          {
+            "type": "原因状语从句（第一个）",
+            "content": "partly because the explanatory items often seem to be directly observed",
+            "function": "说明变化缓慢的第一个原因"
+          },
+          {
+            "type": "原因状语从句（第二个）",
+            "content": "partly because other kinds of explanations have been hard to find",
+            "function": "说明变化缓慢的第二个原因"
+          }
+        ],
+        "modifiers": [
+          "slow to change：形容词+不定式作表语/补足语",
+          "partly...partly：副词修饰两个because从句，表示'部分...部分...'",
+          "often：频率副词修饰seem",
+          "directly：副词修饰observed",
+          "other kinds of：修饰explanations"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "explanatory items",
+          "phonetic": "/ɪkˈsplænətɔːri ˈaɪtəmz/",
+          "meaning": "解释要素、解释项目",
+          "usage": "指行为科学中用来解释行为的因素或变量"
+        },
+        {
+          "word": "directly observed",
+          "phonetic": "/dəˈrektli əbˈzɜːrvd/",
+          "meaning": "直接观察到的",
+          "usage": "指无需推断即可直接感知的现象，与间接推断相对"
+        },
+        {
+          "word": "explanations",
+          "phonetic": "/ˌekspləˈneɪʃənz/",
+          "meaning": "解释、说明",
+          "usage": "other kinds of explanations指不同于现有归因方式的新型解释"
+        },
+        {
+          "word": "slow to change",
+          "phonetic": "/sloʊ tuː tʃeɪndʒ/",
+          "meaning": "变化缓慢的、变革迟缓的",
+          "usage": "be slow to do sth.表示'做某事很缓慢/不急于做某事'"
+        },
+        {
+          "word": "partly",
+          "phonetic": "/ˈpɑːrtli/",
+          "meaning": "部分地、在一定程度上",
+          "usage": "partly because...partly because...构成双重原因的平行表达"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "partly because...and partly because...并列原因结构",
+          "explanation": "两个partly because从句并列，分别说明同一结果的不同原因，强调原因的多元性",
+          "inSentence": "partly because the explanatory items...and partly because other kinds of explanations..."
+        },
+        {
+          "point": "have been slow to change现在完成时",
+          "explanation": "现在完成时强调从过去持续到现在的状态，即行为科学长期以来变革缓慢",
+          "inSentence": "have been slow to change表示一直以来的缓慢状态"
+        },
+        {
+          "point": "seem to be的推测表达",
+          "explanation": "seem to be表示'似乎是'，带有不确定性，反映作者对这一原因的客观评估态度",
+          "inSentence": "the explanatory items often seem to be directly observed"
+        },
+        {
+          "point": "被动不定式to be observed",
+          "explanation": "to be directly observed为被动不定式，表示解释要素'被直接观察到'",
+          "inSentence": "seem to be directly observed"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The behavioral sciences have been slow to change / partly because the explanatory items often seem to be directly observed / and partly because other kinds of explanations have been hard to find.",
+        "restructuring": "英语partly because的两个并列原因从句在汉语中用'部分原因是...，部分原因是...'的平行结构处理。英语主句和原因从句的语序在汉语中可调整为先说结果再说原因。seem to be的推测语气用'似乎'对应。have been hard to find的完成时态用'一直'体现持续性。",
+        "techniques": [
+          {
+            "name": "平行结构",
+            "application": "partly because...partly because...对应译为'部分原因是...，部分原因是...'的汉语平行句式"
+          },
+          {
+            "name": "被动转主动",
+            "application": "to be directly observed译为'可以直接观察到'，将英语被动转为汉语主动表达"
+          },
+          {
+            "name": "时态体现",
+            "application": "have been hard to find用'一直难以找到'体现完成时的持续性"
+          },
+          {
+            "name": "顺译法",
+            "application": "整个句子按照原文'结果+原因1+原因2'的语序顺译"
+          }
+        ],
+        "pitfalls": [
+          "explanatory items误译为'解释条款'或'解释项'，应为'解释要素'",
+          "partly...partly误译为'一方面...另一方面...'，应为'部分原因是...部分原因是...'",
+          "seem to的推测语气被忽略，仅译为'是'而非'似乎是'",
+          "have been slow to change的持续性含义被忽略，仅译为'变化缓慢'而非'一直变化缓慢'"
+        ]
+      }
+    },
+    {
+      "num": 43,
+      "translation": "自然选择在进化中的作用仅在一百多年前才被阐明，而环境在塑造和维持个体行为中的选择作用才刚刚开始被认识和研究。",
+      "structureAnalysis": {
+        "sentencePattern": "并列句（and连接两个对比性分句）",
+        "mainClause": "The role...was formulated only a little more than a hundred years ago, AND the selective role...is only beginning to be recognized and studied",
+        "subordinateClauses": [],
+        "modifiers": [
+          "of natural selection in evolution：介词短语修饰role，说明自然选择在进化中的角色",
+          "only a little more than a hundred years ago：时间状语，only强调时间之近",
+          "of the environment in shaping and maintaining the behavior of the individual：介词短语修饰selective role",
+          "only beginning：only修饰beginning，强调'才刚刚开始'",
+          "to be recognized and studied：被动不定式作beginning的宾语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "natural selection",
+          "phonetic": "/ˈnætʃərəl sɪˈlekʃən/",
+          "meaning": "自然选择",
+          "usage": "达尔文进化论核心概念，指适者生存的自然筛选过程"
+        },
+        {
+          "word": "formulate",
+          "phonetic": "/ˈfɔːrmjuleɪt/",
+          "meaning": "系统阐述、明确提出",
+          "usage": "指将理论或概念系统化地表达出来，此处用被动语态"
+        },
+        {
+          "word": "selective role",
+          "phonetic": "/sɪˈlektɪv roʊl/",
+          "meaning": "选择作用、筛选作用",
+          "usage": "指环境对行为的选择性功能，与自然选择类比"
+        },
+        {
+          "word": "shaping and maintaining",
+          "phonetic": "/ˈʃeɪpɪŋ ænd meɪnˈteɪnɪŋ/",
+          "meaning": "塑造和维持",
+          "usage": "两个并列的动名词，描述环境对行为的两种作用"
+        },
+        {
+          "word": "evolution",
+          "phonetic": "/ˌevəˈluːʃən/",
+          "meaning": "进化、演化",
+          "usage": "生物学术语，指物种的进化过程"
+        },
+        {
+          "word": "individual",
+          "phonetic": "/ˌɪndɪˈvɪdʒuəl/",
+          "meaning": "个体、个人",
+          "usage": "此处指人类个体，强调环境对单个个体行为的影响"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "and连接的并列句中的对比关系",
+          "explanation": "两个分句通过and连接，形成时间维度上的对比：过去（百年前）vs. 现在（刚刚开始），突出后者发展远滞后于前者",
+          "inSentence": "was formulated only...ago AND is only beginning...形成过去与现在的对比"
+        },
+        {
+          "point": "被动语态was formulated",
+          "explanation": "被动语态突出'作用被阐明'的客观性，不强调施动者（达尔文等科学家）",
+          "inSentence": "The role...was formulated...ago"
+        },
+        {
+          "point": "被动不定式to be recognized and studied",
+          "explanation": "begin to be done结构表示'开始被...'，两个并列的被动不定式recognized and studied",
+          "inSentence": "is only beginning to be recognized and studied"
+        },
+        {
+          "point": "only的强调作用",
+          "explanation": "两个only分别强调时间的短暂：only a little more than（仅仅一百多年前）和only beginning（才刚刚开始）",
+          "inSentence": "两处only的使用形成对称，强调两个发现都来得较晚"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The role of natural selection in evolution / was formulated only a little more than a hundred years ago, / and the selective role of the environment / in shaping and maintaining the behavior of the individual / is only beginning to be recognized and studied.",
+        "restructuring": "英语and连接的对比并列句在汉语中用'而'连接，保持对比关系。英语被动语态was formulated在汉语中转为'才被阐明'的被动表达。英语长介词短语of the environment in shaping...在汉语中前置为'环境在塑造和维持...中的'。英语only的强调在汉语中分别用'仅'和'才'体现。",
+        "techniques": [
+          {
+            "name": "对比连接",
+            "application": "and译为'而'，突出两个分句之间的时间对比关系"
+          },
+          {
+            "name": "被动保留",
+            "application": "was formulated译为'被阐明'，保留被动语态的客观性"
+          },
+          {
+            "name": "定语前置",
+            "application": "of the environment in shaping and maintaining...前置为'环境在塑造和维持个体行为中的'"
+          },
+          {
+            "name": "only对应翻译",
+            "application": "第一个only译为'仅'（only a little more than → 仅在...），第二个only译为'才'（only beginning → 才刚刚）"
+          }
+        ],
+        "pitfalls": [
+          "formulated误译为'制定'或'配制'，在理论语境中应为'阐明、系统阐述'",
+          "selective role误译为'选择性的角色'，应为'选择作用'",
+          "individual误译为'个人的'，在行为科学语境中应为'个体的'",
+          "忽略only的强调功能，未能在翻译中体现时间的'短暂感'"
+        ]
+      }
+    },
+    {
+      "num": 44,
+      "translation": "它们是传统理论中自主（自我管理的）人所拥有的东西，也是某些做法中不可或缺的要素——在这些做法中，一个人要对自己的行为负责，其成就也会得到认可。",
+      "structureAnalysis": {
+        "sentencePattern": "并列句（and连接两个主系表分句）",
+        "mainClause": "They are the possessions...AND they are essential to practices...",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "in which a person is held responsible for his conduct and given credit for his achievements",
+            "function": "修饰practices，说明这些做法的具体内容"
+          }
+        ],
+        "modifiers": [
+          "of the autonomous (self-governing) man of traditional theory：介词短语修饰possessions",
+          "autonomous (self-governing)：形容词及其解释性注释，修饰man",
+          "of traditional theory：介词短语修饰man",
+          "essential to practices：形容词短语作表语",
+          "held responsible for his conduct：被动结构，表示'被认为对行为负有责任'",
+          "given credit for his achievements：被动结构，表示'成就被认可'"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "possessions",
+          "phonetic": "/pəˈzeʃənz/",
+          "meaning": "拥有物、所有物",
+          "usage": "此处为抽象用法，指自由和尊严是自主人所'拥有'的属性"
+        },
+        {
+          "word": "autonomous",
+          "phonetic": "/ɔːˈtɒnəməs/",
+          "meaning": "自主的、自治的",
+          "usage": "文中括号内self-governing为同义注释，强调人的自我管理和自主决策能力"
+        },
+        {
+          "word": "essential to",
+          "phonetic": "/ɪˈsenʃəl tuː/",
+          "meaning": "对...不可或缺的、对...至关重要的",
+          "usage": "表示必要条件关系，不可或缺"
+        },
+        {
+          "word": "practices",
+          "phonetic": "/ˈpræktɪsɪz/",
+          "meaning": "做法、惯例、实践",
+          "usage": "指社会中对个人行为进行评价和奖惩的各种制度性做法"
+        },
+        {
+          "word": "held responsible for",
+          "phonetic": "/held rɪˈspɒnsəbl fɔːr/",
+          "meaning": "被要求对...负责",
+          "usage": "be held responsible for表示'被追究...的责任'"
+        },
+        {
+          "word": "given credit for",
+          "phonetic": "/ˈɡɪvən ˈkredɪt fɔːr/",
+          "meaning": "因...而受到认可/赞扬",
+          "usage": "be given credit for表示'因...而获得认可、归功于'"
+        },
+        {
+          "word": "conduct",
+          "phonetic": "/ˈkɒndʌkt/",
+          "meaning": "行为、品行",
+          "usage": "较为正式的用语，指人的行为和表现"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "They的指代",
+          "explanation": "They指代上文的freedom and dignity（自由与尊严），需联系上文理解",
+          "inSentence": "They (= freedom and dignity) are the possessions..."
+        },
+        {
+          "point": "and连接的并列主系表结构",
+          "explanation": "两个They are...的分句并列，从两个不同角度说明自由和尊严的地位",
+          "inSentence": "They are the possessions... AND they are essential to practices..."
+        },
+        {
+          "point": "in which引导的定语从句",
+          "explanation": "in which修饰practices，相当于where，说明在这些做法/实践中发生的事情",
+          "inSentence": "practices in which a person is held responsible...and given credit..."
+        },
+        {
+          "point": "并列被动结构",
+          "explanation": "is held responsible for和(and) is given credit for两个被动结构并列，描述个人在这些实践中面临的两种评价",
+          "inSentence": "a person is held responsible for his conduct and (is) given credit for his achievements"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "They are the possessions / of the autonomous (self-governing) man of traditional theory, / and they are essential to practices / in which a person is held responsible for his conduct / and given credit for his achievements.",
+        "restructuring": "英语They的指代在汉语中需通过上文理解为'自由和尊严'。英语of the autonomous man of traditional theory的多层修饰在汉语中调整为'传统理论中自主的人所拥有的东西'。英语in which定语从句在汉语中用破折号引出独立解释。英语两个并列被动结构在汉语中转为主动表达'要对自己的行为负责'和'成就也会得到认可'。",
+        "techniques": [
+          {
+            "name": "指代处理",
+            "application": "They根据上文语境理解为'自由和尊严'，在翻译中保持代词'它们'"
+          },
+          {
+            "name": "被动转主动",
+            "application": "is held responsible for译为'要对...负责'，is given credit for译为'得到认可'"
+          },
+          {
+            "name": "破折号分译",
+            "application": "将in which定语从句用破折号引出，形成独立解释性分句"
+          },
+          {
+            "name": "定语前置",
+            "application": "of the autonomous man of traditional theory前置为'传统理论中自主的人'"
+          },
+          {
+            "name": "括号保留",
+            "application": "保留原文(self-governing)的括号注释，译为'（自我管理的）'"
+          }
+        ],
+        "pitfalls": [
+          "They的指代不清，未能联系上文理解为'自由和尊严'",
+          "possessions误译为'财产'，应为抽象含义'拥有的东西/属性'",
+          "practices误译为'练习'，应为'做法、惯例'",
+          "held responsible for的被动含义被忽略，误译为'承担责任'而非'被追究责任'"
+        ]
+      }
+    },
+    {
+      "num": 45,
+      "translation": "在这些问题得到解决之前，行为技术将继续遭到排斥，而解决我们问题的可能唯一途径也将随之被摒弃。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（until引导时间状语从句 + 主句含省略结构）",
+        "mainClause": "a technology of behavior will continue to be rejected, and with it possibly the only way to solve our problems",
+        "subordinateClauses": [
+          {
+            "type": "时间状语从句",
+            "content": "Until these issues are resolved",
+            "function": "表示'在...之前'的时间范围"
+          }
+        ],
+        "modifiers": [
+          "these issues：指代上文提出的关于价值、责任和成就的问题",
+          "with it：介词短语，it指代a technology of behavior being rejected这一情况",
+          "possibly：副词修饰整个with it结构，表示可能性",
+          "the only way to solve our problems：不定式短语修饰way，与with it构成省略的并列结构",
+          "to solve our problems：不定式作way的定语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "resolve",
+          "phonetic": "/rɪˈzɒlv/",
+          "meaning": "解决、解答",
+          "usage": "较solve更为正式，常用于抽象问题的解决"
+        },
+        {
+          "word": "technology of behavior",
+          "phonetic": "/tekˈnɒlədʒi əv bɪˈheɪvjər/",
+          "meaning": "行为技术",
+          "usage": "指基于行为科学的、用于控制和改善人类行为的技术方法"
+        },
+        {
+          "word": "rejected",
+          "phonetic": "/rɪˈdʒektɪd/",
+          "meaning": "被拒绝、被排斥、被摒弃",
+          "usage": "指行为技术在学术和社会层面遭到抵制和排斥"
+        },
+        {
+          "word": "with it",
+          "phonetic": "/wɪð ɪt/",
+          "meaning": "随之、与之一起",
+          "usage": "with it引出伴随结果，it指代前面整个情况的出现"
+        },
+        {
+          "word": "possibly",
+          "phonetic": "/ˈpɒsəbli/",
+          "meaning": "可能地",
+          "usage": "修饰整个with it结构，表示这一伴随结果的可能性"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "until引导的时间状语从句",
+          "explanation": "until表示'在...之前'或'直到...为止'，从句中的动作resolve尚未发生，主句的动作rejected持续进行",
+          "inSentence": "Until these issues are resolved设定了rejection持续的时间条件"
+        },
+        {
+          "point": "and with it的省略并列结构",
+          "explanation": "and with it possibly the only way...是省略了谓语will continue to be rejected的并列结构，完整形式为and with it (will continue to be rejected) possibly the only way...",
+          "inSentence": "with it possibly the only way to solve our problems省略了谓语，需从主句补回"
+        },
+        {
+          "point": "it的指代",
+          "explanation": "it指代a technology of behavior being rejected这一整件事/情况，而非具体的某个名词",
+          "inSentence": "with it (= the rejection of behavior technology) possibly the only way..."
+        },
+        {
+          "point": "被动语态will continue to be rejected",
+          "explanation": "将来时被动语态的持续形式，表示排斥行为将持续发生",
+          "inSentence": "will continue to be rejected强调排斥状态的延续性"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Until these issues are resolved, / a technology of behavior will continue to be rejected, / and with it / possibly the only way to solve our problems.",
+        "restructuring": "英语Until从句在汉语中用'在...之前'的句式处理。英语and with it的省略结构在汉语中需补回省略的谓语，译为'也将随之被摒弃'。英语it的指代需在翻译中通过'随之'暗示。possibly修饰整个伴随结构，在汉语中置于'可能唯一途径'中。",
+        "techniques": [
+          {
+            "name": "省略补回",
+            "application": "将with it结构中省略的will continue to be rejected补回，译为'也将随之被摒弃'"
+          },
+          {
+            "name": "被动保留",
+            "application": "are resolved译为'得到解决'，will be rejected译为'遭到排斥'，保留被动含义"
+          },
+          {
+            "name": "语序调整",
+            "application": "possibly the only way to solve our problems调整为'解决我们问题的可能唯一途径'，将不定式定语前置"
+          },
+          {
+            "name": "with it处理",
+            "application": "with it译为'随之'，简洁地表达伴随关系，避免冗长的解释"
+          }
+        ],
+        "pitfalls": [
+          "with it结构中省略的谓语未能补回，导致'随之'后缺少动词",
+          "it的指代不清，误将it理解为issues或其他具体名词",
+          "possibly的位置和修饰范围不清，误译为'可能将'而非修饰整个伴随结构",
+          "until误译为'直到'（强调终点），应为'在...之前'（强调持续状态）"
+        ]
+      }
+    }
+  ]
+}

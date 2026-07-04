@@ -42,5 +42,18 @@
   </main>
   <script src="/js/common.js"></script>
   <script src="/js/wordbook.js"></script>
+  <!-- 编辑生词弹窗 -->
+  <div id="edit-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center">
+    <div class="bg-white dark:bg-slate-800 rounded-xl p-6 w-96 shadow-2xl">
+      <h3 class="font-bold mb-4">编辑生词</h3>
+      <input id="edit-word" class="w-full mb-2 px-3 py-2 rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-700" />
+      <input id="edit-pos" class="w-full mb-2 px-3 py-2 rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-700" placeholder="词性（如 adj.）" />
+      <textarea id="edit-translation" class="w-full mb-2 px-3 py-2 rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-700" rows="3" placeholder="释义"></textarea>
+      <div class="flex gap-2 justify-end mt-4">
+        <button id="edit-cancel" class="btn btn-ghost">取消</button>
+        <button id="edit-save" class="btn btn-primary">保存</button>
+      </div>
+    </div>
+  </div>
 </body>
 </html>

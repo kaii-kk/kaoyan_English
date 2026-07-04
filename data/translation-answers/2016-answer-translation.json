@@ -1,0 +1,529 @@
+{
+  "year": 2016,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "我们不必学习如何保持心理健康；它是我们与生俱来的，就像我们的身体知道如何愈合伤口或修复骨折一样。",
+      "structureAnalysis": {
+        "sentencePattern": "并列复合句（由分号连接两个并列分句），第二个分句含方式状语从句",
+        "mainClause": "We don't have to learn how to be mentally healthy; it is built into us",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句（how引导）",
+            "content": "how to be mentally healthy",
+            "function": "作learn的宾语"
+          },
+          {
+            "type": "方式状语从句",
+            "content": "in the same way that our bodies know how to heal a cut or mend a broken bone",
+            "function": "说明built into us的方式"
+          }
+        ],
+        "modifiers": [
+          "into us：介词短语，表示built的方向/对象",
+          "in the same way：介词短语作方式状语",
+          "that引导的从句修饰way，说明具体的方式"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "mentally",
+          "phonetic": "/ˈmentəli/",
+          "meaning": "心理上地；精神上地",
+          "usage": "mentally healthy 心理健康的"
+        },
+        {
+          "word": "built into",
+          "phonetic": "/bɪlt ˈɪntuː/",
+          "meaning": "内置于；与生俱来的",
+          "usage": "be built into sb. 某人与生俱来的/内在于某人的"
+        },
+        {
+          "word": "heal",
+          "phonetic": "/hiːl/",
+          "meaning": "愈合；治愈",
+          "usage": "heal a cut 愈合伤口"
+        },
+        {
+          "word": "mend",
+          "phonetic": "/mend/",
+          "meaning": "修复；修补",
+          "usage": "mend a broken bone 修复骨折"
+        },
+        {
+          "word": "in the same way",
+          "phonetic": "/ɪn ðə seɪm weɪ/",
+          "meaning": "以同样的方式",
+          "usage": "引导类比，说明两者的相似性"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "in the same way that... 方式状语从句",
+          "explanation": "in the same way that... 引导方式状语从句，表示'就像……一样'，用于类比。",
+          "inSentence": "in the same way that our bodies know how to heal a cut or mend a broken bone"
+        },
+        {
+          "point": "分号连接并列分句",
+          "explanation": "分号连接两个语义相关的独立分句，比句号更紧密，比逗号更规范。",
+          "inSentence": "We don't have to learn...; it is built into us..."
+        },
+        {
+          "point": "how + to do 不定式结构",
+          "explanation": "how to be mentally healthy 是'疑问词+不定式'结构，作learn的宾语。",
+          "inSentence": "learn how to be mentally healthy"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "We don't have to learn how to be mentally healthy; / it is built into us / in the same way / that our bodies know how to heal a cut or mend a broken bone. 切分依据：按分号分句和方式状语从句切分。",
+        "restructuring": "英语分号后的it is built into us在汉语中可译为更自然的'与生俱来'的表达；in the same way that...从句在汉语中用'就像……一样'的句式处理，将类比内容前置。",
+        "techniques": [
+          {
+            "name": "意译法",
+            "application": "it is built into us直译为'它被内建于我们之中'，意译为'它是我们与生俱来的'更自然"
+          },
+          {
+            "name": "顺译法",
+            "application": "in the same way that从句按原文顺序译为'就像……一样'"
+          },
+          {
+            "name": "词性转换",
+            "application": "将被动语态is built into转换为主动含义的'与生俱来'"
+          },
+          {
+            "name": "省略重复",
+            "application": "heal a cut or mend a broken bone中两个动词结构对称，汉语中用'愈合伤口或修复骨折'保持简洁"
+          }
+        ],
+        "pitfalls": [
+          "将built into误译为'建造进'而非'内置于/与生俱来的'",
+          "忽视分号连接的并列关系，将两个分句处理为主从关系",
+          "将heal和mend混淆，都译为'治愈'而失去词汇差异",
+          "in the same way that中的that引导的是定语从句修饰way，容易误认为状语从句"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "我们的心理健康并没有真正消失；它就像乌云背后的太阳，可以暂时被遮蔽而看不见，但它完全能够在一瞬间恢复如初。",
+      "structureAnalysis": {
+        "sentencePattern": "并列复合句（分号连接），含比喻和but转折",
+        "mainClause": "Our mental health doesn't really go anywhere; it can be temporarily hidden from view, but it is fully capable of being restored in an instant",
+        "subordinateClauses": [],
+        "modifiers": [
+          "like the sun behind a cloud：介词短语作比喻性状语",
+          "temporarily：副词作状语，修饰hidden",
+          "from view：介词短语，表示'从视野中'",
+          "in an instant：介词短语作时间状语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "go anywhere",
+          "phonetic": "/ɡoʊ ˈeniwer/",
+          "meaning": "消失；离去",
+          "usage": "doesn't go anywhere 没有真正离开/消失"
+        },
+        {
+          "word": "temporarily",
+          "phonetic": "/ˌtempəˈrerəli/",
+          "meaning": "暂时地；临时地",
+          "usage": "temporarily hidden 暂时被遮蔽"
+        },
+        {
+          "word": "hidden from view",
+          "phonetic": "/ˈhɪdn frəm vjuː/",
+          "meaning": "被遮蔽而看不见",
+          "usage": "be hidden from view 从视野中消失/被遮挡"
+        },
+        {
+          "word": "capable of",
+          "phonetic": "/ˈkeɪpəbl əv/",
+          "meaning": "能够……的；有能力的",
+          "usage": "be capable of being restored 能够被恢复"
+        },
+        {
+          "word": "restore",
+          "phonetic": "/rɪˈstɔːr/",
+          "meaning": "恢复；复原",
+          "usage": "be restored 被恢复"
+        },
+        {
+          "word": "in an instant",
+          "phonetic": "/ɪn ən ˈɪnstənt/",
+          "meaning": "一瞬间；顷刻之间",
+          "usage": "强调恢复的速度之快"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "like引导的比喻",
+          "explanation": "like the sun behind a cloud用太阳被云遮挡的比喻来说明心理健康的暂时隐藏。",
+          "inSentence": "like the sun behind a cloud, it can be temporarily hidden from view"
+        },
+        {
+          "point": "被动语态的翻译",
+          "explanation": "can be temporarily hidden和capable of being restored均为被动语态，汉语中可用主动或被动形式表达。",
+          "inSentence": "it can be temporarily hidden from view, but it is fully capable of being restored"
+        },
+        {
+          "point": "but连接转折并列",
+          "explanation": "but连接两个语义转折的分句，强调虽然暂时隐藏但能够恢复。",
+          "inSentence": "it can be temporarily hidden from view, but it is fully capable of being restored"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Our mental health doesn't really go anywhere; / like the sun behind a cloud, / it can be temporarily hidden from view, / but it is fully capable of being restored in an instant. 切分依据：按分号、比喻成分和but转折切分。",
+        "restructuring": "英语分号前后两个分句在汉语中保留分号或改为逗号；like比喻在汉语中用'就像/如同'引出；被动语态hidden from view可译为'被遮蔽'或'看不见'；but转折用'但'保留。",
+        "techniques": [
+          {
+            "name": "意译法",
+            "application": "doesn't really go anywhere译为'并没有真正消失'，将go anywhere的否定含义明确化"
+          },
+          {
+            "name": "被动转主动",
+            "application": "hidden from view译为'被遮蔽而看不见'，半被动半主动的表达更自然"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'如初'补充restored的完整性——'恢复如初'"
+          },
+          {
+            "name": "比喻保留",
+            "application": "保留太阳和乌云的比喻，直译为'乌云背后的太阳'，形象生动"
+          }
+        ],
+        "pitfalls": [
+          "将go anywhere直译为'去任何地方'而非语境中的'消失/离去'",
+          "将fully capable of误译为'完全有能力的'而非'完全能够'",
+          "in an instant误译为'立刻'而非'一瞬间'，失去原文的生动性",
+          "忽视like比喻的完整性，可能遗漏behind a cloud的细节"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "心理健康使我们在别人遇到困难时能以同情之心看待他们，在别人遭受痛苦时能以善意对待他们，并且无论他们是谁都能以无条件的爱去关爱他们。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（SVO），含三个并列的with介词短语和条件状语",
+        "mainClause": "Mental health allows us to view others with sympathy, with kindness, and with unconditional love",
+        "subordinateClauses": [
+          {
+            "type": "条件状语从句",
+            "content": "if they are having troubles",
+            "function": "说明with sympathy的条件"
+          },
+          {
+            "type": "条件状语从句",
+            "content": "if they are in pain",
+            "function": "说明with kindness的条件"
+          },
+          {
+            "type": "让步状语从句",
+            "content": "no matter who they are",
+            "function": "说明with unconditional love的无条件性"
+          }
+        ],
+        "modifiers": [
+          "with sympathy, with kindness, with unconditional love：三个并列的介词短语作方式状语",
+          "if they are having troubles / if they are in pain：条件状语从句",
+          "no matter who they are：让步状语从句"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "sympathy",
+          "phonetic": "/ˈsɪmpəθi/",
+          "meaning": "同情；怜悯",
+          "usage": "view others with sympathy 以同情之心看待他人"
+        },
+        {
+          "word": "kindness",
+          "phonetic": "/ˈkaɪndnəs/",
+          "meaning": "善意；仁慈",
+          "usage": "with kindness 以善意/仁慈"
+        },
+        {
+          "word": "unconditional",
+          "phonetic": "/ˌʌnkənˈdɪʃənl/",
+          "meaning": "无条件的",
+          "usage": "unconditional love 无条件的爱"
+        },
+        {
+          "word": "view",
+          "phonetic": "/vjuː/",
+          "meaning": "看待；看待",
+          "usage": "view others with... 以……的态度看待他人"
+        },
+        {
+          "word": "in pain",
+          "phonetic": "/ɪn peɪn/",
+          "meaning": "处于痛苦之中",
+          "usage": "if they are in pain 如果他们正在遭受痛苦"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "三个并列的with短语",
+          "explanation": "with sympathy, with kindness, and with unconditional love三个介词短语并列，每个都带有自己的条件状语。",
+          "inSentence": "to view others with sympathy..., with kindness..., and with unconditional love..."
+        },
+        {
+          "point": "allow sb. to do sth. 结构",
+          "explanation": "allow后接宾语和不带to的不定式作宾补（此处带to），表示'使某人能够做某事'。",
+          "inSentence": "Mental health allows us to view others..."
+        },
+        {
+          "point": "no matter who引导的让步状语从句",
+          "explanation": "no matter who = whoever，表示'无论谁'，强调无条件性。",
+          "inSentence": "no matter who they are"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Mental health allows us to view others / with sympathy if they are having troubles, / with kindness if they are in pain, / and with unconditional love no matter who they are. 切分依据：按三个并列的with短语及其条件状语切分。",
+        "restructuring": "英语将三个with短语并列放在view others之后，汉语中可将每个with短语与其条件状语组合成独立的分句，形成排比结构；each条件状语从句可前置，使汉语更符合'条件+结果'的语序。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将三个并列的with短语分别译为独立的分句，形成汉语的排比结构"
+          },
+          {
+            "name": "语序调整",
+            "application": "将if条件从句提前至with短语之前，'在别人遇到困难时能以同情之心看待'"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'别人'明确they的指代；增译'去关爱'补充第三个并列成分的动词"
+          },
+          {
+            "name": "排比译法",
+            "application": "三个并列成分采用'在……时能以……'的排比句式，保持节奏一致"
+          }
+        ],
+        "pitfalls": [
+          "三个并列结构翻译时遗漏其中一个",
+          "将having troubles和in pain不加区分地译为相同内容",
+          "no matter who they are中的they指代others，容易混淆",
+          "将unconditional love误译为'无限的爱'而非'无条件的爱'"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "虽然心理健康是我们度过一生的万灵药，但它却极其普通，你会发现它一直在那里指引你做出所有艰难的决定。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（含although让步状语从句和as原因状语从句）",
+        "mainClause": "it is perfectly ordinary",
+        "subordinateClauses": [
+          {
+            "type": "让步状语从句",
+            "content": "Although mental health is the cure-all for living our lives",
+            "function": "表示让步，承认心理健康的重要性"
+          },
+          {
+            "type": "原因状语从句（as引导）",
+            "content": "as you will see that it has been there to direct you through all your difficult decisions",
+            "function": "说明为什么说是'普通的'"
+          },
+          {
+            "type": "宾语从句（that引导）",
+            "content": "that it has been there to direct you through all your difficult decisions",
+            "function": "作see的宾语"
+          }
+        ],
+        "modifiers": [
+          "for living our lives：介词短语作后置定语，修饰cure-all",
+          "through all your difficult decisions：介词短语作状语，修饰direct"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "cure-all",
+          "phonetic": "/kjʊr ɔːl/",
+          "meaning": "万灵药；包治百病的良方",
+          "usage": "the cure-all for living our lives 度过人生的万灵药"
+        },
+        {
+          "word": "perfectly",
+          "phonetic": "/ˈpɜːrfɪktli/",
+          "meaning": "完全地；极其",
+          "usage": "perfectly ordinary 极其普通"
+        },
+        {
+          "word": "ordinary",
+          "phonetic": "/ˈɔːrdneri/",
+          "meaning": "普通的；平凡的",
+          "usage": "与cure-all形成对比，强调心理健康的平凡本质"
+        },
+        {
+          "word": "direct",
+          "phonetic": "/dəˈrekt/",
+          "meaning": "指引；指导",
+          "usage": "direct you through... 指引你度过……"
+        },
+        {
+          "word": "difficult",
+          "phonetic": "/ˈdɪfɪkəlt/",
+          "meaning": "艰难的；困难的",
+          "usage": "difficult decisions 艰难的决定"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "although引导的让步状语从句",
+          "explanation": "although = though，表示'虽然'，引导让步状语从句。注意英语中although和but不能同时使用。",
+          "inSentence": "Although mental health is the cure-all for living our lives"
+        },
+        {
+          "point": "as引导的原因状语从句",
+          "explanation": "as在此处表示'因为'，引导原因状语从句，说明ordinary的原因。",
+          "inSentence": "as you will see that it has been there to direct you..."
+        },
+        {
+          "point": "that引导的宾语从句",
+          "explanation": "that引导的从句作see的宾语。",
+          "inSentence": "you will see that it has been there to direct you through all your difficult decisions"
+        },
+        {
+          "point": "现在完成进行时",
+          "explanation": "has been there表示从过去到现在的持续状态。",
+          "inSentence": "it has been there to direct you through all your difficult decisions"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Although mental health is the cure-all for living our lives, / it is perfectly ordinary / as you will see / that it has been there to direct you through all your difficult decisions. 切分依据：按让步从句、主句、原因从句和宾语从句切分。",
+        "restructuring": "英语although...主句...as...的多层从句结构在汉语中可用'虽然……但……'处理让步关系，as原因从句译为独立短句，用逗号连接；宾语从句融入原因从句一起翻译。",
+        "techniques": [
+          {
+            "name": "对译法",
+            "application": "although...译为'虽然……但……'，保留让步转折关系"
+          },
+          {
+            "name": "分译法",
+            "application": "将as原因从句独立翻译为'你会发现……'，不显式翻译as的因果含义"
+          },
+          {
+            "name": "意译法",
+            "application": "cure-all译为'万灵药'，保留原文的比喻效果"
+          },
+          {
+            "name": "顺译法",
+            "application": "宾语从句的内容按照原文顺序翻译"
+          }
+        ],
+        "pitfalls": [
+          "将although和but同时使用（汉语中'虽然……但是……'可以，但英语中不能）",
+          "将as误译为'当……时候'而非'因为'",
+          "将cure-all误译为'治疗所有疾病'而非'万灵药'",
+          "perfectly ordinary中的perfectly强调程度，容易误译为'完美地普通'"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "正如你将会认识到的那样，认识到心理健康始终可资依赖并懂得信任它，能让我们放慢脚步活在当下，幸福地生活。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（含as引导的非限制性定语从句和动名词短语作主语）",
+        "mainClause": "knowing... and knowing... allow us to slow down to the moment and live life happily",
+        "subordinateClauses": [
+          {
+            "type": "非限制性定语从句（as引导）",
+            "content": "As you will come to see",
+            "function": "修饰整个主句内容"
+          },
+          {
+            "type": "宾语从句（that引导）",
+            "content": "that mental health is always available",
+            "function": "作第一个knowing的宾语"
+          }
+        ],
+        "modifiers": [
+          "knowing that... and knowing to trust it：两个并列的动名词短语作主语",
+          "to slow down to the moment and live life happily：不定式短语作宾语补足语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "come to see",
+          "phonetic": "/kʌm tuː siː/",
+          "meaning": "逐渐认识到；最终理解",
+          "usage": "come to + 动词 表示逐渐发生的过程"
+        },
+        {
+          "word": "available",
+          "phonetic": "/əˈveɪləbl/",
+          "meaning": "可获得的；可资利用的",
+          "usage": "mental health is always available 心理健康始终可以为我们所用"
+        },
+        {
+          "word": "slow down",
+          "phonetic": "/sloʊ daʊn/",
+          "meaning": "放慢；减速",
+          "usage": "slow down to the moment 放慢节奏，专注于当下"
+        },
+        {
+          "word": "trust",
+          "phonetic": "/trʌst/",
+          "meaning": "信任；信赖",
+          "usage": "knowing to trust it 懂得信任它"
+        },
+        {
+          "word": "happily",
+          "phonetic": "/ˈhæpɪli/",
+          "meaning": "幸福地；快乐地",
+          "usage": "live life happily 幸福地生活"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "as引导的非限制性定语从句",
+          "explanation": "as在此处引导非限制性定语从句，指代整个主句内容，意为'正如……'。as从句可放在主句之前或之后。",
+          "inSentence": "As you will come to see"
+        },
+        {
+          "point": "动名词短语作主语",
+          "explanation": "knowing that... and knowing to trust it为两个并列的动名词短语，共同充当句子主语。注意谓语allow为复数形式。",
+          "inSentence": "knowing that mental health is always available and knowing to trust it allow us to..."
+        },
+        {
+          "point": "allow sb. to do sth.",
+          "explanation": "allow后接宾语和不带to的不定式作宾语补足语。",
+          "inSentence": "allow us to slow down to the moment and live life happily"
+        },
+        {
+          "point": "knowing to do 与 knowing that 的区别",
+          "explanation": "knowing that后接从句，表示'认识到某个事实'；knowing to do表示'懂得/知道去做某事'。",
+          "inSentence": "knowing that mental health is always available（认识到……的事实）和knowing to trust it（懂得去信任它）"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "As you will come to see, / knowing that mental health is always available / and knowing to trust it / allow us to slow down to the moment / and live life happily. 切分依据：按as从句、并列主语和并列宾语补足语切分。",
+        "restructuring": "英语as从句置于句首，汉语中保留其位置译为'正如……'；两个并列的动名词主语在汉语中用'认识到……并懂得……'的并列结构处理；slow down to the moment需结合语境意译为'放慢脚步活在当下'。",
+        "techniques": [
+          {
+            "name": "顺译法",
+            "application": "as从句放在句首，按原文顺序翻译"
+          },
+          {
+            "name": "意译法",
+            "application": "slow down to the moment译为'放慢脚步活在当下'，将to the moment的含义具体化"
+          },
+          {
+            "name": "词义选择",
+            "application": "available译为'可资依赖'而非简单的'可获得的'，更符合心理健康语境"
+          },
+          {
+            "name": "对译法",
+            "application": "knowing that...and knowing to...译为'认识到……并懂得……'，保留并列结构的对称性"
+          }
+        ],
+        "pitfalls": [
+          "将as误译为'因为/当'而非'正如'",
+          "混淆knowing that（认识到事实）和knowing to（懂得去做）的含义差异",
+          "将available简单译为'可用的'，在此语境中不够准确",
+          "slow down to the moment不宜直译为'慢下来到这一刻'，需要意译"
+        ]
+      }
+    }
+  ]
+}

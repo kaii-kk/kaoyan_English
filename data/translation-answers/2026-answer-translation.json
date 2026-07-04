@@ -1,0 +1,510 @@
+{
+  "year": 2026,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "追溯这一术语的历史，我们可以看到科学素养的定义是如何随着时间的推移而变化的，这使得在确定科学教育的目标时变得模糊不清。",
+      "structureAnalysis": {
+        "sentencePattern": "现在分词短语作状语 + 主谓宾（SVO）+ 现在分词结果状语",
+        "mainClause": "we can see how the definition of scientific literacy has shifted over time",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "how the definition of scientific literacy has shifted over time",
+            "function": "作see的宾语，说明所看到的内容"
+          }
+        ],
+        "modifiers": [
+          "Tracing the history of the term — 现在分词短语作时间/条件状语，表示在追溯历史的过程中",
+          "muddying the waters when it comes to determining the goals of science education — 现在分词短语作结果状语，说明定义变化带来的后果",
+          "when it comes to determining the goals of science education — when it comes to固定搭配，引出涉及的方面"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "tracing",
+          "phonetic": "/ˈtreɪsɪŋ/",
+          "meaning": "追溯，追踪",
+          "usage": "指回溯性地考察某事物的历史发展脉络"
+        },
+        {
+          "word": "scientific literacy",
+          "phonetic": "/ˌsaɪənˈtɪfɪk ˈlɪtərəsi/",
+          "meaning": "科学素养",
+          "usage": "教育学术语，指公民对科学的基本理解和运用能力"
+        },
+        {
+          "word": "shifted",
+          "phonetic": "/ˈʃɪftɪd/",
+          "meaning": "转变，变化",
+          "usage": "指定义或概念的渐进性改变"
+        },
+        {
+          "word": "muddying the waters",
+          "phonetic": "/ˈmʌdiɪŋ ðə ˈwɔːtərz/",
+          "meaning": "使问题变得模糊/复杂",
+          "usage": "英语习语，比喻使原本清楚的事情变得混乱或难以理解"
+        },
+        {
+          "word": "determining",
+          "phonetic": "/dɪˈtɜːrmɪnɪŋ/",
+          "meaning": "确定，界定",
+          "usage": "指明确和规定某事物的范围或目标"
+        },
+        {
+          "word": "definition",
+          "phonetic": "/ˌdefɪˈnɪʃən/",
+          "meaning": "定义，界定",
+          "usage": "指对概念含义的明确表述"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "现在分词短语作状语",
+          "explanation": "现在分词短语位于句首，表示伴随状况或时间/条件",
+          "inSentence": "Tracing the history of the term 作状语，相当于When we trace the history"
+        },
+        {
+          "point": "现在分词作结果状语",
+          "explanation": "现在分词短语表示主句动作自然产生的结果",
+          "inSentence": "muddying the waters... 表示定义变化所导致的自然结果"
+        },
+        {
+          "point": "when it comes to 固定句型",
+          "explanation": "when it comes to 意为'当涉及/谈到……时'，to后接名词或动名词",
+          "inSentence": "when it comes to determining the goals 引出问题所涉及的具体方面"
+        },
+        {
+          "point": "how引导的宾语从句",
+          "explanation": "how在从句中作方式状语，说明变化的方式",
+          "inSentence": "how the definition has shifted 说明定义是怎样变化的"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Tracing the history of the term, / we can see / how the definition of scientific literacy has shifted over time, / muddying the waters / when it comes to determining the goals of science education. 切分依据：按状语—主句—宾语从句—结果状语层次切分",
+        "restructuring": "英语Tracing分词短语作状语直接前置，汉语保持'追溯……，我们可以看到'的结构；how从句需译为'如何……'保持疑问词引导方式；muddying the waters 习语需译为清晰的汉语表达",
+        "techniques": [
+          {
+            "name": "习语翻译",
+            "application": "muddying the waters 译为'使得……变得模糊不清'，传达使问题复杂化的含义"
+          },
+          {
+            "name": "分译法",
+            "application": "将muddying the waters的结果状语独立为一个短句，用'这使得'连接"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'这一'修饰'术语'使指代更明确"
+          }
+        ],
+        "pitfalls": [
+          "muddying the waters 是习语，不能直译为'把水搅浑'，应译为'使问题变得模糊不清'",
+          "when it comes to 中的to是介词不是不定式标记，后接determining动名词",
+          "the term 指上文的'scientific literacy'，需确保读者理解",
+          "how 引导的是宾语从句而非感叹句，不需要感叹语气"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "回归那种科学素养的理念——它更注重教授科学的本质和运作方式，而非死记硬背科学事实——似乎正是当今社会迫切需要的。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表（SVC），主语为名词化结构，含非限制性定语从句",
+        "mainClause": "A return to that version of scientific literacy seems like something society today desperately needs",
+        "subordinateClauses": [
+          {
+            "type": "非限制性定语从句",
+            "content": "which focused more on teaching what science is and how it works and less on memorizing scientific facts",
+            "function": "补充说明that version of scientific literacy的特征"
+          },
+          {
+            "type": "宾语从句（嵌套于定语从句中）",
+            "content": "what science is and how it works",
+            "function": "作teaching的宾语，说明教授的内容"
+          },
+          {
+            "type": "定语从句（省略that/which）",
+            "content": "society today desperately needs",
+            "function": "修饰something，省略了关系代词"
+          }
+        ],
+        "modifiers": [
+          "desperately — 副词修饰needs，强调需求的迫切程度",
+          "more on... and less on... — 比较结构，说明侧重点的差异"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "return to",
+          "phonetic": "/rɪˈtɜːrn tuː/",
+          "meaning": "回归，回到",
+          "usage": "此处为名词化用法，指回到过去某种做法的主张"
+        },
+        {
+          "word": "focused on",
+          "phonetic": "/ˈfoʊkəst ɒn/",
+          "meaning": "注重，聚焦于",
+          "usage": "指将注意力和精力集中在某方面"
+        },
+        {
+          "word": "memorizing",
+          "phonetic": "/ˈmeməraɪzɪŋ/",
+          "meaning": "记忆，背诵",
+          "usage": "指机械性地记忆和背诵知识"
+        },
+        {
+          "word": "desperately",
+          "phonetic": "/ˈdespərətli/",
+          "meaning": "迫切地，急需地",
+          "usage": "强调需求的紧迫性和强烈程度"
+        },
+        {
+          "word": "version",
+          "phonetic": "/ˈvɜːrʒən/",
+          "meaning": "版本，形式",
+          "usage": "此处指科学素养概念的某个特定历史版本"
+        },
+        {
+          "word": "scientific facts",
+          "phonetic": "/ˌsaɪənˈtɪfɪk fækts/",
+          "meaning": "科学事实",
+          "usage": "指具体的、可记忆的科学知识点"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "非限制性定语从句",
+          "explanation": "which引导的非限制性定语从句对先行词进行补充说明，不限制其范围",
+          "inSentence": "which focused more on teaching... 补充说明那个版本科学素养的侧重点"
+        },
+        {
+          "point": "more...and less...比较结构",
+          "explanation": "more A and less B 表示'更注重A而非B'的比较关系",
+          "inSentence": "more on teaching what science is and how it works and less on memorizing scientific facts 对比两种教育侧重点"
+        },
+        {
+          "point": "名词化主语",
+          "explanation": "A return to that version 将整个动作概念名词化为句子主语",
+          "inSentence": "A return to that version of scientific literacy 作为完整的名词短语作主语"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "A return to that version of scientific literacy, / which focused more on teaching what science is and how it works / and less on memorizing scientific facts, / seems like something / society today desperately needs. 切分依据：按主语—定语从句（两个对比部分）—谓语—定语从句层次切分",
+        "restructuring": "英语非限制性定语从句较长，可用破折号或括号将其从主句中分离出来，避免主语和谓语之间的距离过远；名词化主语A return译为动词性表达'回归'；more...less...比较结构译为'更注重……而非……'",
+        "techniques": [
+          {
+            "name": "名词动词化",
+            "application": "A return 由名词转为动词'回归'，更符合汉语动态表达习惯"
+          },
+          {
+            "name": "分译法（破折号分离）",
+            "application": "用破折号将非限制性定语从句从主句中分离，避免汉语句子过于冗长"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'理念'补充version的隐含意义；增加'死记硬背'强化memorizing的贬义色彩"
+          }
+        ],
+        "pitfalls": [
+          "A return to 是名词短语而非动词祈使句，需理解为'回归……的做法/理念'",
+          "what science is and how it works 是两个并列宾语从句，不能混淆为一个",
+          "seems like something 不能直译为'似乎是某个东西'，应译为'似乎是……的事物'",
+          "desperately 修饰needs表示'迫切地'，不能译为'绝望地'"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "教育工作者提出了让高中生完成详细实验练习的主张，他们认为这类练习的主要益处在于增强逻辑推理能力和观察能力。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ in the belief that引导的状语从句",
+        "mainClause": "Educators advanced the idea",
+        "subordinateClauses": [
+          {
+            "type": "同位语从句",
+            "content": "that such work was beneficial primarily as a way to enhance logical reasoning and observational skills",
+            "function": "作belief的同位语，说明所相信的具体内容"
+          }
+        ],
+        "modifiers": [
+          "of having students complete detailed laboratory exercises in high schools — 介词短语作后置定语，修饰idea",
+          "in the belief that... — 介词短语作状语，说明提出这一主张的信念基础",
+          "primarily — 副词修饰beneficial的程度或侧重点",
+          "as a way to enhance logical reasoning and observational skills — 介词短语说明beneficial的具体体现方式"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "advanced",
+          "phonetic": "/ədˈvænst/",
+          "meaning": "提出，推进",
+          "usage": "此处为动词用法，指提出某种观点或主张"
+        },
+        {
+          "word": "laboratory exercises",
+          "phonetic": "/ˈlæbrətɔːri ˈeksərsaɪzɪz/",
+          "meaning": "实验练习，实验课程",
+          "usage": "指在实验室中进行的教学实践活动"
+        },
+        {
+          "word": "beneficial",
+          "phonetic": "/ˌbenɪˈfɪʃəl/",
+          "meaning": "有益的，有利的",
+          "usage": "指某事物对发展或进步有积极作用"
+        },
+        {
+          "word": "enhance",
+          "phonetic": "/ɪnˈhæns/",
+          "meaning": "增强，提升",
+          "usage": "指使某种能力或品质得到改善和加强"
+        },
+        {
+          "word": "logical reasoning",
+          "phonetic": "/ˈlɒdʒɪkəl ˈriːzənɪŋ/",
+          "meaning": "逻辑推理",
+          "usage": "指运用逻辑规则进行推断和分析的能力"
+        },
+        {
+          "word": "observational skills",
+          "phonetic": "/ˌɒbzərˈveɪʃənəl skɪlz/",
+          "meaning": "观察能力",
+          "usage": "指仔细观察和感知事物细节的能力"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "have sb do sth 结构",
+          "explanation": "have + 宾语 + 动词原形，表示'让某人做某事'的使役结构",
+          "inSentence": "having students complete detailed laboratory exercises 中complete为动词原形"
+        },
+        {
+          "point": "in the belief that 同位语从句",
+          "explanation": "in the belief that 引出信念的具体内容，that从句为belief的同位语",
+          "inSentence": "in the belief that such work was beneficial... 说明教育工作者所持的信念"
+        },
+        {
+          "point": "介词短语多层后置定语",
+          "explanation": "多个介词短语层层后置修饰，形成较长的修饰链",
+          "inSentence": "the idea of having students... in high schools 层层修饰"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Educators advanced the idea / of having students complete detailed laboratory exercises in high schools / in the belief / that such work was beneficial / primarily as a way to enhance logical reasoning and observational skills. 切分依据：按主干—定语—信念状语—同位语从句层次切分",
+        "restructuring": "英语the idea of having... 的长后置定语需前移为'让高中生完成……的主张'；in the belief that需分译为独立短句'他们认为……'；beneficial primarily as a way to 需重组为'主要益处在于……'",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将in the belief that从句拆分为独立短句'他们认为……'，避免句子过长"
+          },
+          {
+            "name": "定语前置",
+            "application": "of having students complete... in high schools 前移为'让高中生完成详细实验练习的'前置定语"
+          },
+          {
+            "name": "词性转换",
+            "application": "advanced 由'先进的'形容词含义转为动词'提出'；belief由名词转为动词'认为'"
+          }
+        ],
+        "pitfalls": [
+          "advanced 容易被误解为形容词'先进的'，此处是动词'提出/推进'",
+          "having students complete 是使役结构'让学生完成'，complete用原形而非to complete",
+          "in high schools 修饰的是having students complete exercises这一活动的场所，不是修饰educators",
+          "primarily修饰的是beneficial的侧重方面，不是修饰整个句子"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "直到20世纪40年代'科学素养'这一短语出现之后，科学才拥有了它所需要的那一有力口号，来引起公众关注并使改善科学教育成为一项重要的国家目标。",
+      "structureAnalysis": {
+        "sentencePattern": "强调句型（It wasn't until...that...）",
+        "mainClause": "It wasn't until... that science had the formidable slogan",
+        "subordinateClauses": [
+          {
+            "type": "时间状语从句",
+            "content": "the phrase 'scientific literacy' came along in the 1940s",
+            "function": "在强调句型中被强调的时间成分"
+          },
+          {
+            "type": "定语从句（省略that/which）",
+            "content": "it needed to command public attention and make improving science education an important national goal",
+            "function": "修饰slogan，省略了关系代词"
+          }
+        ],
+        "modifiers": [
+          "formidable — 形容词修饰slogan，强调口号的强大力量",
+          "to command public attention and make improving science education an important national goal — 不定式短语作目的状语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "came along",
+          "phonetic": "/keɪm əˈlɒŋ/",
+          "meaning": "出现，问世",
+          "usage": "短语动词，指某事物的出现或到来"
+        },
+        {
+          "word": "formidable",
+          "phonetic": "/ˈfɔːrmɪdəbl/",
+          "meaning": "强有力的，令人敬畏的",
+          "usage": "此处形容口号具有强大的号召力和影响力"
+        },
+        {
+          "word": "slogan",
+          "phonetic": "/ˈsloʊɡən/",
+          "meaning": "口号，标语",
+          "usage": "指简洁有力的宣传用语"
+        },
+        {
+          "word": "command",
+          "phonetic": "/kəˈmænd/",
+          "meaning": "赢得，博得",
+          "usage": "此处不是'命令'，而是'赢得/吸引（注意力等）'的含义"
+        },
+        {
+          "word": "national goal",
+          "phonetic": "/ˈnæʃənəl ɡoʊl/",
+          "meaning": "国家目标",
+          "usage": "指在国家层面确立的重要发展目标"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "It wasn't until...that... 强调句型",
+          "explanation": "强调时间状语的固定句型，意为'直到……才……'，that后接主句内容",
+          "inSentence": "It wasn't until the phrase came along in the 1940s that science had... 强调1940年代这一时间点"
+        },
+        {
+          "point": "省略关系代词的定语从句",
+          "explanation": "当关系代词在定语从句中作宾语时可以省略",
+          "inSentence": "the formidable slogan it needed 省略了that/which（作needed的宾语）"
+        },
+        {
+          "point": "make + 宾语 + 宾语补足语",
+          "explanation": "make后接宾语和名词性宾语补足语，表示'使……成为……'",
+          "inSentence": "make improving science education an important national goal 中improving science education为宾语，an important national goal为补语"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "It wasn't until / the phrase 'scientific literacy' came along in the 1940s / that science had the formidable slogan / it needed / to command public attention / and make improving science education an important national goal. 切分依据：按强调句型框架—时间—主句内容—定语—目的层次切分",
+        "restructuring": "英语强调句型It wasn't until...that... 译为'直到……才……'的汉语固定句式；英语定语从句it needed前移为'它所需要的'前置定语；两个并列不定式to command...and make... 译为'来……并……'的目的结构",
+        "techniques": [
+          {
+            "name": "句型转换",
+            "application": "It wasn't until...that... 转为'直到……才……'的汉语强调句式"
+          },
+          {
+            "name": "定语前置",
+            "application": "it needed 前移为'它所需要的'，修饰'口号'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'这一'修饰'短语'使表达更自然；增加'来'连接目的关系"
+          }
+        ],
+        "pitfalls": [
+          "It wasn't until...that... 是强调句型，不能译为'直到……都没有'",
+          "command 在此是'赢得/博得'的含义，不是'命令'",
+          "formidable 修饰slogan时意为'强有力的'，不是'可怕的'",
+          "make improving science education an important national goal 中improving science education是动名词短语作宾语，不是现在分词"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "美国对科学素养的高度关注最初源于第二次世界大战期间科学技术的關鍵作用，以及人们所认识到的美国军人知识素养方面的不足。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓（不及物动词+介词短语）",
+        "mainClause": "The intense focus on scientific literacy in the United States originally grew out of...",
+        "subordinateClauses": [],
+        "modifiers": [
+          "on scientific literacy — 介词短语作focus的后置定语，说明关注的对象",
+          "in the United States — 介词短语修饰focus，说明地域范围",
+          "intense — 形容词修饰focus，强调关注的强度",
+          "originally — 副词修饰grew out of，说明时间上的起源",
+          "the critical role of science and technology during World War II — 介词out of的宾语1",
+          "the perceived deficiencies of American soldiers — as well as连接的宾语2"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "intense focus",
+          "phonetic": "/ɪnˈtens ˈfoʊkəs/",
+          "meaning": "高度关注，强烈聚焦",
+          "usage": "指对某事物投入极大的关注和重视"
+        },
+        {
+          "word": "grew out of",
+          "phonetic": "/ɡruː aʊt əv/",
+          "meaning": "源于，产生于",
+          "usage": "短语动词，表示某事物从某种原因或背景中产生"
+        },
+        {
+          "word": "critical role",
+          "phonetic": "/ˈkrɪtɪkəl roʊl/",
+          "meaning": "关键作用",
+          "usage": "指在某一过程中发挥的至关重要的功能"
+        },
+        {
+          "word": "perceived",
+          "phonetic": "/pərˈsiːvd/",
+          "meaning": "被认识到的，被察觉的",
+          "usage": "过去分词作定语，强调被人们所感知到的（未必是客观事实）"
+        },
+        {
+          "word": "deficiencies",
+          "phonetic": "/dɪˈfɪʃənsiz/",
+          "meaning": "不足，缺陷",
+          "usage": "指缺乏或不够充分的状态，此处指军人科学知识方面的不足"
+        },
+        {
+          "word": "as well as",
+          "phonetic": "/æz wel æz/",
+          "meaning": "以及，和",
+          "usage": "连接两个并列成分，表示附加关系"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "grow out of 短语动词",
+          "explanation": "grow out of 表示'从……中产生/发展而来'，强调因果或起源关系",
+          "inSentence": "grew out of the critical role... as well as the perceived deficiencies 说明关注的两个根源"
+        },
+        {
+          "point": "as well as 并列结构",
+          "explanation": "as well as 连接两个并列的名词短语作介词宾语",
+          "inSentence": "the critical role... as well as the perceived deficiencies 并列作out of的宾语"
+        },
+        {
+          "point": "过去分词作前置定语",
+          "explanation": "过去分词perceived修饰deficiencies，表示被动含义",
+          "inSentence": "the perceived deficiencies 指'被人们认识到的/被察觉的不足'"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The intense focus on scientific literacy in the United States / originally grew out of / the critical role of science and technology during World War II, / as well as / the perceived deficiencies of American soldiers. 切分依据：按主语—谓语—原因1—并列连接—原因2层次切分",
+        "restructuring": "英语主语The intense focus on scientific literacy in the United States需按汉语习惯调整为'美国对科学素养的高度关注'（地点定语前移）；grow out of译为'源于'；perceived deficiencies需增加'人们所认识到的'使含义更清晰",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "in the United States从后置定语前移为前置修饰：'美国对科学素养的高度关注'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'人们所认识到的'使perceived的含义更加明确；增加'知识素养方面的'补充deficiencies的具体内容"
+          },
+          {
+            "name": "词性转换",
+            "application": "focus由名词转为动词含义'关注'，使汉语表达更自然流畅"
+          }
+        ],
+        "pitfalls": [
+          "grew out of 容易被误译为'长大了'，此处含义是'源于/产生于'",
+          "perceived deficiencies 中perceived强调'被人们认识到的'，不是'明显的'",
+          "deficiencies of American soldiers 容易被误译为'士兵的缺点'，实际指'军人科学知识方面的不足'",
+          "as well as 连接的两个宾语共享同一个介词out of，不是独立的句子成分"
+        ]
+      }
+    }
+  ]
+}

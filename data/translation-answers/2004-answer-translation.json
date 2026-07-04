@@ -1,0 +1,499 @@
+{
+  "year": 2004,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "希腊人认为，语言的结构与思维过程有着某种联系，这一观点早在人们认识到语言的多样性之前就已经在欧洲根深蒂固了。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾(SVO) + 宾语从句 + 非限制性定语从句",
+        "mainClause": "The Greeks assumed that...",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "that the structure of language had some connection with the process of thought",
+            "function": "作assumed的宾语，说明希腊人所认为的内容"
+          },
+          {
+            "type": "非限制性定语从句",
+            "content": "which took root in Europe long before people realized how diverse languages could be",
+            "function": "修饰前面整个宾语从句所表达的观点，即'语言结构与思维过程有联系'这一观点"
+          },
+          {
+            "type": "宾语从句（嵌套于时间状语从句中）",
+            "content": "how diverse languages could be",
+            "function": "作realized的宾语，说明人们认识到的内容"
+          }
+        ],
+        "modifiers": [
+          "long before：时间状语，表示'早在……之前'",
+          "in Europe：地点状语，修饰took root"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "assume",
+          "phonetic": "/əˈsjuːm/",
+          "meaning": "认为，假定",
+          "usage": "此处意为'认为、以为'，带有未经证实的意味"
+        },
+        {
+          "word": "take root",
+          "phonetic": "/teɪk ruːt/",
+          "meaning": "扎根，根深蒂固",
+          "usage": "比喻用法，指思想、观念等被广泛接受并深入人心的"
+        },
+        {
+          "word": "connection",
+          "phonetic": "/kəˈnekʃən/",
+          "meaning": "联系，关联",
+          "usage": "connection with sth. 表示'与……的联系'"
+        },
+        {
+          "word": "diverse",
+          "phonetic": "/daɪˈvɜːrs/",
+          "meaning": "多样的，不同的",
+          "usage": "强调差异性和多样性"
+        },
+        {
+          "word": "process",
+          "phonetic": "/ˈprɒses/",
+          "meaning": "过程",
+          "usage": "the process of thought 思维过程"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "which引导的非限制性定语从句指代前面整个句子",
+          "explanation": "which可以指代前面整个句子或从句所表达的内容，而非仅指代某个名词",
+          "inSentence": "which指代的是'the structure of language had some connection with the process of thought'这一观点"
+        },
+        {
+          "point": "long before引导的时间状语从句",
+          "explanation": "long before表示'早在……之前'，强调时间差距之大",
+          "inSentence": "long before people realized how diverse languages could be"
+        },
+        {
+          "point": "how引导的宾语从句",
+          "explanation": "how + adj. + S + V结构作宾语，表示感叹或程度",
+          "inSentence": "how diverse languages could be 作realized的宾语"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The Greeks assumed / that the structure of language had some connection with the process of thought, / which took root in Europe / long before people realized / how diverse languages could be.",
+        "restructuring": "英文which非限制性定语从句指代前面整个宾语从句的内容；中文翻译时将which所指代的内容用'这一观点'来概括，并另起一个分句，形成'希腊人认为……，这一观点……'的并列结构。",
+        "techniques": [
+          {
+            "name": "增译法",
+            "application": "增加了'这一观点'来概括which所指代的内容，使中文表达更清晰"
+          },
+          {
+            "name": "分译法",
+            "application": "将which引导的非限制性定语从句拆分为独立分句，避免过长的定语"
+          },
+          {
+            "name": "语序调整",
+            "application": "long before译为'早在……之前'，将时间状语从句提前至中文句首位置"
+          }
+        ],
+        "pitfalls": [
+          "which指代的是整个宾语从句的观点，而非仅指'the process of thought'，理解错误会导致译文逻辑混乱",
+          "took root不宜直译为'生根'，应译为'根深蒂固'或'扎下根来'",
+          "long before强调时间差距大，不宜简单译为'在……之前'"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "我们应当感激他们，因为其中一些语言此后已经消亡了，这是由于说这些语言的民族或是灭绝了，或是被同化了，从而丧失了他们的母语。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表(SVC) + 原因状语从句 + 原因状语从句（嵌套）",
+        "mainClause": "We are obliged to them",
+        "subordinateClauses": [
+          {
+            "type": "原因状语从句",
+            "content": "because some of these languages have since vanished",
+            "function": "说明我们感激他们的原因"
+          },
+          {
+            "type": "原因状语从句（嵌套）",
+            "content": "as the peoples who spoke them died out or became assimilated and lost their native languages",
+            "function": "进一步解释语言消亡的原因"
+          },
+          {
+            "type": "定语从句",
+            "content": "who spoke them",
+            "function": "修饰peoples，说明是哪些民族"
+          }
+        ],
+        "modifiers": [
+          "since：副词，意为'此后、从那以后'，修饰have vanished",
+          "or：连接两个并列的谓语died out和became assimilated"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "be obliged to",
+          "phonetic": "/əˈblaɪdʒd/",
+          "meaning": "感激，感谢",
+          "usage": "be obliged to sb. 表示'感激某人'，为正式用语"
+        },
+        {
+          "word": "vanish",
+          "phonetic": "/ˈvænɪʃ/",
+          "meaning": "消亡，消失",
+          "usage": "指完全消失，不复存在，比disappear更强调彻底性"
+        },
+        {
+          "word": "die out",
+          "phonetic": "/daɪ aʊt/",
+          "meaning": "灭绝，消亡",
+          "usage": "指种族、物种、习俗等逐渐灭绝或消失"
+        },
+        {
+          "word": "assimilate",
+          "phonetic": "/əˈsɪmɪleɪt/",
+          "meaning": "同化",
+          "usage": "指一个民族或文化群体被另一个所吸收融合"
+        },
+        {
+          "word": "peoples",
+          "phonetic": "/ˈpiːpəlz/",
+          "meaning": "民族，种族",
+          "usage": "people作'民族'解时为可数名词，复数形式为peoples"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "because与as的双重因果结构",
+          "explanation": "because引出第一层原因（语言消亡），as引出第二层原因（民族灭绝或被同化），形成因果链",
+          "inSentence": "because some of these languages have since vanished, as the peoples... died out..."
+        },
+        {
+          "point": "who引导的定语从句",
+          "explanation": "who引导限制性定语从句修饰peoples",
+          "inSentence": "the peoples who spoke them = 说这些语言的民族"
+        },
+        {
+          "point": "并列谓语结构",
+          "explanation": "or连接两个并列的谓语动词短语，表示两种可能的情况",
+          "inSentence": "died out or became assimilated and lost their native languages"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "We are obliged to them / because some of these languages have since vanished, / as the peoples who spoke them / died out or became assimilated / and lost their native languages.",
+        "restructuring": "英文为因果关系的多层嵌套结构（A because B, as C）；中文翻译时保持因果链的逻辑顺序，用'因为'和'这是由于'分别引出两层原因，层次清晰。",
+        "techniques": [
+          {
+            "name": "词义选择",
+            "application": "obliged to译为'感激'而非'有义务'，根据上下文Boas和Sapir记录了这些语言，故此处表示感恩"
+          },
+          {
+            "name": "分译法",
+            "application": "将as引导的原因从句用'这是由于'单独引出，避免一个句子中出现两个'因为'"
+          },
+          {
+            "name": "增译法",
+            "application": "在'丧失了母语'前增加'从而'，体现因果逻辑关系"
+          }
+        ],
+        "pitfalls": [
+          "be obliged to在此处意为'感激'而非'有义务'，需根据上下文判断",
+          "peoples指'民族'而非'人们'，不可混用",
+          "since在此处为副词'此后'而非连词'自从'"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "这些新近被描述的语言常常与已经被充分研究的欧洲和东南亚的语言如此显著地不同，以至于一些学者甚至指责博厄斯和萨丕尔伪造了他们的数据资料。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表(SVC) + so...that...结果状语从句",
+        "mainClause": "The newly described languages were often so strikingly different from the well studied languages of Europe and Southeast Asia",
+        "subordinateClauses": [
+          {
+            "type": "结果状语从句",
+            "content": "that some scholars even accused Boas and Sapir of fabricating their data",
+            "function": "表示'如此不同'所导致的结果"
+          }
+        ],
+        "modifiers": [
+          "newly described：过去分词短语修饰languages，newly修饰described",
+          "strikingly：副词修饰different，表示'显著地'",
+          "well studied：过去分词短语修饰languages，well修饰studied",
+          "of Europe and Southeast Asia：介词短语作后置定语修饰languages"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "describe",
+          "phonetic": "/dɪˈskraɪb/",
+          "meaning": "描述，记述",
+          "usage": "在语言学语境中指对语言进行系统的描述和记录"
+        },
+        {
+          "word": "strikingly",
+          "phonetic": "/ˈstraɪkɪŋli/",
+          "meaning": "显著地，引人注目地",
+          "usage": "强调差异之大，令人惊讶"
+        },
+        {
+          "word": "accuse...of...",
+          "phonetic": "/əˈkjuːz/",
+          "meaning": "指责……做了……",
+          "usage": "accuse sb. of doing sth. 是固定搭配"
+        },
+        {
+          "word": "fabricate",
+          "phonetic": "/ˈfæbrɪkeɪt/",
+          "meaning": "伪造，捏造",
+          "usage": "指编造虚假的数据、证据等，含贬义"
+        },
+        {
+          "word": "data",
+          "phonetic": "/ˈdeɪtə/",
+          "meaning": "数据，资料",
+          "usage": "学术用语，指研究中使用的事实和数字"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "so...that...结构",
+          "explanation": "so + 形容词/副词 + that从句，表示'如此……以至于……'，that从句为结果状语从句",
+          "inSentence": "so strikingly different... that some scholars even accused...，差异如此之大以至于学者指责他们造假"
+        },
+        {
+          "point": "过去分词作前置定语",
+          "explanation": "过去分词短语修饰名词，表示被动完成的含义",
+          "inSentence": "newly described languages（新近被描述的语言）；well studied languages（被充分研究过的语言）"
+        },
+        {
+          "point": "accuse sb. of doing sth.句型",
+          "explanation": "固定搭配，表示'指控/指责某人做了某事'",
+          "inSentence": "accused Boas and Sapir of fabricating their data"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The newly described languages / were often so strikingly different / from the well studied languages of Europe and Southeast Asia / that some scholars even accused Boas and Sapir / of fabricating their data.",
+        "restructuring": "英文so...that...结构直接对应中文'如此……以至于……'；newly described和well studied这两个过去分词短语直接前置翻译。整体语序与英文基本一致。",
+        "techniques": [
+          {
+            "name": "直译法",
+            "application": "so...that...结构直接对应中文'如此……以至于……'，保留原文的因果逻辑"
+          },
+          {
+            "name": "定语前置",
+            "application": "well studied languages of Europe and Southeast Asia译为'已经被充分研究的欧洲和东南亚的语言'，将后置定语提前"
+          },
+          {
+            "name": "增译法",
+            "application": "增加了'已经'来体现well studied中的完成含义"
+          }
+        ],
+        "pitfalls": [
+          "strikingly different不能译为' striking的不同'，应译为'显著地不同'或'有如此显著的不同'",
+          "fabricating译为'伪造'而非'制造'，注意其贬义色彩",
+          "newly described指'新近被描述'，不要译为' newly描述'"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "由于对语言与思维的关系感兴趣，沃尔夫提出了这样一种观点，即在一个社会中，语言的结构决定着习惯性思维的结构。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾(SVO) + 现在分词短语作原因状语 + 同位语从句",
+        "mainClause": "Whorf developed the idea",
+        "subordinateClauses": [
+          {
+            "type": "同位语从句",
+            "content": "that the structure of language determines the structure of habitual thought in a society",
+            "function": "解释说明the idea的具体内容"
+          }
+        ],
+        "modifiers": [
+          "Being interested in the relationship of language and thought：现在分词短语作原因状语，说明沃尔夫提出该观点的原因",
+          "of language and thought：介词短语修饰relationship",
+          "of habitual thought：介词短语修饰structure",
+          "in a society：介词短语修饰habitual thought或整个从句"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "develop",
+          "phonetic": "/dɪˈveləp/",
+          "meaning": "提出，发展（观点、理论）",
+          "usage": "此处不是'发展'的一般义，而是指'提出、形成（观点）'"
+        },
+        {
+          "word": "determines",
+          "phonetic": "/dɪˈtɜːrmɪnz/",
+          "meaning": "决定，确定",
+          "usage": "在此表示因果关系，即语言结构对思维结构具有决定性影响"
+        },
+        {
+          "word": "habitual",
+          "phonetic": "/həˈbɪtʃuəl/",
+          "meaning": "习惯性的",
+          "usage": "修饰thought，指人们习惯性的思维方式"
+        },
+        {
+          "word": "relationship",
+          "phonetic": "/rɪˈleɪʃənʃɪp/",
+          "meaning": "关系，联系",
+          "usage": "指语言与思维之间的相互关系"
+        },
+        {
+          "word": "idea",
+          "phonetic": "/aɪˈdɪə/",
+          "meaning": "观点，见解",
+          "usage": "此处指学术观点或理论主张"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "现在分词短语作原因状语",
+          "explanation": "Being + 形容词/过去分词 + 介词短语，置于句首表示原因，相当于because引导的从句",
+          "inSentence": "Being interested in... = Because he was interested in..."
+        },
+        {
+          "point": "that引导的同位语从句",
+          "explanation": "that从句紧跟在抽象名词idea之后，解释说明该名词的具体内容，区别于定语从句",
+          "inSentence": "the idea that the structure of language determines... that从句完整，不缺成分，是同位语从句"
+        },
+        {
+          "point": "主谓宾结构中的学术表达",
+          "explanation": "develop the idea that... 是学术英语中常用的表达，表示提出某一理论或观点",
+          "inSentence": "Whorf developed the idea that..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Being interested in the relationship of language and thought, / Whorf developed the idea / that the structure of language determines / the structure of habitual thought in a society.",
+        "restructuring": "英文以现在分词短语开头作原因状语；中文用'由于'明确表达因果关系，将分词短语转化为原因状语从句。同位语从句用'即'引出，保持学术文体风格。",
+        "techniques": [
+          {
+            "name": "增译法",
+            "application": "增加了'由于'来显化Being interested in所隐含的因果关系"
+          },
+          {
+            "name": "增译法",
+            "application": "增加了'这样一种观点'来引出同位语从句，使表达更清晰"
+          },
+          {
+            "name": "词义选择",
+            "application": "developed译为'提出'而非'发展'，更符合学术语境"
+          }
+        ],
+        "pitfalls": [
+          "Being interested in...是原因状语而非时间状语，不可译为'当……时'",
+          "that引导的是同位语从句而非定语从句，因为that从句是完整的，不缺任何成分",
+          "determines在此表示'决定'（强因果关系），不宜弱化为'影响'"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "沃尔夫逐渐相信某种语言决定论，该理论以其极端的形式认为，语言禁锢了思维，而且一种语言中的语法模式能对一个社会的文化产生深远的影响。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾(SVO) + 定语从句 + 宾语从句（并列）",
+        "mainClause": "Whorf came to believe in a sort of linguistic determinism",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which, in its strongest form, states that...and that...",
+            "function": "修饰linguistic determinism，说明该理论的内容"
+          },
+          {
+            "type": "宾语从句1（嵌套于定语从句中）",
+            "content": "that language imprisons the mind",
+            "function": "作states的第一个宾语从句"
+          },
+          {
+            "type": "宾语从句2（嵌套于定语从句中）",
+            "content": "that the grammatical patterns in a language can produce far-reaching consequences for the culture of a society",
+            "function": "作states的第二个宾语从句"
+          }
+        ],
+        "modifiers": [
+          "in its strongest form：插入语，修饰定语从句的谓语states",
+          "far-reaching：复合形容词修饰consequences，意为'深远的'",
+          "of a society：介词短语修饰culture"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "come to believe",
+          "phonetic": "/kʌm tuː bɪˈliːv/",
+          "meaning": "逐渐相信",
+          "usage": "come to do sth. 表示经过一段时间后逐渐开始做某事"
+        },
+        {
+          "word": "linguistic determinism",
+          "phonetic": "/lɪŋˈɡwɪstɪk dɪˈtɜːrmɪnɪzəm/",
+          "meaning": "语言决定论",
+          "usage": "语言学术语，认为语言结构决定思维方式"
+        },
+        {
+          "word": "imprison",
+          "phonetic": "/ɪmˈprɪzən/",
+          "meaning": "禁锢，束缚",
+          "usage": "此处为比喻用法，指语言对思维的限制"
+        },
+        {
+          "word": "far-reaching",
+          "phonetic": "/ˌfɑːr ˈriːtʃɪŋ/",
+          "meaning": "深远的，影响广泛的",
+          "usage": "复合形容词，常用于修饰consequences, effects, impact等"
+        },
+        {
+          "word": "grammatical patterns",
+          "phonetic": "/ɡrəˈmætɪkəl ˈpætərnz/",
+          "meaning": "语法模式",
+          "usage": "指语言中的语法结构和规则体系"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "come to do结构",
+          "explanation": "come + to + 动词原形，表示经过一个过程后'逐渐、终于'做某事",
+          "inSentence": "came to believe = 逐渐相信，表明沃尔夫的观点是逐步形成的"
+        },
+        {
+          "point": "which引导的定语从句中包含两个并列的宾语从句",
+          "explanation": "states后面有两个that引导的宾语从句，由and连接",
+          "inSentence": "states that language imprisons the mind, and that the grammatical patterns..."
+        },
+        {
+          "point": "插入语",
+          "explanation": "in its strongest form用逗号隔开作为插入语，修饰定语从句",
+          "inSentence": "which, in its strongest form, states... 插入语说明了是以何种形式来表述的"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Whorf came to believe in / a sort of linguistic determinism / which, in its strongest form, / states that language imprisons the mind, / and that the grammatical patterns in a language / can produce far-reaching consequences / for the culture of a society.",
+        "restructuring": "英文定语从句which...states...that...and that...结构较长；中文翻译时用'该理论'指代which所指的内容，另起一个分句来翻译定语从句，两个宾语从句分别译出。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将which引导的定语从句拆分为独立分句'该理论以其极端的形式认为……'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加了'该理论'来替代which，使中文衔接更自然"
+          },
+          {
+            "name": "词义选择",
+            "application": "imprisons译为'禁锢'而非'监禁'，符合比喻语境"
+          },
+          {
+            "name": "语序调整",
+            "application": "far-reaching consequences for the culture of a society译为'对一个社会的文化产生深远的影响'，将for短语转化为动词宾语"
+          }
+        ],
+        "pitfalls": [
+          "come to believe表示'逐渐相信'，不可简单译为'相信'而忽略过程性",
+          "in its strongest form指'以其极端形式'，不可译为'以最强大的形式'",
+          "imprisons在此是比喻用法'禁锢'，不可直译为'关进监狱'"
+        ]
+      }
+    }
+  ]
+}

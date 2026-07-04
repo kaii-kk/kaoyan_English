@@ -1,0 +1,517 @@
+{
+  "year": 2015,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "这场由强大而多元的动机所驱动的移民运动，在一片荒野之上建立起了一个国家，并以其固有特性塑造了一个未知大陆的性格与命运。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（SVO），含过去分词短语作定语和并列谓语",
+        "mainClause": "This movement built a nation out of a wilderness and shaped the character and destiny of an uncharted continent",
+        "subordinateClauses": [],
+        "modifiers": [
+          "driven by powerful and diverse motivations：过去分词短语作后置定语（或原因状语），修饰This movement",
+          "out of a wilderness：介词短语作状语，表示'从荒野之中'",
+          "by its nature：插入语，意为'就其本质而言/以其固有特性'",
+          "of an uncharted continent：介词短语作后置定语，修饰character and destiny"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "movement",
+          "phonetic": "/ˈmuːvmənt/",
+          "meaning": "运动；迁移运动",
+          "usage": "此处指前文提到的移民潮（a tide of emigration）"
+        },
+        {
+          "word": "motivation",
+          "phonetic": "/ˌmoʊtɪˈveɪʃn/",
+          "meaning": "动机；动因",
+          "usage": "powerful and diverse motivations 强大而多元的动机"
+        },
+        {
+          "word": "wilderness",
+          "phonetic": "/ˈwɪldərnəs/",
+          "meaning": "荒野；荒地",
+          "usage": "指未被开发的北美大陆"
+        },
+        {
+          "word": "destiny",
+          "phonetic": "/ˈdestəni/",
+          "meaning": "命运；宿命",
+          "usage": "the destiny of a continent 一个大陆的命运"
+        },
+        {
+          "word": "uncharted",
+          "phonetic": "/ʌnˈtʃɑːrtɪd/",
+          "meaning": "未知的；未经探索的",
+          "usage": "an uncharted continent 一个未被探索的大陆"
+        },
+        {
+          "word": "diverse",
+          "phonetic": "/daɪˈvɜːrs/",
+          "meaning": "多样的；不同的",
+          "usage": "diverse motivations 各种各样的动机"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "过去分词短语作后置定语/状语",
+          "explanation": "driven by powerful and diverse motivations为过去分词短语，既可视为修饰movement的后置定语，也可理解为表原因的状语。",
+          "inSentence": "This movement, driven by powerful and diverse motivations, built..."
+        },
+        {
+          "point": "并列谓语",
+          "explanation": "and连接两个并列的谓语动词built和shaped，共用主语This movement。",
+          "inSentence": "built a nation... and... shaped the character and destiny..."
+        },
+        {
+          "point": "插入语by its nature",
+          "explanation": "by its nature作为插入成分，对shaped这一动作进行限定，表示'就其本质而言'。",
+          "inSentence": "and, by its nature, shaped the character and destiny..."
+        },
+        {
+          "point": "build...out of... 结构",
+          "explanation": "build sth. out of sth. 表示'用……建造/建立'，强调从无到有的过程。",
+          "inSentence": "built a nation out of a wilderness 在一片荒野上建立起一个国家"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "This movement, / driven by powerful and diverse motivations, / built a nation out of a wilderness / and, by its nature, / shaped the character and destiny of an uncharted continent. 切分依据：按过去分词短语、并列谓语和插入语切分。",
+        "restructuring": "英语将driven by...作为后置修饰放在主语后，汉语中将其提前译为前置定语'由……所驱动的'；by its nature作为插入语，汉语中可融入句子结构；两个并列谓语built和shaped在汉语中用'并'连接。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将过去分词短语driven by...从主语后置位置调整到汉语的前置定语位置"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'移民'二字明确This movement的具体所指（移民运动）"
+          },
+          {
+            "name": "词性转换",
+            "application": "将by its nature（介词短语）译为'以其固有特性'，转换为动词性表达"
+          },
+          {
+            "name": "意译法",
+            "application": "out of a wilderness译为'在一片荒野之上'，更符合汉语表达习惯"
+          }
+        ],
+        "pitfalls": [
+          "将movement泛化译为'运动'而未结合上下文译为'移民运动/迁移运动'",
+          "将by its nature误译为'自然地'而非'就其本质而言'",
+          "将uncharted误译为'未经绘制的'而非'未被探索的/未知的'",
+          "忽视built和shaped为并列谓语，可能遗漏shaped的翻译"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "美国是两种主要力量作用的产物——一是带着各自不同的思想、习俗和民族特征而来的欧洲各族人民的移民，二是对这些特征加以改变的一个新国家的影响。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表结构（SVC），破折号后为同位语解释",
+        "mainClause": "The United States is the product of two principal forces",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which modified these traits",
+            "function": "修饰a new country，说明新国家对这些特征产生了影响"
+          }
+        ],
+        "modifiers": [
+          "of two principal forces：介词短语作后置定语，修饰product",
+          "破折号后的两部分为two principal forces的同位语",
+          "with their varied ideas, customs, and national characteristics：介词短语作定语/状语，修饰European peoples或immigration",
+          "of a new country：介词短语作后置定语，修饰impact"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "principal",
+          "phonetic": "/ˈprɪnsəpl/",
+          "meaning": "主要的；首要的",
+          "usage": "two principal forces 两种主要力量"
+        },
+        {
+          "word": "immigration",
+          "phonetic": "/ˌɪmɪˈɡreɪʃn/",
+          "meaning": "移民；移居",
+          "usage": "the immigration of European peoples 欧洲各族人民的移民"
+        },
+        {
+          "word": "varied",
+          "phonetic": "/ˈverid/",
+          "meaning": "各种各样的；多样的",
+          "usage": "varied ideas, customs, and national characteristics 不同的思想、习俗和民族特征"
+        },
+        {
+          "word": "impact",
+          "phonetic": "/ˈɪmpækt/",
+          "meaning": "影响；冲击",
+          "usage": "the impact of a new country 一个新国家的影响/冲击"
+        },
+        {
+          "word": "modify",
+          "phonetic": "/ˈmɑːdɪfaɪ/",
+          "meaning": "修改；改变；修正",
+          "usage": "modified these traits 改变了这些特征"
+        },
+        {
+          "word": "trait",
+          "phonetic": "/treɪt/",
+          "meaning": "特征；特性",
+          "usage": "these traits指代前文的ideas, customs, and national characteristics"
+        },
+        {
+          "word": "custom",
+          "phonetic": "/ˈkʌstəm/",
+          "meaning": "习俗；风俗",
+          "usage": "与ideas和national characteristics并列"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "破折号引出同位语",
+          "explanation": "破折号后的内容是对two principal forces的具体解释，即两种力量分别是什么。",
+          "inSentence": "two principal forces - the immigration... and the impact..."
+        },
+        {
+          "point": "which引导的定语从句",
+          "explanation": "which指代a new country，在从句中作主语。",
+          "inSentence": "a new country which modified these traits"
+        },
+        {
+          "point": "with介词短语的修饰对象",
+          "explanation": "with their varied ideas, customs, and national characteristics修饰European peoples，说明他们带着这些特征而来。",
+          "inSentence": "European peoples with their varied ideas, customs, and national characteristics"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The United States is the product of two principal forces / - the immigration of European peoples / with their varied ideas, customs, and national characteristics / and the impact of a new country / which modified these traits. 切分依据：按破折号同位语、介词短语和定语从句切分。",
+        "restructuring": "英语破折号后的两种力量用and连接，汉语中可用'一是……二是……'的结构使层次更清晰；with介词短语在英语中后置于European peoples，汉语中可提前为'带着……的欧洲各族人民'；which定语从句较短，可融入先行词一起翻译。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将破折号后的两种力量分别用'一是''二是'引出，使并列关系更清晰"
+          },
+          {
+            "name": "语序调整",
+            "application": "将with介词短语提前至European peoples之前，译为'带着……而来的欧洲各族人民'"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'作用的'修饰'产物'，使product of two principal forces的含义更完整"
+          },
+          {
+            "name": "代词还原",
+            "application": "将these traits还原为其所指内容'这些特征'，确保读者能理解指代关系"
+          }
+        ],
+        "pitfalls": [
+          "两种力量的并列关系处理不清，导致句子结构混乱",
+          "将with their varied ideas...误认为是修饰immigration的状语而非修饰European peoples的定语",
+          "将modified误译为'修改'而非'改变/改造'",
+          "将impact of a new country理解为'对新国家的影响'而非'新国家所产生的影响'"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "但是，美国特有的地理条件的力量、不同民族群体之间的相互作用，以及在一个原始的新大陆上维持旧世界生活方式的巨大困难，引起了重大的变革。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（SVO），主语为三个并列的名词短语",
+        "mainClause": "the force... the interplay... and the sheer difficulty... caused significant changes",
+        "subordinateClauses": [],
+        "modifiers": [
+          "of geographic conditions peculiar to America：介词短语作后置定语，修饰the force",
+          "peculiar to America：形容词短语作后置定语，修饰geographic conditions",
+          "of the varied national groups upon one another：介词短语修饰the interplay",
+          "of maintaining old-world ways in a raw, new continent：动名词短语作后置定语，修饰difficulty",
+          "in a raw, new continent：介词短语作地点状语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "peculiar to",
+          "phonetic": "/pɪˈkjuːliər tuː/",
+          "meaning": "……特有的；……独有的",
+          "usage": "peculiar to America 美国特有的"
+        },
+        {
+          "word": "interplay",
+          "phonetic": "/ˈɪntərpleɪ/",
+          "meaning": "相互作用；相互影响",
+          "usage": "the interplay of... upon one another 不同群体之间的相互作用"
+        },
+        {
+          "word": "sheer",
+          "phonetic": "/ʃɪr/",
+          "meaning": "纯粹的；十足的；（程度）极大的",
+          "usage": "the sheer difficulty 极大的困难，强调困难的程度之大"
+        },
+        {
+          "word": "raw",
+          "phonetic": "/rɔː/",
+          "meaning": "原始的；未开发的",
+          "usage": "a raw, new continent 一个原始的、新的大陆"
+        },
+        {
+          "word": "maintain",
+          "phonetic": "/meɪnˈteɪn/",
+          "meaning": "维持；保持",
+          "usage": "maintaining old-world ways 维持旧世界的生活方式"
+        },
+        {
+          "word": "significant",
+          "phonetic": "/sɪɡˈnɪfɪkənt/",
+          "meaning": "重大的；意义深远的",
+          "usage": "significant changes 重大的变革"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "三个并列主语",
+          "explanation": "主语由三个名词短语并列构成：the force... the interplay... and the sheer difficulty...，共用谓语caused。",
+          "inSentence": "the force of geographic conditions..., the interplay of the varied national groups..., and the sheer difficulty of maintaining... caused significant changes"
+        },
+        {
+          "point": "peculiar to作后置定语",
+          "explanation": "形容词短语peculiar to America放在名词geographic conditions之后作后置定语，相当于which were peculiar to America。",
+          "inSentence": "geographic conditions peculiar to America"
+        },
+        {
+          "point": "动名词短语作后置定语",
+          "explanation": "of maintaining old-world ways...为动名词短语，修饰difficulty，说明困难的具体内容。",
+          "inSentence": "the sheer difficulty of maintaining old-world ways in a raw, new continent"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "But the force of geographic conditions peculiar to America, / the interplay of the varied national groups upon one another, / and the sheer difficulty of maintaining old-world ways in a raw, new continent / caused significant changes. 切分依据：按三个并列主语和谓语部分切分。",
+        "restructuring": "英语三个并列主语较长，汉语中可分别译为独立的名词短语，用顿号或逗号连接；peculiar to America作为后置定语提前至'地理条件'之前；of maintaining...动名词短语融入名词短语一起翻译。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将peculiar to America提前译为'美国特有的地理条件'，符合汉语定语前置的习惯"
+          },
+          {
+            "name": "词义选择",
+            "application": "force在此处不宜译为'力量'，而应译为'影响力/作用力'或直接省略；sheer译为'巨大的'体现程度强调"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'生活'将old-world ways具体化为'旧世界生活方式'"
+          },
+          {
+            "name": "分译法",
+            "application": "三个并列主语分别翻译，用顿号连接，保持并列关系的清晰"
+          }
+        ],
+        "pitfalls": [
+          "将peculiar to误译为'奇怪的'而非'特有的'",
+          "三个并列主语辨识不清，可能将后两个主语误认为修饰成分",
+          "将sheer误译为'纯粹的'而非'极大的'",
+          "将raw误译为'生的/未加工的'而非'原始的/未开发的'"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "第一批驶往现为美国领土的满载移民的船只横渡大西洋，是在15、16世纪北美探险之后的一百多年。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（SVO）",
+        "mainClause": "The first shiploads of immigrants crossed the Atlantic",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which is now the United States",
+            "function": "修饰the territory"
+          }
+        ],
+        "modifiers": [
+          "bound for the territory...：过去分词短语作后置定语，修饰shiploads of immigrants",
+          "which is now the United States：定语从句修饰the territory",
+          "more than a hundred years after the 15th-and-16th-century explorations of North America：时间状语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "shipload",
+          "phonetic": "/ˈʃɪploʊd/",
+          "meaning": "一船所载的量；满载的船",
+          "usage": "shiploads of immigrants 满载移民的船只"
+        },
+        {
+          "word": "bound for",
+          "phonetic": "/baʊnd fɔːr/",
+          "meaning": "开往……的；驶向……的",
+          "usage": "bound for the territory 驶往该领土的"
+        },
+        {
+          "word": "territory",
+          "phonetic": "/ˈterətɔːri/",
+          "meaning": "领土；地域",
+          "usage": "the territory which is now the United States 现为美国的领土"
+        },
+        {
+          "word": "cross",
+          "phonetic": "/krɒs/",
+          "meaning": "横渡；穿越",
+          "usage": "crossed the Atlantic 横渡大西洋"
+        },
+        {
+          "word": "exploration",
+          "phonetic": "/ˌekspləˈreɪʃn/",
+          "meaning": "探险；探索",
+          "usage": "explorations of North America 北美探险"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "过去分词短语bound for作后置定语",
+          "explanation": "bound for the territory...修饰shiploads of immigrants，说明船只的目的地。",
+          "inSentence": "shiploads of immigrants bound for the territory"
+        },
+        {
+          "point": "which引导的定语从句",
+          "explanation": "which指代the territory，在从句中作主语。",
+          "inSentence": "the territory which is now the United States"
+        },
+        {
+          "point": "复杂时间状语",
+          "explanation": "more than a hundred years after the 15th-and-16th-century explorations of North America是一个较长的时间状语，表示在某个历史事件之后一百多年。",
+          "inSentence": "crossed the Atlantic more than a hundred years after..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The first shiploads of immigrants / bound for the territory / which is now the United States / crossed the Atlantic / more than a hundred years / after the 15th-and-16th-century explorations of North America. 切分依据：按修饰成分和时间状语切分。",
+        "restructuring": "英语主语带有多个后置修饰（bound for...和which从句），汉语中可将这些修饰成分转化为前置定语；时间状语more than a hundred years after...在英语中后置，汉语中可提前至动词之前或独立成句处理。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将bound for the territory which is now the United States整体提前，译为'驶往现为美国领土的'"
+          },
+          {
+            "name": "分译法",
+            "application": "将时间状语独立处理为'是在……之后的一百多年'，使时间关系更清晰"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'满载移民的'来明确shiploads的含义"
+          },
+          {
+            "name": "词性转换",
+            "application": "将15th-and-16th-century（形容词性）译为'15、16世纪的'，保持时间表达的自然"
+          }
+        ],
+        "pitfalls": [
+          "将bound for误译为'被束缚的'而非'开往……的'",
+          "将shiploads误解为'船的数量'而非'一船所载的量'",
+          "时间状语层次复杂（after...more than a hundred years），容易搞混时间关系",
+          "将the territory which is now the United States误译为'现在的美国领土'而非'现为美国的领土'（时态差异）"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "这片原始森林树木种类繁多、资源丰富，是一座名副其实的宝库，从缅因州一直向南延伸到佐治亚州。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表结构（SVC），含定语从句",
+        "mainClause": "The virgin forest was a real treasure-house",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which extended from Maine all the way down to Georgia",
+            "function": "修饰treasure-house（或整个主语the virgin forest），说明其地理范围"
+          }
+        ],
+        "modifiers": [
+          "with its richness and variety of trees：介词短语作定语或伴随状语，描述森林的特征",
+          "from Maine all the way down to Georgia：介词短语作状语，说明延伸的范围",
+          "all the way：强调距离之远/范围之广"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "virgin",
+          "phonetic": "/ˈvɜːrdʒɪn/",
+          "meaning": "原始的；未开发的",
+          "usage": "virgin forest 原始森林/未开发的森林"
+        },
+        {
+          "word": "richness",
+          "phonetic": "/ˈrɪtʃnəs/",
+          "meaning": "丰富；富饶",
+          "usage": "richness of trees 树木的丰富性"
+        },
+        {
+          "word": "variety",
+          "phonetic": "/vəˈraɪəti/",
+          "meaning": "多样性；种类",
+          "usage": "variety of trees 树木的多样性/种类繁多"
+        },
+        {
+          "word": "treasure-house",
+          "phonetic": "/ˈtreʒər haʊs/",
+          "meaning": "宝库；宝藏",
+          "usage": "a real treasure-house 一座真正的宝库"
+        },
+        {
+          "word": "extend",
+          "phonetic": "/ɪkˈstend/",
+          "meaning": "延伸；伸展",
+          "usage": "extended from... to... 从……延伸到……"
+        },
+        {
+          "word": "all the way",
+          "phonetic": "/ɔːl ðə weɪ/",
+          "meaning": "一直；全程",
+          "usage": "all the way down to Georgia 一直向南到佐治亚州"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "with介词短语的翻译",
+          "explanation": "with its richness and variety of trees描述virgin forest的特征，可译为并列的形容词短语。",
+          "inSentence": "The virgin forest with its richness and variety of trees"
+        },
+        {
+          "point": "which引导的定语从句",
+          "explanation": "which指代treasure-house（或整个主语the virgin forest），说明其地理延伸范围。",
+          "inSentence": "which extended from Maine all the way down to Georgia"
+        },
+        {
+          "point": "from...to...结构",
+          "explanation": "表示地理范围的起点和终点。all the way强调距离之远。",
+          "inSentence": "from Maine all the way down to Georgia"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The virgin forest / with its richness and variety of trees / was a real treasure-house / which extended from Maine all the way down to Georgia. 切分依据：按with短语、主句和定语从句切分。",
+        "restructuring": "英语将with短语后置描述森林特征，汉语中可提前译为主语的并列修饰语'树木种类繁多、资源丰富'；which定语从句在汉语中可独立成句，用逗号连接。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将with its richness and variety of trees提前，译为'树木种类繁多、资源丰富'作为主语的前置描述"
+          },
+          {
+            "name": "分译法",
+            "application": "将which定语从句独立译为'从缅因州一直向南延伸到佐治亚州'，用逗号与主句连接"
+          },
+          {
+            "name": "意译法",
+            "application": "a real treasure-house译为'名副其实的宝库'，更符合汉语表达习惯"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'向南'明确down的方向含义（从北部缅因到南部佐治亚）"
+          }
+        ],
+        "pitfalls": [
+          "将virgin误译为'处女的'而非'原始的/未开发的'",
+          "将richness和variety混为一谈，未区分'丰富'与'多样'",
+          "将which从句误认为修饰treasure-house而非整个森林",
+          "忽视all the way的强调功能，未能体现延伸距离之远"
+        ]
+      }
+    }
+  ]
+}

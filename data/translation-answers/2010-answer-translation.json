@@ -1,0 +1,505 @@
+{
+  "year": 2010,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "科学家们急忙拿出一些明显站不住脚的证据来为鸟类辩护，这些证据大意是说，如果鸟类不能控制昆虫的数量，昆虫就会把我们吃光。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓（SV）+ 介词短语作状语",
+        "mainClause": "Scientists jumped to the rescue（主句骨干：主语Scientists + 谓语jumped + 目的状语to the rescue）",
+        "subordinateClauses": [
+          {
+            "type": "同位语从句（由to the effect that引出）",
+            "content": "that insects would eat us up if birds failed to control them",
+            "function": "解释evidence的大意内容"
+          },
+          {
+            "type": "条件状语从句",
+            "content": "if birds failed to control them",
+            "function": "在evidence内容中设定条件"
+          }
+        ],
+        "modifiers": [
+          "\"with some distinctly shaky evidence\" 介词短语作伴随状语",
+          "\"distinctly\"副词修饰shaky，强调「明显地「不可靠",
+          "\"to the effect that...\" 固定短语，意为「大意是说……「，引出evidence的内容",
+          "\"to the rescue\" 不定式短语表目的"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "jump to the rescue",
+          "phonetic": "/dʒʌmp tuː ðə ˈreskjuː/",
+          "meaning": "急忙赶来救援/辩护",
+          "usage": "形象化表达，jump表示急切地行动，to the rescue表示前来解救。此处指科学家急于为鸟类辩护"
+        },
+        {
+          "word": "distinctly",
+          "phonetic": "/dɪˈstɪŋktli/",
+          "meaning": "明显地，清楚地",
+          "usage": "修饰shaky，强调证据的不可靠程度很明显"
+        },
+        {
+          "word": "shaky",
+          "phonetic": "/ˈʃeɪki/",
+          "meaning": "不可靠的，站不住脚的",
+          "usage": "shaky evidence意为「站不住脚的证据「，指论证不够严谨"
+        },
+        {
+          "word": "to the effect that",
+          "phonetic": "/tuː ðɪ ɪˈfekt ðæt/",
+          "meaning": "大意是说",
+          "usage": "固定表达，用于概述某事物的主要内容或大意"
+        },
+        {
+          "word": "eat up",
+          "phonetic": "/iːt ʌp/",
+          "meaning": "吃光，吞噬",
+          "usage": "eat us up即「把我们吃光「，夸张的说法形容昆虫泛滥的后果"
+        },
+        {
+          "word": "control",
+          "phonetic": "/kənˈtrəʊl/",
+          "meaning": "控制（数量）",
+          "usage": "birds control insects指鸟类控制昆虫的数量，生态学术语"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "to the effect that（大意是……）",
+          "explanation": "固定表达，用于引述或概述某个论点、证据、声明的大意。that从句说明具体内容。",
+          "inSentence": "evidence to the effect that insects would eat us up...中，to the effect that引出证据的大意"
+        },
+        {
+          "point": "if引导的条件状语从句",
+          "explanation": "if从句设定假设条件。此处用过去时failed，与主句的would eat构成虚拟语气的过去时形式。",
+          "inSentence": "if birds failed to control them表示假设条件「如果鸟类不能控制昆虫」"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Scientists jumped to the rescue / with some distinctly shaky evidence / to the effect / that insects would eat us up / if birds failed to control them. 依据：按主句/伴随状语/内容引出短语/evidence内容/条件从句切分",
+        "restructuring": "英文一个句子包含多层信息。中文拆分为两个小句：先说「科学家们急忙拿出证据「，再用「这些证据大意是说「引出evidence的内容。jumped to the rescue的比喻性表达转化为「急忙拿出……来为鸟类辩护「，明确化其含义。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将with evidence和to the effect that的内容分译成两个短句，使中文层次清晰"
+          },
+          {
+            "name": "意译法",
+            "application": "jumped to the rescue直译「跳到救援「不通顺，译为「急忙拿出……来辩护」"
+          },
+          {
+            "name": "增译法",
+            "application": "增补「为鸟类辩护「使jump to the rescue的语境含义显性化；增补「的数量「使control含义更完整"
+          }
+        ],
+        "pitfalls": [
+          "\"jumped to the rescue」不可直译，需理解其比喻含义「急于辩护/解救」",
+          "\"to the effect that」是固定表达「大意是说「，不可逐字翻译",
+          "\"distinctly shaky」的讽刺语气需要体现——科学家们拿出的证据明显不可靠"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "但我们至少已经接近于承认这样一个观点：鸟类的继续生存是其固有的权利，而不论它们对我们是否具有经济价值。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ that宾语从句",
+        "mainClause": "we have drawn nearer the point（主句骨干：主语we + 谓语have drawn nearer + 宾语the point）",
+        "subordinateClauses": [
+          {
+            "type": "同位语从句",
+            "content": "that birds should continue as a matter of intrinsic right",
+            "function": "解释the point的具体内容"
+          }
+        ],
+        "modifiers": [
+          "\"at least\" 副词短语作插入语，表示最低限度的肯定",
+          "\"of admitting...\" 介词短语作the point的后置定语",
+          "\"as a matter of intrinsic right\" 介词短语作方式状语，修饰continue",
+          "\"regardless of the presence or absence of economic advantage to us\" 介词短语作让步状语",
+          "\"the presence or absence\" 并列名词短语，表示「存在与否」"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "draw nearer",
+          "phonetic": "/drɔː ˈnɪə/",
+          "meaning": "接近，靠近",
+          "usage": "draw near意为「接近「，draw nearer the point of...即「更接近于……的程度」"
+        },
+        {
+          "word": "intrinsic",
+          "phonetic": "/ɪnˈtrɪnzɪk/",
+          "meaning": "固有的，内在的",
+          "usage": "intrinsic right指事物本身固有的权利，不依赖于外在因素（如经济价值）"
+        },
+        {
+          "word": "regardless of",
+          "phonetic": "/rɪˈɡɑːdlɪs əv/",
+          "meaning": "不论，不管",
+          "usage": "介词短语，后接名词或名词短语。regardless of the presence or absence意为「不论是否存在」"
+        },
+        {
+          "word": "continuance",
+          "phonetic": "/kənˈtɪnjuəns/",
+          "meaning": "继续存在，延续",
+          "usage": "birds should continue中continue意为「继续存在/生存「，而非简单的「继续」"
+        },
+        {
+          "word": "economic advantage",
+          "phonetic": "/ˌiːkəˈnɒmɪk ədˈvɑːntɪdʒ/",
+          "meaning": "经济价值，经济利益",
+          "usage": "指对人类的经济好处。economic advantage to us即「对我们的经济价值」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "the point of doing sth.（……的程度/地步）",
+          "explanation": "the point of admitting指「承认……的程度/地步「，draw nearer the point表示「更加接近于承认「。",
+          "inSentence": "drawn nearer the point of admitting that...表示人类在认识上更加接近于承认鸟类的固有权利"
+        },
+        {
+          "point": "as a matter of（作为……的问题）",
+          "explanation": "固定表达，as a matter of intrinsic right意为「作为一种固有权利的问题「，强调权利的内在性。",
+          "inSentence": "birds should continue as a matter of intrinsic right，鸟类继续生存不是基于经济考量，而是基于固有权利"
+        },
+        {
+          "point": "regardless of引导的让步状语",
+          "explanation": "regardless of表示「不管、不论「，引出与主句内容形成对比的条件。",
+          "inSentence": "regardless of the presence or absence of economic advantage to us，无论对人类有没有经济价值"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "but we have at least drawn nearer the point / of admitting / that birds should continue as a matter of intrinsic right, / regardless of the presence or absence of economic advantage to us. 依据：按主句/定语/同位语从句/让步状语切分",
+        "restructuring": "英文the point of admitting that...层层嵌套。中文用「接近于承认这样一个观点「引出，然后用冒号加引号展开具体内容。regardless of转化为「而不论「的中文让步表达。the presence or absence译为「是否具有「更加自然。",
+        "techniques": [
+          {
+            "name": "增译法",
+            "application": "增加「这样一个观点「使that从句的引出更加自然；增加「生存「使continue的含义具体化"
+          },
+          {
+            "name": "词性转换",
+            "application": "the presence or absence由名词转换为动词「是否具有「，更符合中文表达习惯"
+          },
+          {
+            "name": "语序调整",
+            "application": "将regardless of状语从句末移至「固有权利「之后，用「而不论「衔接"
+          }
+        ],
+        "pitfalls": [
+          "\"intrinsic right」是核心概念，需准确译为「固有的权利「而非「内在的正确」",
+          "\"the point of admitting」不可直译为「承认的点「，应译为「承认……的程度/地步」",
+          "\"continue」在此语境中意为「继续存在/生存「，不可简单译为「继续」"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "曾几何时，生物学家在某种程度上过度使用了这样的证据：这些动物通过猎杀体弱者来维护猎物种群的健康，或者说它们仅仅捕食「没有价值的「物种。",
+      "structureAnalysis": {
+        "sentencePattern": "Time was when...固定句型（相当于There was a time when...）",
+        "mainClause": "Time was（主句骨干，意为「曾经有那么一个时候「）",
+        "subordinateClauses": [
+          {
+            "type": "表语从句（when引导）",
+            "content": "when biologists somewhat overworked the evidence that...",
+            "function": "when从句作was的表语，说明那个时代的情况"
+          },
+          {
+            "type": "同位语从句1",
+            "content": "that these creatures preserve the health of game by killing the physically weak",
+            "function": "解释evidence的第一个具体内容"
+          },
+          {
+            "type": "同位语从句2",
+            "content": "that they prey only on \"worthless\" species",
+            "function": "由or连接，解释evidence的第二个具体内容"
+          }
+        ],
+        "modifiers": [
+          "\"somewhat\"副词修饰overworked，表示「在某种程度上」",
+          "\"by killing the physically weak\"介词短语作方式状语，说明preserve的方式",
+          "\"the physically weak\"形容词短语名词化，指「体弱的个体」"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "Time was when",
+          "phonetic": "/taɪm wɒz wen/",
+          "meaning": "曾几何时，曾经有那么一个时候",
+          "usage": "固定表达，引出对过去某个时期的描述，带有回顾和感慨的语气"
+        },
+        {
+          "word": "overwork",
+          "phonetic": "/ˌəʊvəˈwɜːk/",
+          "meaning": "过度使用，滥用",
+          "usage": "overwork the evidence意为「过度使用/反复搬弄这一证据「，暗示证据不够充分却被反复使用"
+        },
+        {
+          "word": "preserve",
+          "phonetic": "/prɪˈzɜːv/",
+          "meaning": "维护，保护",
+          "usage": "preserve the health of game意为「维护猎物种群的健康」"
+        },
+        {
+          "word": "game",
+          "phonetic": "/ɡeɪm/",
+          "meaning": "猎物，猎禽",
+          "usage": "此处为不可数名词，指可供猎捕的野生动物种群，非「游戏」"
+        },
+        {
+          "word": "prey on",
+          "phonetic": "/preɪ ɒn/",
+          "meaning": "捕食，猎食",
+          "usage": "prey on species意为「捕食某物种「，指肉食动物的捕食行为"
+        },
+        {
+          "word": "the physically weak",
+          "phonetic": "/ðə ˈfɪzɪkli wiːk/",
+          "meaning": "体弱的个体",
+          "usage": "the + 形容词表示一类人或事物。the physically weak指「身体虚弱的动物个体」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "Time was when...句型",
+          "explanation": "相当于There was a time when...，意为「曾经有那么一个时候……「。when引导的从句在语法上作was的表语。",
+          "inSentence": "Time was when biologists...overworked the evidence，引出对过去生物学家做法的描述"
+        },
+        {
+          "point": "两个that引导的同位语从句并列",
+          "explanation": "or连接两个that从句，分别说明evidence的两个方面。两个从句共享先行词evidence。",
+          "inSentence": "evidence that these creatures preserve...by killing..., or that they prey only on...，两个that从句并列"
+        },
+        {
+          "point": "the + 形容词 = 名词",
+          "explanation": "定冠词the加形容词可以表示一类人或事物。the physically weak = physically weak animals。",
+          "inSentence": "killing the physically weak即「猎杀体弱的（动物）个体」"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Time was / when biologists somewhat overworked the evidence / that these creatures preserve the health of game / by killing the physically weak, / or that they prey only on \"worthless\" species. 依据：按固定句型/主从句主干/第一个同位语从句/方式状语/第二个同位语从句切分",
+        "restructuring": "英文Time was when译为「曾几何时「，保留文学性语气。overworked the evidence的讽刺意味需保留。两个that同位语从句用冒号引出，用「或者说「连接。game根据语境译为「猎物种群「。",
+        "techniques": [
+          {
+            "name": "固定表达对应",
+            "application": "Time was when译为「曾几何时「，保留原文的文学性和回顾语气"
+          },
+          {
+            "name": "意译法",
+            "application": "overworked the evidence译为「过度使用了这样的证据「，传达其讽刺意味"
+          },
+          {
+            "name": "词义选择",
+            "application": "game在此为生态学语境，译为「猎物种群「而非「游戏「；creatures译为「动物」"
+          }
+        ],
+        "pitfalls": [
+          "\"game」在此处是生态学术语「猎物/猎禽「，极易误译为「游戏」",
+          "\"Time was when」是固定句型，不可逐字理解",
+          "\"overworked」的讽刺含义（过度使用不够可靠的证据）需在译文中有所体现"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "在欧洲，其林业在生态学方面更为先进，没有商业价值的树种被视为原生森林群落的成员，从而得到合理的保护。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ where引导的非限制性定语从句",
+        "mainClause": "the noncommercial tree species are recognized as members of the native forest community（主句骨干：主语tree species + 谓语are recognized + 补语as members）",
+        "subordinateClauses": [
+          {
+            "type": "非限制性定语从句",
+            "content": "where forestry is ecologically more advanced",
+            "function": "修饰Europe，补充说明欧洲林业的生态水平"
+          }
+        ],
+        "modifiers": [
+          "\"In Europe\"介词短语作地点状语",
+          "\"ecologically\"副词修饰more advanced，说明在生态学方面",
+          "\"noncommercial\"形容词修饰tree species，意为「没有商业价值的」",
+          "\"of the native forest community\"介词短语作members的后置定语",
+          "\"to be preserved as such\"不定式短语作目的/结果状语",
+          "\"within reason\"介词短语作程度状语，意为「合理地、在合理范围内」"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "forestry",
+          "phonetic": "/ˈfɒrɪstri/",
+          "meaning": "林业",
+          "usage": "指森林资源的科学管理和培育。forestry is ecologically more advanced指林业的生态学理念更先进"
+        },
+        {
+          "word": "noncommercial",
+          "phonetic": "/ˌnɒnkəˈmɜːʃəl/",
+          "meaning": "非商业性的，没有商业价值的",
+          "usage": "noncommercial tree species指不具有经济利用价值的树种"
+        },
+        {
+          "word": "native forest community",
+          "phonetic": "/ˈneɪtɪv ˈfɒrɪst kəˈmjuːnɪti/",
+          "meaning": "原生森林群落",
+          "usage": "生态学术语，native指本地的、原生的。forest community指森林生物群落"
+        },
+        {
+          "word": "preserved",
+          "phonetic": "/prɪˈzɜːvd/",
+          "meaning": "保护，保存",
+          "usage": "to be preserved as such意为「作为这样的成员被保护「，as such指代as members of the native forest community"
+        },
+        {
+          "word": "within reason",
+          "phonetic": "/wɪˈðɪn ˈriːzən/",
+          "meaning": "合理地，在合理范围内",
+          "usage": "固定表达，意为「合理地、适度地「，限定保护的程度"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "where引导的非限制性定语从句",
+          "explanation": "where引导非限制性定语从句修饰地点名词Europe，对欧洲的林业状况进行补充说明。",
+          "inSentence": "where forestry is ecologically more advanced补充说明欧洲林业在生态学方面的先进水平"
+        },
+        {
+          "point": "不定式短语作结果状语",
+          "explanation": "to be preserved as such作结果/目的状语，说明被认可为成员之后的自然结果。",
+          "inSentence": "to be preserved as such表示「因此而作为成员得到保护」"
+        },
+        {
+          "point": "as such（作为这样的）",
+          "explanation": "such指代前文提到的身份（members of the native forest community），as such意为「作为这种身份「。",
+          "inSentence": "to be preserved as such即「作为原生森林群落的成员而得到保护」"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "In Europe, / where forestry is ecologically more advanced, / the noncommercial tree species are recognized / as members of the native forest community, / to be preserved as such, / within reason. 依据：按地点状语/定语从句/主句主语和谓语/补语/不定式状语/程度状语切分",
+        "restructuring": "英文where从句插入在主句主语前，中文用「其「连接：「在欧洲，其林业……「。are recognized as members译为「被视为……成员「。to be preserved as such, within reason整合译为「从而得到合理的保护「，将不定式的被动和within reason合并处理。",
+        "techniques": [
+          {
+            "name": "定语从句融合",
+            "application": "where从句用「其「与主句衔接：「在欧洲，其林业在生态学方面更为先进」"
+          },
+          {
+            "name": "合并翻译",
+            "application": "to be preserved as such, within reason合并译为「从而得到合理的保护「，简洁自然"
+          },
+          {
+            "name": "被动转主动",
+            "application": "are recognized译为「被视为「（中文被动标记），to be preserved译为「得到保护「（主动形式）"
+          }
+        ],
+        "pitfalls": [
+          "\"within reason」不可误译为「在理由之内「，应译为「合理地、适度地」",
+          "\"as such」的指代需要明确，指「作为原生森林群落的成员」",
+          "\"noncommercial」在此语境中指「没有商业（经济）价值的「树种"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "这种保护体系往往忽视——从而最终消灭——陆地群落中许多缺乏商业价值但却对其健康运转至关重要的要素。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO），含并列的定语从句",
+        "mainClause": "It tends to ignore and to eliminate many elements（主句骨干：主语It + 谓语tends to ignore and eliminate + 宾语many elements）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句1",
+            "content": "that lack commercial value",
+            "function": "修饰elements，说明这些要素缺乏商业价值"
+          },
+          {
+            "type": "定语从句2",
+            "content": "that are essential to its healthy functioning",
+            "function": "由but连接，与第一个定语从句并列，说明这些要素对群落健康运转至关重要"
+          }
+        ],
+        "modifiers": [
+          "\"thus eventually\" 副词组合表示因果递进，「从而最终」",
+          "\"in the land community\" 介词短语作elements的后置定语",
+          "\"to its healthy functioning\" 介词短语作essential的补足成分",
+          "\"It\"指代上文提到的a system of conservation based solely on economic self-interest"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "tend to",
+          "phonetic": "/tend tuː/",
+          "meaning": "往往，倾向于",
+          "usage": "tend to do sth.意为「往往会做某事「，表示一种倾向性"
+        },
+        {
+          "word": "eliminate",
+          "phonetic": "/ɪˈlɪmɪneɪt/",
+          "meaning": "消灭，消除",
+          "usage": "eventually to eliminate表示最终结果是消灭这些要素"
+        },
+        {
+          "word": "elements",
+          "phonetic": "/ˈelɪmənts/",
+          "meaning": "要素，组成部分",
+          "usage": "指陆地群落中的各种生物种类或生态要素"
+        },
+        {
+          "word": "land community",
+          "phonetic": "/lænd kəˈmjuːnɪti/",
+          "meaning": "陆地群落",
+          "usage": "生态学术语，指特定区域内所有生物及其环境的整体"
+        },
+        {
+          "word": "functioning",
+          "phonetic": "/ˈfʌŋkʃənɪŋ/",
+          "meaning": "运转，运作",
+          "usage": "healthy functioning意为「健康的运转「，指生态系统的正常运作"
+        },
+        {
+          "word": "essential",
+          "phonetic": "/ɪˈsenʃəl/",
+          "meaning": "至关重要的，必不可少的",
+          "usage": "be essential to...意为「对……至关重要」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "并列的定语从句（that...but that...）",
+          "explanation": "两个that引导的定语从句修饰同一个先行词elements，but表示语义转折。第一个从句说缺乏商业价值，第二个说对生态至关重要。",
+          "inSentence": "elements that lack commercial value, but that are essential to its healthy functioning，两个定语从句形成鲜明对比"
+        },
+        {
+          "point": "tends to ignore, and thus to eliminate（并列不定式+因果递进）",
+          "explanation": "and连接两个并列的不定式to ignore和to eliminate，thus表示因果递进关系，即忽视的最终结果是消灭。",
+          "inSentence": "tends to ignore, and thus eventually to eliminate，先忽视后消灭，体现因果递进"
+        },
+        {
+          "point": "its指代",
+          "explanation": "its指代the land community，即「陆地群落的「健康运转。",
+          "inSentence": "essential to its healthy functioning中its指代the land community"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "It tends to ignore, / and thus eventually to eliminate, / many elements in the land community / that lack commercial value, / but that are essential to its healthy functioning. 依据：按第一个谓语/第二个谓语/宾语/第一个定语从句/第二个定语从句切分",
+        "restructuring": "英文tends to ignore, and thus to eliminate两个动词用逗号分隔插入宾语前。中文用破折号「忽视——从而最终消灭——「处理这一插入结构。两个定语从句整合为「缺乏商业价值但却对其健康运转至关重要的「前置定语修饰「要素「。It需明确译为「这种保护体系「。",
+        "techniques": [
+          {
+            "name": "代词明确化",
+            "application": "It根据上文明确译为「这种保护体系「，避免指代模糊"
+          },
+          {
+            "name": "破折号保持原文节奏",
+            "application": "用中文破折号「忽视——从而最终消灭——「对应英文逗号分隔的并列动词，保持原文的节奏和递进感"
+          },
+          {
+            "name": "定语从句合并前置",
+            "application": "两个that定语从句合并为前置定语「缺乏商业价值但却对其健康运转至关重要的」"
+          }
+        ],
+        "pitfalls": [
+          "\"It」需联系上文确定为a system of conservation based solely on economic self-interest",
+          "\"ignore」和「eliminate」之间的因果递进关系（thus eventually）不可忽略",
+          "两个定语从句的转折对比（缺乏价值 vs 至关重要）需清晰体现"
+        ]
+      }
+    }
+  ]
+}

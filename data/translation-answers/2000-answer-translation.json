@@ -1,0 +1,551 @@
+{
+  "year": 2000,
+  "questions": [
+    {
+      "num": 31,
+      "translation": "在现代条件下，这需要不同程度的中央集权控制措施，因而也就需要诸如经济学家和运筹学专家等专业科学家的帮助。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（含并列宾语）",
+        "mainClause": "this requires varying measures of centralized control and hence the help of specialized scientists",
+        "subordinateClauses": [],
+        "modifiers": [
+          "Under modern conditions：介词短语作条件/背景状语",
+          "varying：现在分词作定语修饰measures，表示'不同程度的、各种'",
+          "of centralized control：介词短语修饰measures",
+          "hence：副词连接词，表示因果关系，引出逻辑推论",
+          "such as economists and operational research experts：举例短语修饰specialized scientists"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "varying",
+          "phonetic": "/ˈveəriɪŋ/",
+          "meaning": "不同的、各种程度的、变化不定的",
+          "usage": "修饰measures，表示中央控制的程度因情况而异"
+        },
+        {
+          "word": "measures",
+          "phonetic": "/ˈmeʒərz/",
+          "meaning": "措施、手段",
+          "usage": "此处指政府采取的管理和控制措施"
+        },
+        {
+          "word": "centralized control",
+          "phonetic": "/ˈsentrəlaɪzd kənˈtroʊl/",
+          "meaning": "集中控制、中央集权管理",
+          "usage": "指政府对经济和社会事务的集中管理"
+        },
+        {
+          "word": "hence",
+          "phonetic": "/hens/",
+          "meaning": "因此、从而",
+          "usage": "副词性连接词，表示从前文推出的逻辑结果"
+        },
+        {
+          "word": "operational research",
+          "phonetic": "/ˌɒpəˈreɪʃənl rɪˈsɜːrtʃ/",
+          "meaning": "运筹学、运作研究",
+          "usage": "学科名称，运用数学和科学方法优化决策和管理"
+        },
+        {
+          "word": "specialized",
+          "phonetic": "/ˈspeʃəlaɪzd/",
+          "meaning": "专业的、专门的",
+          "usage": "修饰scientists，强调其专业性和领域特定性"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "this的指代",
+          "explanation": "this指代上文'国家人民的福利依赖于经济实力'这一前提的实际行动需要，承接上文语境",
+          "inSentence": "this requires...中的this承接上文the welfare depends on economic strength的实际含义"
+        },
+        {
+          "point": "hence连接并列宾语",
+          "explanation": "hence作为连接副词，将requires的两个宾语连接起来，表示第二个宾语是第一个的逻辑结果",
+          "inSentence": "requires varying measures...and hence the help of...，第二个宾语是第一个的自然延伸"
+        },
+        {
+          "point": "such as举例结构",
+          "explanation": "such as引出具体例子，对前文的概括性名词进行具体化说明",
+          "inSentence": "such as economists and operational research experts具体化specialized scientists"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Under modern conditions, / this requires varying measures of centralized control / and hence the help of specialized scientists / such as economists and operational research experts.",
+        "restructuring": "英语hence连接的两个宾语在汉语中拆为两个分句'这需要...，因而也就需要...'，使逻辑层次更清晰。varying measures译为'不同程度的措施'，将抽象的varying具体化。such as后的举例在汉语中用'诸如...等'的框式结构。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将hence连接的两个宾语拆为两个汉语分句，用'因而也就需要'衔接"
+          },
+          {
+            "name": "增译法",
+            "application": "在economists和operational research experts前增译'诸如...等'，使举例关系显化"
+          },
+          {
+            "name": "词义具体化",
+            "application": "varying译为'不同程度的'而非'变化的'，使语义更加明确"
+          },
+          {
+            "name": "专业术语翻译",
+            "application": "operational research准确译为'运筹学'，使用学科标准术语"
+          }
+        ],
+        "pitfalls": [
+          "varying误译为'变化的'，在语境中应为'不同程度的、各种'",
+          "operational research误译为'操作研究'，标准术语为'运筹学'",
+          "hence的逻辑关系未能体现，仅译为'和'而非'因而'",
+          "this的指代不明确，需联系上文理解"
+        ]
+      }
+    },
+    {
+      "num": 32,
+      "translation": "而且，显而易见，一个国家的经济实力与其工农业生产的效率直接密切相关，而这种效率反过来又有赖于各类科学家和技术人员的努力。",
+      "structureAnalysis": {
+        "sentencePattern": "主从复合句（it作形式主语 + 两个that并列主语从句）",
+        "mainClause": "it is obvious that...and that...",
+        "subordinateClauses": [
+          {
+            "type": "主语从句（第一个that从句）",
+            "content": "that the strength of a country's economy is directly bound up with the efficiency of its agriculture and industry",
+            "function": "真正的主语，it为形式主语"
+          },
+          {
+            "type": "主语从句（第二个that从句）",
+            "content": "that this in turn rests upon the efforts of scientists and technologists of all kinds",
+            "function": "与第一个that从句并列的真正主语"
+          }
+        ],
+        "modifiers": [
+          "Furthermore：过渡副词，表示递进关系",
+          "directly：副词修饰bound up with，强调关系的直接性",
+          "in turn：插入性副词短语，表示'反过来'",
+          "of all kinds：后置定语修饰scientists and technologists"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "bound up with",
+          "phonetic": "/baʊnd ʌp wɪð/",
+          "meaning": "与...密切相关、紧密相连",
+          "usage": "be bound up with表示'与...紧密关联'，强调不可分割的联系"
+        },
+        {
+          "word": "efficiency",
+          "phonetic": "/ɪˈfɪʃənsi/",
+          "meaning": "效率、效能",
+          "usage": "此处指工农业生产的效率和产出水平"
+        },
+        {
+          "word": "rest upon",
+          "phonetic": "/rest əˈpɒn/",
+          "meaning": "取决于、依赖于、建立在...基础上",
+          "usage": "表示某事物的基础或依赖关系，较为正式的学术表达"
+        },
+        {
+          "word": "in turn",
+          "phonetic": "/ɪn tɜːrn/",
+          "meaning": "反过来、依次",
+          "usage": "表示因果链中的递进关系，A导致B，B又反过来导致C"
+        },
+        {
+          "word": "technologist",
+          "phonetic": "/tekˈnɒlədʒɪst/",
+          "meaning": "技术人员、技术专家",
+          "usage": "与scientist（科学家）并列，侧重应用型技术人才"
+        },
+        {
+          "word": "furthermore",
+          "phonetic": "/ˌfɜːrðərˈmɔːr/",
+          "meaning": "而且、此外",
+          "usage": "递进连接词，用于引出进一步的论述"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "it作形式主语 + that主语从句",
+          "explanation": "it为形式主语，真正的主语是后面的that从句。当主语从句较长时，英语习惯用it占位，将真正主语后置",
+          "inSentence": "it is obvious that...and that...，两个that从句并列作真正主语"
+        },
+        {
+          "point": "两个并列的that主语从句",
+          "explanation": "and连接两个that从句，形成平行的主语结构，每个从句表达一个递进的论点",
+          "inSentence": "that the strength...is bound up with... AND that this...rests upon..."
+        },
+        {
+          "point": "因果链的递进表达",
+          "explanation": "通过is bound up with和in turn rests upon构建三级因果链：经济实力→工农业效率→科技人员努力",
+          "inSentence": "strength→bound up with→efficiency→in turn rests upon→efforts构成层层递推"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Furthermore, / it is obvious / that the strength of a country's economy / is directly bound up with the efficiency of its agriculture and industry, / and that this in turn / rests upon the efforts of scientists and technologists of all kinds.",
+        "restructuring": "英语it is obvious that的形式主语结构在汉语中转为'显而易见，...'的评注短语前置。两个that主语从句在汉语中转为两个并列的分句。英语this指代efficiency，汉语中显化为'这种效率'。英语因果链的递进用'而...反过来又...'的句式表达。",
+        "techniques": [
+          {
+            "name": "形式主语省略",
+            "application": "省略it is的结构，将obvious转为'显而易见'的评注短语"
+          },
+          {
+            "name": "指代显化",
+            "application": "将this显化为'这种效率'，使因果链中的指代关系清晰"
+          },
+          {
+            "name": "分译法",
+            "application": "将两个that从句译为两个分句，用'而'连接表示递进"
+          },
+          {
+            "name": "语序调整",
+            "application": "its agriculture and industry调整为'工农业生产'，符合汉语'工农'的习惯顺序"
+          }
+        ],
+        "pitfalls": [
+          "bound up with误译为'被束缚'，应为'密切相关'",
+          "this的指代不清，未能明确其指代efficiency",
+          "in turn误译为'依次'，应为'反过来'，表示因果链的递推",
+          "technologists误译为'技术主义者'，应为'技术人员'"
+        ]
+      }
+    },
+    {
+      "num": 33,
+      "translation": "由于大众通讯的显著发展，各地的人们不断产生新的需求，接触新的习俗和思想，而政府也常常被迫推行更多新的革新措施，原因如上所述。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（原因状语 + while引导的对比/并列从句）",
+        "mainClause": "people everywhere are feeling new wants and are being exposed to new customs and ideas",
+        "subordinateClauses": [
+          {
+            "type": "对比/并列从句（while引导）",
+            "content": "while governments are often forced to introduce still further innovations for the reasons given above",
+            "function": "while表示同时发生的对比或并列关系"
+          }
+        ],
+        "modifiers": [
+          "Owing to the remarkable development in mass-communications：原因状语，修饰整个主句",
+          "everywhere：副词修饰people，表示'各地的'",
+          "still further：修饰innovations，表示'更多的、进一步的'",
+          "for the reasons given above：原因状语，given above为过去分词短语作定语修饰reasons"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "owing to",
+          "phonetic": "/ˈoʊɪŋ tuː/",
+          "meaning": "由于、因为",
+          "usage": "较正式的因果连接词，常用于句首引出原因"
+        },
+        {
+          "word": "mass-communications",
+          "phonetic": "/mæs kəˌmjuːnɪˈkeɪʃənz/",
+          "meaning": "大众通讯、大众传播",
+          "usage": "指广播、电视、互联网等面向大众的通讯手段"
+        },
+        {
+          "word": "remarkable",
+          "phonetic": "/rɪˈmɑːrkəbl/",
+          "meaning": "显著的、非凡的、引人注目的",
+          "usage": "修饰development，强调发展程度之大"
+        },
+        {
+          "word": "be exposed to",
+          "phonetic": "/biː ɪkˈspoʊzd tuː/",
+          "meaning": "接触到、暴露于",
+          "usage": "此处为正面含义'接触到'，而非负面的'暴露于'"
+        },
+        {
+          "word": "innovations",
+          "phonetic": "/ˌɪnəˈveɪʃənz/",
+          "meaning": "革新、创新、新措施",
+          "usage": "指政府推行的新的政策和改革措施"
+        },
+        {
+          "word": "wants",
+          "phonetic": "/wɒnts/",
+          "meaning": "需求、欲望",
+          "usage": "名词形式，此处指人们产生的新的物质和文化需求"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "Owing to引导的原因状语",
+          "explanation": "Owing to置于句首引导原因状语，对后面整个句子进行原因说明，比because of更正式",
+          "inSentence": "Owing to the remarkable development in mass-communications说明社会变化的原因"
+        },
+        {
+          "point": "while引导的对比/并列从句",
+          "explanation": "while此处表示'与此同时'的并列对比关系，将民众的变化与政府的应对并置",
+          "inSentence": "while governments are often forced to...与民众的变化形成对比"
+        },
+        {
+          "point": "现在进行时被动语态",
+          "explanation": "are being exposed to使用现在进行时的被动语态，表示正在持续进行的被动过程",
+          "inSentence": "are being exposed to new customs and ideas表示人们正在被接触新的习俗和思想"
+        },
+        {
+          "point": "过去分词作后置定语",
+          "explanation": "given above是过去分词短语修饰reasons，表示'上面给出的'",
+          "inSentence": "for the reasons given above中given above修饰reasons"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Owing to the remarkable development in mass-communications, / people everywhere are feeling new wants / and are being exposed to new customs and ideas, / while governments are often forced to introduce still further innovations / for the reasons given above.",
+        "restructuring": "英语Owing to原因状语前置，汉语用'由于'对应。英语while从句在汉语中用'而'连接，保持对比关系。英语被动语态are being exposed to转为汉语主动表达'接触'。英语for the reasons given above后置，汉语中可简化为'原因如上所述'独立短句。",
+        "techniques": [
+          {
+            "name": "被动转主动",
+            "application": "are being exposed to译为'接触'，将英语被动句转为汉语主动句"
+          },
+          {
+            "name": "顺译法",
+            "application": "owing to原因状语在前、主句在后的语序与汉语一致，可顺译"
+          },
+          {
+            "name": "词义选择",
+            "application": "feeling new wants译为'产生新的需求'，将feeling的动态过程显化"
+          },
+          {
+            "name": "简化处理",
+            "application": "for the reasons given above简化为'原因如上所述'的短句"
+          }
+        ],
+        "pitfalls": [
+          "while误译为'当...时'，在此处应为'而、与此同时'的对比含义",
+          "exposed to误译为'暴露于'，在此处应为'接触到'的正面含义",
+          "wants误译为'缺少'（want作动词时的含义），此处为名词'需求'",
+          "given above误译为'给予上述'，应为'如上所述'"
+        ]
+      }
+    },
+    {
+      "num": 34,
+      "translation": "在欧洲早期工业化的国家中，工业化进程及其随之而来的社会结构的深刻变革经历了近一个世纪的时间，而如今一个发展中国家可能在十年左右就能完成同样的进程。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（whereas引导的对比从句）",
+        "mainClause": "the process of industrialization...was spread over nearly a century",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "that followed",
+            "function": "修饰changes，表示'随之而来的'"
+          },
+          {
+            "type": "对比从句（whereas引导）",
+            "content": "whereas nowadays a developing nation may undergo the same process in a decade or so",
+            "function": "whereas表示对比，将过去的缓慢与现在的快速进行对照"
+          }
+        ],
+        "modifiers": [
+          "in the early industrialized countries of Europe：地点状语",
+          "with all the far-reaching changes in social patterns that followed：with复合结构修饰industrialization，表示伴随",
+          "far-reaching：复合形容词修饰changes，表示'深远的'",
+          "over nearly a century：时间状语，修饰was spread",
+          "in a decade or so：时间状语，修饰may undergo"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "industrialized",
+          "phonetic": "/ɪnˈdʌstriəlaɪzd/",
+          "meaning": "工业化的",
+          "usage": "early industrialized countries指率先实现工业化的国家"
+        },
+        {
+          "word": "far-reaching",
+          "phonetic": "/fɑːr ˈriːtʃɪŋ/",
+          "meaning": "深远的、影响广泛的",
+          "usage": "复合形容词，far-reaching changes指影响深远而广泛的变化"
+        },
+        {
+          "word": "social patterns",
+          "phonetic": "/ˈsoʊʃəl ˈpætərnz/",
+          "meaning": "社会模式、社会结构",
+          "usage": "指社会的组织形式、阶层结构等宏观社会特征"
+        },
+        {
+          "word": "spread over",
+          "phonetic": "/spred ˈoʊvər/",
+          "meaning": "跨越、分布在...时间内",
+          "usage": "be spread over表示'延续...时间'，强调时间跨度"
+        },
+        {
+          "word": "whereas",
+          "phonetic": "/werˈæz/",
+          "meaning": "然而、鉴于",
+          "usage": "正式连接词，引出对比或对照信息"
+        },
+        {
+          "word": "undergo",
+          "phonetic": "/ˌʌndərˈɡoʊ/",
+          "meaning": "经历、经受",
+          "usage": "此处指发展中国家经历工业化的过程"
+        },
+        {
+          "word": "a decade or so",
+          "phonetic": "/ə ˈdekeɪd ɔːr soʊ/",
+          "meaning": "十年左右、大约十年",
+          "usage": "or so表示'大约'，修饰时间数量"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "whereas引导的对比从句",
+          "explanation": "whereas引出与主句形成对比的信息，常用于比较两种不同的情况，比while更正式",
+          "inSentence": "whereas nowadays a developing nation may undergo...将过去百年与现在十年形成强烈对比"
+        },
+        {
+          "point": "with复合结构作伴随状语/定语",
+          "explanation": "with all the far-reaching changes...修饰the process of industrialization，说明伴随的变化",
+          "inSentence": "the process of industrialization with all the far-reaching changes in social patterns that followed"
+        },
+        {
+          "point": "被动语态was spread over",
+          "explanation": "被动语态强调过程的时间跨度而非施动者，spread over表示'延续跨越'",
+          "inSentence": "was spread over nearly a century强调工业化进程的漫长"
+        },
+        {
+          "point": "that引导的定语从句",
+          "explanation": "that followed修饰changes，表示'随之发生的变化'",
+          "inSentence": "changes in social patterns that followed，followed为不及物动词表示'随后发生'"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "in the early industrialized countries of Europe / the process of industrialization / with all the far-reaching changes in social patterns that followed / was spread over nearly a century, / whereas nowadays / a developing nation may undergo the same process / in a decade or so.",
+        "restructuring": "英语with复合结构修饰process，汉语中转为'及其随之而来的...'的并列表述。英语whereas对比从句在汉语中用'而'对应。英语was spread over的被动语态转为汉语主动表达'经历了'。英语far-reaching changes in social patterns在汉语中译为'社会结构的深刻变革'，调整修饰语位置。",
+        "techniques": [
+          {
+            "name": "被动转主动",
+            "application": "was spread over译为'经历了...时间'，转为汉语主动表达"
+          },
+          {
+            "name": "with结构转并列",
+            "application": "with all the far-reaching changes...转为'及其随之而来的...变革'的并列结构"
+          },
+          {
+            "name": "对比句式",
+            "application": "whereas译为'而'，保持过去与现在的对比关系"
+          },
+          {
+            "name": "语序调整",
+            "application": "far-reaching changes in social patterns调整为'社会结构的深刻变革'，将后置修饰前置"
+          },
+          {
+            "name": "增译法",
+            "application": "在'完成同样的进程'中增译'完成'，使undergo the same process的结果更加明确"
+          }
+        ],
+        "pitfalls": [
+          "whereas误译为'鉴于'，在此处应为'而、然而'的对比含义",
+          "with结构误译为'和'的并列关系，应理解为伴随关系'及其'",
+          "spread over误译为'扩散'，应为'延续、跨越（时间）'",
+          "social patterns误译为'社会模式'，在语境中'社会结构'更贴切"
+        ]
+      }
+    },
+    {
+      "num": 35,
+      "translation": "由于人口爆炸或大规模人口迁移引发的问题，也可能产生额外的社会压力，而这些迁移本身在今天已因现代交通工具而变得相对容易。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（含复杂原因状语和后置修饰）",
+        "mainClause": "Additional social stresses may also occur",
+        "subordinateClauses": [],
+        "modifiers": [
+          "because of the population explosion or problems arising from mass migration movements：原因状语，or连接两个原因",
+          "arising from mass migration movements：现在分词短语作后置定语，修饰problems",
+          "themselves made relatively easy nowadays by modern means of transport：过去分词短语作后置修饰，修饰mass migration movements",
+          "themselves：反身代词强调mass migration movements本身",
+          "Additional：形容词修饰social stresses，表示'额外的、附加的'"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "stresses",
+          "phonetic": "/stresɪz/",
+          "meaning": "压力、紧张",
+          "usage": "social stresses指社会面临的各方面压力"
+        },
+        {
+          "word": "population explosion",
+          "phonetic": "/ˌpɒpjəˈleɪʃn ɪkˈsploʊʒən/",
+          "meaning": "人口爆炸、人口激增",
+          "usage": "固定搭配，指人口数量的急剧增长"
+        },
+        {
+          "word": "mass migration",
+          "phonetic": "/mæs maɪˈɡreɪʃən/",
+          "meaning": "大规模迁移、群众性迁移",
+          "usage": "mass修饰migration，强调迁移规模之大"
+        },
+        {
+          "word": "arising from",
+          "phonetic": "/əˈraɪzɪŋ frɒm/",
+          "meaning": "由...引起的、源自...的",
+          "usage": "arise from表示'产生于、由...引起'"
+        },
+        {
+          "word": "additional",
+          "phonetic": "/əˈdɪʃənl/",
+          "meaning": "额外的、附加的",
+          "usage": "修饰social stresses，指在已有压力基础上增加的新压力"
+        },
+        {
+          "word": "means of transport",
+          "phonetic": "/miːnz əv ˈtrænspɔːrt/",
+          "meaning": "交通工具、运输手段",
+          "usage": "means此处为'手段、工具'之意，单复数同形"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "多重后置修饰的嵌套结构",
+          "explanation": "本句包含三层嵌套修饰：problems ← arising from mass migration movements ← themselves made relatively easy...，层层递进",
+          "inSentence": "problems [arising from mass migration movements [themselves made relatively easy...by transport]]"
+        },
+        {
+          "point": "现在分词短语作后置定语",
+          "explanation": "arising from...修饰problems，表示问题的来源",
+          "inSentence": "problems arising from mass migration movements"
+        },
+        {
+          "point": "过去分词短语作后置修饰",
+          "explanation": "made relatively easy...修饰mass migration movements，说明迁移的特征",
+          "inSentence": "mass migration movements themselves made relatively easy nowadays by modern means of transport"
+        },
+        {
+          "point": "反身代词的强调用法",
+          "explanation": "themselves用于强调mass migration movements本身，突出迁移行为自身的特征",
+          "inSentence": "movements themselves made relatively easy强调'迁移本身'变得容易"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Additional social stresses may also occur / because of the population explosion / or problems arising from mass migration movements / themselves made relatively easy nowadays / by modern means of transport.",
+        "restructuring": "英语长原因状语because of...在汉语中可提前，形成'由于...也可能产生...'的句式。英语的三层嵌套修饰在汉语中需要拆解：arising from...译为'引发的'前置修饰problems；themselves made relatively easy...用'而'引出独立分句处理。英语反身代词themselves在汉语中用'本身'对应。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "because of原因状语提前至句首，形成'由于...也可能产生...'的汉语因果句式"
+          },
+          {
+            "name": "拆句法",
+            "application": "将themselves made relatively easy...拆为独立分句'而这些迁移本身在今天已因现代交通工具而变得相对容易'"
+          },
+          {
+            "name": "定语前置",
+            "application": "arising from mass migration movements前置为'大规模人口迁移引发的'"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'引发的'使problems与mass migration movements的关系显化"
+          }
+        ],
+        "pitfalls": [
+          "嵌套修饰层次不清，将arising from和made easy误认为并列关系",
+          "themselves的强调功能被忽略，未能体现'迁移本身'的含义",
+          "population explosion误译为'人口爆炸问题'而非'人口爆炸/人口激增'的直接表达",
+          "occur误译为'发生'过于普通，可译为'产生'更符合社会压力的语境"
+        ]
+      }
+    }
+  ]
+}

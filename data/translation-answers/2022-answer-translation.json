@@ -1,0 +1,512 @@
+{
+  "year": 2022,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "这场战争同时也是一制码者与破译者之间的较量——这一点甚至许多对该时期颇有研究的人都不知道。",
+      "structureAnalysis": {
+        "sentencePattern": "SVC（主系表结构）+ 插入语",
+        "mainClause": "It was also a battle between those who made codes and those who broke them（这场战争同时也是制码者和破译者之间的一场战斗）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句1",
+            "content": "who made codes",
+            "function": "修饰先行词 those（第一组人），表示\"编制密码的人\""
+          },
+          {
+            "type": "定语从句2",
+            "content": "who broke them",
+            "function": "修饰先行词 those（第二组人），表示\"破译密码的人\""
+          }
+        ],
+        "modifiers": [
+          "also：副词，修饰 was，表示\"也、同时\"",
+          "and this is unknown even to many people well read about the period：插入语（并列分句形式），对主句信息进行补充评论",
+          "well read about the period：形容词短语作后置定语，修饰 people"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "codes",
+          "phonetic": "/kəʊdz/",
+          "meaning": "密码，暗码",
+          "usage": "此处指军事通信中使用的加密代码，made codes 指编制密码，broke them 指破译密码"
+        },
+        {
+          "word": "well read",
+          "phonetic": "/wel red/",
+          "meaning": "博览群书的，学识渊博的",
+          "usage": "well read about the period 意为\"对该时期颇有研究的\"，well read 为复合形容词"
+        },
+        {
+          "word": "battle",
+          "phonetic": "/ˈbætl/",
+          "meaning": "战斗，较量",
+          "usage": "此处不是指实际的军事战斗，而是指密码编制与破译之间的智力较量"
+        },
+        {
+          "word": "those who",
+          "phonetic": "/ðəʊz huː/",
+          "meaning": "那些……的人",
+          "usage": "those who made codes 和 those who broke them 为平行结构，分别指\"制码者\"和\"破译者\""
+        },
+        {
+          "word": "unknown",
+          "phonetic": "/ˌʌnˈnəʊn/",
+          "meaning": "不为人知的，未知的",
+          "usage": "this is unknown even to... 意为\"这一点甚至连……都不知道\"，even 强调出乎意料"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "插入语结构（and this is...）",
+          "explanation": "and 引导的并列分句作为插入语嵌入主句中间，用逗号隔开，对主句信息进行补充评论或强调。",
+          "inSentence": "It was also, and this is unknown even to many people well read about the period, a battle... 中 and this is unknown... 为插入语，打断了 It was also a battle 的连续结构，增加了一个评论性信息。"
+        },
+        {
+          "point": "those who... and those who... 平行结构",
+          "explanation": "两个 those who 结构形成平行对比，分别描述两类人。",
+          "inSentence": "between those who made codes and those who broke them 中两个 those who 结构对称，分别指\"编制密码的人\"和\"破译密码的人\"。"
+        },
+        {
+          "point": "even 的强调功能",
+          "explanation": "even 用于加强语气，表示\"甚至、连\"，暗示出乎意料。",
+          "inSentence": "unknown even to many people well read about the period 中 even 强调这一事实连对该时期很有研究的人都不知道，突出了信息的冷僻程度。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "It was also, / and this is unknown / even to many people well read about the period, / a battle / between those who made codes / and those who broke them.",
+        "restructuring": "英文主干 It was also a battle 被插入语 and this is unknown... 从中断开。中文处理时将插入语移至句末，用破折号引出，译为\"——这一点甚至许多……的人都不知道\"，避免了中文句子中间被打断的不自然感。主句中 between those who... and those who... 译为\"制码者与破译者之间的较量\"，将定语从句转化为简洁的名词短语。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将嵌入主句中间的插入语 and this is unknown... 移至句末，用破折号引出，更符合中文避免句子中间被打断的表达习惯。"
+          },
+          {
+            "name": "定语从句简化",
+            "application": "those who made codes 和 those who broke them 分别简化为\"制码者\"和\"破译者\"，将定语从句转化为简洁的名词短语。"
+          },
+          {
+            "name": "增译法",
+            "application": "well read about the period 译为\"对该时期颇有研究的\"，增加\"颇有研究\"来体现 well read 的含义；battle 译为\"较量\"比\"战斗\"更贴合智力对抗的语境。"
+          }
+        ],
+        "pitfalls": [
+          "将 codes 误译为\"代码\"或\"编码\"（计算机术语），此处为军事密码学语境，应译为\"密码\"或\"暗码\"",
+          "将 well read 误译为\"读得好的\"，well read 为固定搭配，意为\"博览群书的、学识渊博的\"",
+          "忽略插入语结构，将其误读为独立的并列分句，导致句意理解混乱",
+          "将 broke them 中的 them 指代错误，them 指代 codes（密码），不是指人",
+          "将 even to many people 误译为\"甚至对许多人\"，应译为\"甚至许多……的人都不知道\"，使 even 的强调对象更清晰"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "它列出了许多从法国驻西班牙军队截获的加密文件，而这些文件的秘密正是由英军总部的一位军官乔治·斯科维尔的工作所揭示的。",
+      "structureAnalysis": {
+        "sentencePattern": "SVO（主谓宾结构）+ 并列定语从句",
+        "mainClause": "It listed many documents in code（它列出了许多加密文件）",
+        "subordinateClauses": [
+          {
+            "type": "定语从句1（that引导）",
+            "content": "that had been captured from the French army of Spain",
+            "function": "修饰先行词 many documents in code，说明文件的来源"
+          },
+          {
+            "type": "定语从句2（whose引导）",
+            "content": "whose secrets had been revealed by the work of one George Scovell, an officer in British headquarters",
+            "function": "同样修饰先行词 documents，说明文件的秘密被谁揭示"
+          }
+        ],
+        "modifiers": [
+          "in code：介词短语作后置定语，修饰 documents，表示\"加密的\"",
+          "an officer in British headquarters：同位语，解释 George Scovell 的身份",
+          "one：不定冠词替代词，用于人名前表示\"某一位\"，带有介绍性语气"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "documents in code",
+          "phonetic": "/ˈdɒkjumənts ɪn kəʊd/",
+          "meaning": "加密文件",
+          "usage": "in code 表示\"以密码形式写的\"，documents in code 即加密文件"
+        },
+        {
+          "word": "captured",
+          "phonetic": "/ˈkæptʃəd/",
+          "meaning": "缴获，截获，俘获",
+          "usage": "军事用语，指从敌方获取的文件或情报"
+        },
+        {
+          "word": "revealed",
+          "phonetic": "/rɪˈviːld/",
+          "meaning": "揭示，揭露",
+          "usage": "指通过解码工作揭示出文件中的秘密内容"
+        },
+        {
+          "word": "one George Scovell",
+          "phonetic": "/wʌn dʒɔːdʒ ˈskʌvəl/",
+          "meaning": "一位名叫乔治·斯科维尔的人",
+          "usage": "one 用于人名前，表示\"某一位\"，带有初次介绍某人的语气，暗示此人此前不为人知"
+        },
+        {
+          "word": "headquarters",
+          "phonetic": "/ˌhedˈkwɔːtəz/",
+          "meaning": "总部，司令部",
+          "usage": "British headquarters 指英军司令部"
+        },
+        {
+          "word": "the French army of Spain",
+          "phonetic": "/ðə frentʃ ˈɑːmi əv ˈspeɪn/",
+          "meaning": "法国驻西班牙军队",
+          "usage": "指拿破仑派驻西班牙的法国军队"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "并列定语从句（that... and whose...）",
+          "explanation": "两个定语从句用 and 连接，共同修饰同一个先行词 documents in code，分别从来源和秘密揭示两个角度补充信息。",
+          "inSentence": "that had been captured from... 说明文件的来源（从法军缴获），and whose secrets had been revealed by... 说明文件的秘密是如何被揭示的（由斯科维尔解码）。"
+        },
+        {
+          "point": "whose 引导的定语从句",
+          "explanation": "whose 为关系代词，表示所属关系，whose secrets = the secrets of which（documents 的秘密）。",
+          "inSentence": "whose secrets had been revealed 中 whose 指代 documents，表示\"这些文件的秘密\"。"
+        },
+        {
+          "point": "同位语结构",
+          "explanation": "an officer in British headquarters 作为 George Scovell 的同位语，解释其身份。",
+          "inSentence": "George Scovell, an officer in British headquarters 中同位语说明了斯科维尔的身份——英军司令部的一位军官。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "It listed many documents in code / that had been captured / from the French army of Spain, / and whose secrets had been revealed / by the work of one George Scovell, / an officer in British headquarters.",
+        "restructuring": "英文主干 It listed many documents in code 后接两个并列定语从句。中文将第一个 that 从句转化为前置定语\"从法国驻西班牙军队截获的加密文件\"；第二个 whose 从句用\"而这些文件的秘密\"独立成句，用\"而\"连接形成转折/补充关系。同位语直接跟在人名后译为\"……的一位军官\"。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "that had been captured from the French army of Spain 从后置定语前移为\"从法国驻西班牙军队截获的\"前置定语，修饰\"加密文件\"。"
+          },
+          {
+            "name": "分译法",
+            "application": "whose 定语从句较长，翻译时将其独立成句，用\"而这些文件的秘密\"开头，避免了过长的中文定语堆砌。"
+          },
+          {
+            "name": "指代还原",
+            "application": "whose 译为\"这些文件的\"，明确还原指代关系，使中文读者清楚\"秘密\"属于哪些文件。"
+          }
+        ],
+        "pitfalls": [
+          "将 in code 误译为\"在代码中\"，in code 意为\"加密的\"，修饰 documents",
+          "将 captured 误译为\"捕获\"（一般含义），在军事语境中应译为\"缴获\"或\"截获\"",
+          "将 one George Scovell 误译为\"一个乔治·斯科维尔\"，one 用于人名前表示\"某一位\"，有介绍性语气",
+          "将 whose 的指代对象弄错，whose 指代的是 documents（文件），而非 French army",
+          "将 the French army of Spain 误译为\"西班牙的法国军队\"，应译为\"法国驻西班牙军队\"，强调法军驻扎在西班牙"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "他无法仔细分析这位默默无闻的军官对那场国家间的大战可能做出了或没有做出什么贡献，也确实无法向我们提供更多关于此人本人的信息。",
+      "structureAnalysis": {
+        "sentencePattern": "SVO（主谓宾结构）+ 并列宾语",
+        "mainClause": "he could not analyze carefully what... or indeed tell us anything much...（他无法仔细分析……也确实无法告诉我们……）",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句（what引导）",
+            "content": "what this obscure officer may or may not have contributed to that great struggle between nations",
+            "function": "作 analyze 的宾语，说明无法仔细分析的内容"
+          }
+        ],
+        "modifiers": [
+          "carefully：副词，修饰 analyze",
+          "may or may not have contributed：情态动词的肯定否定并列，表示\"可能做出了也可能没有做出\"",
+          "to that great struggle between nations：介词短语，与 contributed 搭配，表示\"对……做出贡献\"",
+          "indeed：副词，修饰第二个并列谓语，表示\"确实、的确\"",
+          "about the man himself：介词短语，修饰 anything much"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "obscure",
+          "phonetic": "/əbˈskjʊər/",
+          "meaning": "默默无闻的，不出名的",
+          "usage": "此处形容斯科维尔在当时不为人知，不是指\"模糊的\""
+        },
+        {
+          "word": "may or may not have contributed",
+          "phonetic": "/meɪ ɔː meɪ nɒt hæv kənˈtrɪbjuːtɪd/",
+          "meaning": "可能做出了贡献，也可能没有",
+          "usage": "may have done 表示对过去事件的推测，may or may not have done 表示正反两面都不确定"
+        },
+        {
+          "word": "struggle between nations",
+          "phonetic": "/ˈstrʌɡl bɪˈtwiːn ˈneɪʃənz/",
+          "meaning": "国家间的战争/斗争",
+          "usage": "指拿破仑战争中的半岛战争，涉及英国、法国、西班牙等国"
+        },
+        {
+          "word": "anything much",
+          "phonetic": "/ˈeniθɪŋ mʌtʃ/",
+          "meaning": "很多（信息），大量",
+          "usage": "not... anything much 意为\"没有多少……\"，much 修饰 anything"
+        },
+        {
+          "word": "the man himself",
+          "phonetic": "/ðə mæn hɪmˈself/",
+          "meaning": "此人本人",
+          "usage": "himself 为强调用法，突出\"他本人\"的信息"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "what 引导的宾语从句",
+          "explanation": "what 引导的名词性从句作 analyze 的宾语，what 在从句中充当 contributed 的宾语。",
+          "inSentence": "what this obscure officer may or may not have contributed... 中 what 为 contributed 的宾语，整个从句作 analyze 的宾语。"
+        },
+        {
+          "point": "may or may not have + 过去分词",
+          "explanation": "may have done 表示对过去的推测，may or may not have done 表示\"可能做了也可能没做\"，表达不确定性。",
+          "inSentence": "may or may not have contributed 表示\"可能做出了贡献，也可能没有做出贡献\"，体现了 Oman 无法确定斯科维尔的实际贡献。"
+        },
+        {
+          "point": "并列宾语结构（could not analyze... or tell...）",
+          "explanation": "or 连接两个并列的否定宾语：could not analyze... or tell...，否定词 not 同时覆盖两个动词。",
+          "inSentence": "he could not analyze carefully what... or indeed tell us anything much... 中 could not 同时否定 analyze 和 tell 两个动作。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "he could not analyze carefully / what this obscure officer / may or may not have contributed / to that great struggle between nations / or indeed tell us anything much / about the man himself.",
+        "restructuring": "英文主干为 he could not analyze... or tell...，第一个宾语为 what 从句。中文将 could not analyze carefully 译为\"无法仔细分析\"；what 从句译为\"这位默默无闻的军官……可能做出了或没有做出什么贡献\"，保持 what 从句的整体性；第二个并列宾语 or indeed tell us anything much 译为\"也确实无法向我们提供更多……的信息\"。",
+        "techniques": [
+          {
+            "name": "宾语从句整体翻译",
+            "application": "what this obscure officer may or may not have contributed to that great struggle between nations 整体译为\"这位默默无闻的军官对那场国家间的大战可能做出了或没有做出什么贡献\"，将 what 从句转化为陈述句。"
+          },
+          {
+            "name": "分译法",
+            "application": "or indeed tell us anything much about the man himself 独立翻译为\"也确实无法向我们提供更多关于此人本人的信息\"，用\"也确实无法\"承接前面的否定。"
+          },
+          {
+            "name": "增译法",
+            "application": "obscure 译为\"默默无闻的\"，增加了\"默默\"使形象更生动；that great struggle between nations 译为\"那场国家间的大战\"，增加\"那场\"明确指代半岛战争。"
+          }
+        ],
+        "pitfalls": [
+          "将 obscure 误译为\"模糊的\"或\"黑暗的\"，此处修饰人，应译为\"默默无闻的\"或\"不出名的\"",
+          "将 may or may not have contributed 误译为\"可能贡献了\"（遗漏否定面），应同时表达\"可能做了也可能没做\"的双重不确定性",
+          "将 contributed to 误译为\"导致\"，此处 contribute to 意为\"对……做出贡献\"",
+          "将 the man himself 误译为\"那个人自己\"，himself 为强调用法，应译为\"此人本人\"",
+          "忽略 not... or 的否定覆盖关系，将 tell 误译为肯定句，实际上 could not 同时否定了 analyze 和 tell"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "拿破仑战争期间可能有过许多间谍和情报官员，但要找到他们实际提供或处理的资料通常是极其困难的。",
+      "structureAnalysis": {
+        "sentencePattern": "存在句 + but 转折并列句",
+        "mainClause": "并列句1：There may have been many spies and intelligence officers during the Napoleonic Wars；并列句2：it is usually extremely difficult to find the material they actually provided or worked on",
+        "subordinateClauses": [
+          {
+            "type": "定语从句（省略that/who）",
+            "content": "they actually provided or worked on",
+            "function": "修饰先行词 the material，说明这些资料的来源"
+          }
+        ],
+        "modifiers": [
+          "during the Napoleonic Wars：时间状语，修饰 may have been",
+          "usually：频率副词，修饰 is difficult",
+          "extremely：程度副词，修饰 difficult",
+          "actually：副词，修饰 provided or worked on，强调\"实际的\""
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "spies",
+          "phonetic": "/spaɪz/",
+          "meaning": "间谍",
+          "usage": "指从事情报搜集工作的秘密人员"
+        },
+        {
+          "word": "intelligence officers",
+          "phonetic": "/ɪnˈtelɪdʒəns ˈɒfɪsəz/",
+          "meaning": "情报官员",
+          "usage": "指在军队或政府中负责情报工作的官员，intelligence 此处指\"情报\"而非\"智力\""
+        },
+        {
+          "word": "material",
+          "phonetic": "/məˈtɪəriəl/",
+          "meaning": "资料，材料",
+          "usage": "此处指间谍和情报人员实际提供或处理的文件、情报等实物资料"
+        },
+        {
+          "word": "provided",
+          "phonetic": "/prəˈvaɪdɪd/",
+          "meaning": "提供",
+          "usage": "指间谍向其上级提供的情报资料"
+        },
+        {
+          "word": "worked on",
+          "phonetic": "/wɜːkt ɒn/",
+          "meaning": "处理，从事",
+          "usage": "指情报人员对文件资料进行的分析、解码等工作"
+        },
+        {
+          "word": "extremely difficult",
+          "phonetic": "/ɪkˈstriːmli ˈdɪfɪkəlt/",
+          "meaning": "极其困难的",
+          "usage": "extremely 修饰 difficult，强调难度之大"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "There may have been（存在句 + 情态动词）",
+          "explanation": "There be 句型与 may have been 结合，表示对过去存在状态的推测。may have been 表示\"可能曾经有过\"。",
+          "inSentence": "There may have been many spies and intelligence officers 表示\"（过去）可能有过许多间谍和情报官员\"，may have been 表达对过去情况的不确定推测。"
+        },
+        {
+          "point": "but 转折关系",
+          "explanation": "but 连接两个语义转折的并列句：前句说可能有很多情报人员（存在），后句说很难找到他们的资料（难以获取）。",
+          "inSentence": "前句肯定情报人员的存在（There may have been many...），后句转折指出资料的稀缺（it is... difficult to find...），形成\"虽然人很多，但资料很少\"的对比。"
+        },
+        {
+          "point": "it 形式主语 + 不定式真主语",
+          "explanation": "it is difficult to find... 中 it 为形式主语，真正的主语是后面的不定式短语 to find the material...。",
+          "inSentence": "it is usually extremely difficult to find the material... 中 it 替代 to find the material they actually provided or worked on 这个真正的主语。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "There may have been many spies and intelligence officers / during the Napoleonic Wars, / but it is usually extremely difficult / to find the material / they actually provided or worked on.",
+        "restructuring": "英文为 but 连接的转折并列句。中文用\"……但……\"保留转折关系。There may have been 译为\"可能有过\"的存在句；it is difficult to find 译为\"要找到……是极其困难的\"或更流畅的\"要找到……通常极其困难\"。定语从句 they actually provided or worked on 前移为\"他们实际提供或处理的\"定语。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "they actually provided or worked on 从后置定语前移为\"他们实际提供或处理的\"前置定语，修饰\"资料\"。"
+          },
+          {
+            "name": "存在句翻译",
+            "application": "There may have been 译为\"可能有过\"，保留了存在句和情态动词的推测含义。"
+          },
+          {
+            "name": "it 形式主语转化",
+            "application": "it is usually extremely difficult to find 译为\"要找到……通常是极其困难的\"，将不定式真主语提前，符合中文先说行为再说评价的语序。"
+          }
+        ],
+        "pitfalls": [
+          "将 intelligence officers 误译为\"智慧官员\"或\"智力官员\"，intelligence 此处指\"情报\"",
+          "将 may have been 误译为\"也许有\"（现在时推测），应为\"可能有过\"（过去时推测）",
+          "将 worked on 误译为\"工作于\"，work on 在此指\"处理、研究\"（情报资料）",
+          "将 material 误译为\"材料\"（物理含义），此处指\"资料、文件\"（情报含义）",
+          "忽略 actually 的强调功能，actually 强调\"实际提供的\"资料，区别于名义上或声称的资料"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "正如密码破译在西班牙争夺战中具有更广泛的意义一样，他在晋升阶梯上奋力攀登的种种努力也充分反映了英国社会的面貌。",
+      "structureAnalysis": {
+        "sentencePattern": "比较句（Just as... so... 结构）",
+        "mainClause": "his attempts to make his way up the promotion ladder speak volumes about British society（他在晋升阶梯上的努力充分反映了英国社会）",
+        "subordinateClauses": [
+          {
+            "type": "比较状语从句（Just as引导）",
+            "content": "Just as the code breaking has its wider relevance in the struggle for Spain",
+            "function": "引导比较从句，提出一个已知类比，为主句论点提供参照"
+          }
+        ],
+        "modifiers": [
+          "wider：比较级形容词，修饰 relevance，表示\"更广泛的\"",
+          "in the struggle for Spain：介词短语作状语，说明 relevance 的领域",
+          "to make his way up the promotion ladder：不定式短语作后置定语，修饰 attempts",
+          "about British society：介词短语，与 speak volumes 搭配"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "code breaking",
+          "phonetic": "/kəʊd ˈbreɪkɪŋ/",
+          "meaning": "密码破译",
+          "usage": "指破解加密通信的工作，此处指斯科维尔在半岛战争中的密码破译工作"
+        },
+        {
+          "word": "wider relevance",
+          "phonetic": "/ˈwaɪdər ˈreləvəns/",
+          "meaning": "更广泛的意义/关联",
+          "usage": "relevance 指\"相关性、意义\"，wider relevance 表示\"超越直接军事意义的更广泛价值\""
+        },
+        {
+          "word": "the struggle for Spain",
+          "phonetic": "/ðə ˈstrʌɡl fɔːr speɪn/",
+          "meaning": "西班牙争夺战",
+          "usage": "指半岛战争中英法两国争夺对西班牙控制权的军事冲突"
+        },
+        {
+          "word": "make one's way up",
+          "phonetic": "/meɪk wʌnz weɪ ʌp/",
+          "meaning": "向上攀登，奋力晋升",
+          "usage": "make one's way up 表示\"向上攀登、努力前进\"，常与职业晋升搭配"
+        },
+        {
+          "word": "promotion ladder",
+          "phonetic": "/prəˈməʊʃn ˈlædər/",
+          "meaning": "晋升阶梯",
+          "usage": "比喻用法，将职业晋升比作爬梯子"
+        },
+        {
+          "word": "speak volumes about",
+          "phonetic": "/spiːk ˈvɒljuːmz əˈbaʊt/",
+          "meaning": "充分说明，深刻揭示",
+          "usage": "speak volumes 为固定习语，意为\"充分说明、胜过千言万语\"，speak volumes about 表示\"充分说明了……\""
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "Just as... so... 比较句型",
+          "explanation": "Just as A..., so B... 表示\"正如A……一样，B也……\"，用已知事实A来类比说明B。这是英语中经典的比较句式。",
+          "inSentence": "Just as the code breaking has its wider relevance... so his attempts... speak volumes... 用密码破译的广泛意义来类比说明斯科维尔个人奋斗经历的深刻社会意义。"
+        },
+        {
+          "point": "不定式短语作定语",
+          "explanation": "to make his way up the promotion ladder 为不定式短语，修饰 attempts，说明这些努力的具体内容。",
+          "inSentence": "his attempts to make his way up the promotion ladder 中不定式短语说明 attempts 的内容——\"在晋升阶梯上努力攀登\"。"
+        },
+        {
+          "point": "习语 speak volumes",
+          "explanation": "speak volumes (about) 为英语习语，字面意为\"说了很多卷（书）\"，引申为\"充分说明、胜过千言万语\"。",
+          "inSentence": "speak volumes about British society 意为\"充分说明了英国社会的面貌\"，暗示斯科维尔的晋升经历深刻揭示了当时英国社会的阶层特征。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Just as the code breaking / has its wider relevance / in the struggle for Spain, / so his attempts / to make his way up the promotion ladder / speak volumes / about British society.",
+        "restructuring": "英文为 Just as... so... 比较句型。中文用\"正如……一样，……也……\"的句式对应。比较从句中 code breaking 译为\"密码破译\"，wider relevance 译为\"更广泛的意义\"；主句中不定式定语前移，speak volumes about 译为\"充分反映了……的面貌\"，将习语含义充分展开。",
+        "techniques": [
+          {
+            "name": "比较句型对应",
+            "application": "Just as... so... 译为\"正如……一样，……也……\"，保留了原文的类比修辞结构。"
+          },
+          {
+            "name": "语序调整",
+            "application": "to make his way up the promotion ladder 从后置定语前移为\"在晋升阶梯上奋力攀登的\"前置定语，修饰\"种种努力\"。"
+          },
+          {
+            "name": "习语意译",
+            "application": "speak volumes about British society 译为\"充分反映了英国社会的面貌\"，不仅传达了习语的核心含义（\"充分说明\"），还增加了\"面貌\"使表达更完整自然。"
+          },
+          {
+            "name": "增译法",
+            "application": "his attempts 译为\"他的种种努力\"，增加\"种种\"体现复数含义；make his way up 译为\"奋力攀登\"，增加\"奋力\"体现努力的艰辛。"
+          }
+        ],
+        "pitfalls": [
+          "将 Just as... so... 句型误译为\"因为……所以……\"（因果关系），此处为类比关系而非因果关系",
+          "将 speak volumes 误译为字面意思\"说了很多卷\"或\"大声说话\"，这是固定习语，应译为\"充分说明\"或\"深刻揭示\"",
+          "将 promotion ladder 误译为\"促销梯子\"，promotion 此处指\"晋升\"而非\"促销\"",
+          "将 make his way up 误译为\"制造他的路上去\"，make one's way up 为固定搭配，意为\"向上攀登\"",
+          "将 wider relevance 误译为\"更宽的相关性\"，应译为\"更广泛的意义\"或\"更深远的影响\"",
+          "将 the struggle for Spain 误译为\"西班牙的斗争\"，for 表示\"争夺\"的对象，应译为\"西班牙争夺战\"或\"争夺西班牙的战争\""
+        ]
+      }
+    }
+  ]
+}

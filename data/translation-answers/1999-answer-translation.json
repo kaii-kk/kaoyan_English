@@ -1,0 +1,535 @@
+{
+  "year": 1999,
+  "questions": [
+    {
+      "num": 31,
+      "translation": "几乎每个历史学家对史学都有自己的界定，但现代实践最趋一致地认为：历史学是重现和解释过去重大事件的一种尝试。",
+      "structureAnalysis": {
+        "sentencePattern": "让步状语从句 + 主句（含定语从句）",
+        "mainClause": "modern practice most closely conforms to one",
+        "subordinateClauses": [
+          {
+            "type": "让步状语从句",
+            "content": "While there are almost as many definitions of history as there are historians",
+            "function": "表示让步，承认历史定义的多样性，与主句形成转折"
+          },
+          {
+            "type": "定语从句",
+            "content": "that sees history as the attempt to recreate and explain the significant events of the past",
+            "function": "修饰one（指代definition），具体说明这个定义的内容"
+          }
+        ],
+        "modifiers": [
+          "almost as many...as：比较结构，修饰definitions的数量",
+          "most closely：副词最高级修饰conforms，表示'最为接近地'",
+          "to recreate and explain the significant events of the past：不定式短语作attempt的定语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "definition",
+          "phonetic": "/ˌdefɪˈnɪʃn/",
+          "meaning": "定义、界定",
+          "usage": "此处指对历史学学科性质和范围的界定"
+        },
+        {
+          "word": "conform to",
+          "phonetic": "/kənˈfɔːrm tuː/",
+          "meaning": "符合、遵从、趋同于",
+          "usage": "conform to one (definition)表示'趋同于某一种定义'"
+        },
+        {
+          "word": "recreate",
+          "phonetic": "/ˌriːkriˈeɪt/",
+          "meaning": "重现、再现",
+          "usage": "历史学术语，指通过研究手段重新呈现过去的事件和场景"
+        },
+        {
+          "word": "significant",
+          "phonetic": "/sɪɡˈnɪfɪkənt/",
+          "meaning": "重大的、重要的、有意义的",
+          "usage": "修饰events，强调历史学关注的是具有重要意义的历史事件"
+        },
+        {
+          "word": "practice",
+          "phonetic": "/ˈpræktɪs/",
+          "meaning": "实践、实际做法",
+          "usage": "modern practice指当代历史学的实际研究实践和方法"
+        },
+        {
+          "word": "attempt",
+          "phonetic": "/əˈtempt/",
+          "meaning": "尝试、努力",
+          "usage": "the attempt to do sth.表示'做某事的尝试/努力'"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "While引导的让步状语从句",
+          "explanation": "While位于句首表示'尽管、虽然'，引导让步状语从句，与主句形成语义上的转折对比",
+          "inSentence": "While there are almost as many definitions...as there are historians表示'尽管定义几乎和历史学家一样多'"
+        },
+        {
+          "point": "as...as比较结构",
+          "explanation": "as many definitions of history as there are historians构成等比比较，强调定义数量之多",
+          "inSentence": "almost as many definitions of history as there are historians，almost修饰整个比较结构表示'几乎'"
+        },
+        {
+          "point": "one作先行词的定语从句",
+          "explanation": "one指代前文的definition，that引导的定语从句对其进行具体说明",
+          "inSentence": "conforms to one that sees history as the attempt...，one = one definition"
+        },
+        {
+          "point": "see...as结构",
+          "explanation": "see A as B表示'将A视为B'，用于表达定义和认知",
+          "inSentence": "sees history as the attempt to recreate and explain..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "While there are almost as many definitions of history / as there are historians, / modern practice most closely conforms to one / that sees history as the attempt / to recreate and explain the significant events of the past.",
+        "restructuring": "英语While让步从句在前，汉语转为'虽然...但...'的对应结构。英语as many...as比较结构嵌入there be句型，汉语中简化为'几乎每个历史学家都有自己的界定'。英语one后的长定语从句在汉语中转为冒号引导的独立表述，降低句子复杂度。",
+        "techniques": [
+          {
+            "name": "意译法",
+            "application": "将as many definitions of history as there are historians意译为'几乎每个历史学家对史学都有自己的界定'，更加简洁自然"
+          },
+          {
+            "name": "分译法",
+            "application": "将定语从句that sees history as...拆分为冒号后的独立句'历史学是...的尝试'"
+          },
+          {
+            "name": "减译法",
+            "application": "省略most closely中的比较含义，译为'最趋一致地认为'而非'最接近地趋同于'"
+          },
+          {
+            "name": "词性转换",
+            "application": "名词attempt转为动词性表达'是...的尝试'"
+          }
+        ],
+        "pitfalls": [
+          "While误译为'当...时候'而非'虽然'，导致逻辑关系错误",
+          "one的指代对象不清晰，未能明确其指代definition",
+          "recreate误译为'重新创造'，在历史学语境中应为'重现、再现'"
+        ]
+      }
+    },
+    {
+      "num": 32,
+      "translation": "人们之所以关注历史研究的方法，与其说是因为外界对历史学作为一门知识学科的有效性的质疑，不如说是因为历史学家内部的争论。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（含less...and more...比较结构）",
+        "mainClause": "Interest in historical methods has arisen",
+        "subordinateClauses": [],
+        "modifiers": [
+          "less through external challenge to the validity of history as an intellectual discipline：介词短语作原因状语，表示较次要的原因",
+          "more from internal quarrels among historians themselves：介词短语作原因状语，表示更主要的原因",
+          "to the validity of history as an intellectual discipline：介词短语作challenge的定语",
+          "as an intellectual discipline：介词短语作history的补语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "arise",
+          "phonetic": "/əˈraɪz/",
+          "meaning": "产生、出现、兴起",
+          "usage": "不及物动词，表示兴趣、问题等的产生，过去分词为arisen"
+        },
+        {
+          "word": "validity",
+          "phonetic": "/vəˈlɪdəti/",
+          "meaning": "有效性、合理性、正当性",
+          "usage": "此处指历史学作为学科的合法地位和学术价值"
+        },
+        {
+          "word": "intellectual discipline",
+          "phonetic": "/ˌɪntəˈlektʃuəl ˈdɪsəplɪn/",
+          "meaning": "知识学科、学术领域",
+          "usage": "discipline此处意为'学科'而非'纪律'，intellectual强调其学术性"
+        },
+        {
+          "word": "quarrel",
+          "phonetic": "/ˈkwɒrəl/",
+          "meaning": "争论、分歧、争吵",
+          "usage": "internal quarrels指学术共同体内部的学术争论和分歧"
+        },
+        {
+          "word": "external",
+          "phonetic": "/ɪkˈstɜːrnl/",
+          "meaning": "外部的、外界的",
+          "usage": "与internal相对，指来自历史学学科外部的挑战"
+        },
+        {
+          "word": "challenge",
+          "phonetic": "/ˈtʃælɪndʒ/",
+          "meaning": "挑战、质疑",
+          "usage": "此处指对历史学学科合法性的质疑和挑战"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "less...and more...比较结构",
+          "explanation": "less A and more B表示'与其说是A不如说是B'，强调B比A更为重要或准确，是英语中常见的比较取舍结构",
+          "inSentence": "less through external challenge...and more from internal quarrels，强调内部争论是更主要的原因"
+        },
+        {
+          "point": "介词through和from的原因表达",
+          "explanation": "through表示'通过...途径'，from表示'源自...'，两个介词分别引导原因状语，through侧重外部触发，from侧重内部根源",
+          "inSentence": "through external challenge和from internal quarrels分别表达外因和内因"
+        },
+        {
+          "point": "名词短语作主语",
+          "explanation": "Interest in historical methods作为主语，in引导的介词短语说明兴趣的对象",
+          "inSentence": "Interest in historical methods has arisen，主语为抽象名词interest"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Interest in historical methods has arisen / less through external challenge / to the validity of history as an intellectual discipline / and more from internal quarrels / among historians themselves.",
+        "restructuring": "英语less...more结构在汉语中对应'与其说...不如说...'的经典句式。英语的原因状语through/from短语后置，汉语中提前至谓语之前。英语名词Interest作主语，汉语中转为'人们之所以关注...'的动词性表达，增补主语'人们'。",
+        "techniques": [
+          {
+            "name": "词性转换",
+            "application": "名词Interest转为动词'关注'，使汉语表达更加自然流畅"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'人们'作为汉语主语，因为英语的抽象名词主语在汉语中需要具象化"
+          },
+          {
+            "name": "对应译法",
+            "application": "less...and more...对应译为'与其说...不如说...'，保持比较取舍的逻辑关系"
+          },
+          {
+            "name": "定语前置",
+            "application": "to the validity of history as an intellectual discipline前置为'对历史学作为一门知识学科的有效性的'"
+          }
+        ],
+        "pitfalls": [
+          "less...more结构误译为'较少...较多...'，未能体现'与其说...不如说...'的逻辑关系",
+          "validity误译为'有效性'过于字面化，在学术语境中应理解为'合法性、正当性'",
+          "intellectual discipline误译为'智识纪律'，应为'知识学科'",
+          "忽略challenge的'质疑'含义，仅译为'挑战'"
+        ]
+      }
+    },
+    {
+      "num": 33,
+      "translation": "在这种转变过程中，传统的历史研究方法得到了旨在解释历史研究中新形式证据的补充方法的充实。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（被动语态）",
+        "mainClause": "traditional historical methods were augmented by additional methodologies",
+        "subordinateClauses": [],
+        "modifiers": [
+          "During this transfer：时间状语，指代上文描述的方法论转变过程",
+          "designed to interpret the new forms of evidence in the historical study：过去分词短语作后置定语，修饰additional methodologies",
+          "traditional：形容词修饰historical methods，强调传统性",
+          "additional：形容词修饰methodologies，强调补充性"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "transfer",
+          "phonetic": "/ˈtrænsfɜːr/",
+          "meaning": "转变、转移、过渡",
+          "usage": "此处指历史学从传统方法向融合社会科学方法的转变过程"
+        },
+        {
+          "word": "augment",
+          "phonetic": "/ɔːɡˈment/",
+          "meaning": "增强、充实、补充",
+          "usage": "be augmented by表示'被...所充实/增强'，指在原有基础上增添新内容"
+        },
+        {
+          "word": "methodology",
+          "phonetic": "/ˌmeθəˈdɒlədʒi/",
+          "meaning": "方法论、研究方法",
+          "usage": "复数形式methodologies指多种具体的研究方法体系"
+        },
+        {
+          "word": "interpret",
+          "phonetic": "/ɪnˈtɜːrprɪt/",
+          "meaning": "解释、诠释、解读",
+          "usage": "学术用语，指对证据和资料进行分析和解释"
+        },
+        {
+          "word": "evidence",
+          "phonetic": "/ˈevɪdəns/",
+          "meaning": "证据、史料",
+          "usage": "历史学术语，指用于历史研究的各种证据材料"
+        },
+        {
+          "word": "designed",
+          "phonetic": "/dɪˈzaɪnd/",
+          "meaning": "旨在...的、被设计用来...的",
+          "usage": "过去分词作定语，designed to do sth.表示'旨在做某事的'"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "被动语态",
+          "explanation": "were augmented by使用被动语态，突出传统方法是被充实的对象，by引出施动者（补充方法）",
+          "inSentence": "traditional historical methods were augmented by additional methodologies"
+        },
+        {
+          "point": "过去分词短语作后置定语",
+          "explanation": "designed to interpret...是过去分词短语修饰additional methodologies，表示这些方法的目的和功能",
+          "inSentence": "additional methodologies designed to interpret the new forms of evidence"
+        },
+        {
+          "point": "不定式表目的",
+          "explanation": "to interpret...作目的状语，说明这些补充方法的设计目的",
+          "inSentence": "designed to interpret the new forms of evidence in the historical study"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "During this transfer, / traditional historical methods were augmented / by additional methodologies / designed to interpret the new forms of evidence / in the historical study.",
+        "restructuring": "英语被动句were augmented by在汉语中可保留被动含义'得到了...的充实'或转为主动表达。英语designed to...的后置定语在汉语中前置为'旨在...的补充方法'。英语句子的施动者（additional methodologies）在汉语中可融入定语。",
+        "techniques": [
+          {
+            "name": "被动转主动/被动保留",
+            "application": "were augmented by译为'得到了...的充实'，以'得到'保留被动含义但更符合汉语习惯"
+          },
+          {
+            "name": "定语前置",
+            "application": "designed to interpret...转为前置定语'旨在解释...的'"
+          },
+          {
+            "name": "词义选择",
+            "application": "transfer译为'转变'而非'转移'，更符合学术方法论演变的语境"
+          },
+          {
+            "name": "语序重组",
+            "application": "将英语的'主语+被动谓语+by施动者+定语'重组为汉语的'主语+得到+定语+施动者+谓语'结构"
+          }
+        ],
+        "pitfalls": [
+          "augment误译为'增加'，应为'充实、增强'，强调在原有基础上的提升",
+          "designed to误译为'被设计的'，应理解为'旨在...的'",
+          "this transfer的指代不清，需联系上文理解为方法论转变过程",
+          "methodologies与methods混译，两者在此处含义有微妙区别：methods指具体方法，methodologies指方法论体系"
+        ]
+      }
+    },
+    {
+      "num": 34,
+      "translation": "所谓方法论究竟是指历史研究总体上特有的概念，还是指适用于历史探究各个分支的研究技术，对此人们尚无一致意见。",
+      "structureAnalysis": {
+        "sentencePattern": "存在句（There be句型）+ whether...or...选择从句",
+        "mainClause": "There is no agreement",
+        "subordinateClauses": [
+          {
+            "type": "主语从句/同位语从句（whether引导）",
+            "content": "whether methodology refers to the concepts peculiar to historical work in general or to the research techniques appropriate to the various branches of historical inquiry",
+            "function": "说明agreement的具体内容，即争论的焦点"
+          }
+        ],
+        "modifiers": [
+          "peculiar to historical work in general：形容词短语作后置定语，修饰concepts",
+          "in general：介词短语修饰historical work，表示'总体的'",
+          "appropriate to the various branches of historical inquiry：形容词短语作后置定语，修饰research techniques",
+          "various branches of historical inquiry：介词短语，说明历史研究的分支"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "agreement",
+          "phonetic": "/əˈɡriːmənt/",
+          "meaning": "一致意见、共识",
+          "usage": "no agreement表示'没有达成共识'，there is no agreement为常见学术表达"
+        },
+        {
+          "word": "refer to",
+          "phonetic": "/rɪˈfɜːr tuː/",
+          "meaning": "指的是、涉及、指代",
+          "usage": "此处用于定义性语境，表示'方法论'一词所指的对象"
+        },
+        {
+          "word": "peculiar to",
+          "phonetic": "/pɪˈkjuːliər tuː/",
+          "meaning": "...特有的、独特的",
+          "usage": "形容词短语作后置定语，peculiar to historical work表示'历史研究特有的'"
+        },
+        {
+          "word": "appropriate to",
+          "phonetic": "/əˈproʊpriət tuː/",
+          "meaning": "适合于...的、适用于...的",
+          "usage": "形容词短语作后置定语，appropriate to the various branches表示'适用于各个分支的'"
+        },
+        {
+          "word": "branches",
+          "phonetic": "/brɑːntʃɪz/",
+          "meaning": "分支、领域",
+          "usage": "branches of historical inquiry指历史探究的各个分支领域"
+        },
+        {
+          "word": "inquiry",
+          "phonetic": "/ɪnˈkwaɪəri/",
+          "meaning": "探究、研究、调查",
+          "usage": "学术用语，historical inquiry指历史探究/研究"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "whether...or...选择结构",
+          "explanation": "whether A or B表示'是A还是B'，用于引出两种可能的选择或解释，在句中充当agreement的同位语",
+          "inSentence": "whether methodology refers to the concepts...or to the research techniques...引出方法论的两种定义"
+        },
+        {
+          "point": "There is no agreement存在句",
+          "explanation": "There be句型的否定形式，表示不存在某种共识，常用于学术讨论中引出争议话题",
+          "inSentence": "There is no agreement whether...为学术文体中引出争议的经典句式"
+        },
+        {
+          "point": "形容词短语作后置定语",
+          "explanation": "peculiar to和appropriate to都是形容词短语后置修饰名词，这是英语学术文体中常见的简洁修饰方式",
+          "inSentence": "concepts peculiar to...和techniques appropriate to...均采用后置定语"
+        },
+        {
+          "point": "平行结构",
+          "explanation": "whether后的两个选项在结构上保持平行：the concepts peculiar to...和the research techniques appropriate to...",
+          "inSentence": "refers to the concepts...or to the research techniques...构成对称的选择关系"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "There is no agreement / whether methodology refers to / the concepts peculiar to historical work in general / or to the research techniques / appropriate to the various branches of historical inquiry.",
+        "restructuring": "英语There is no agreement在前，whether从句在后，汉语中将whether的两个选择前置为'所谓方法论究竟是...还是...'，'对此尚无一致意见'后置，更符合汉语先说事再说态度的习惯。英语两个后置定语peculiar to和appropriate to在汉语中均前置。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将whether的两个选择提前，agreement的判断后置，形成'...究竟...还是...，对此尚无一致意见'的汉语结构"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'所谓'和'究竟'，使whether的选择语气在汉语中更加明确"
+          },
+          {
+            "name": "定语前置",
+            "application": "peculiar to historical work in general前置为'历史研究总体上特有的'；appropriate to...前置为'适用于...的'"
+          },
+          {
+            "name": "对应译法",
+            "application": "no agreement译为'尚无一致意见'，保留学术文体的严谨性"
+          }
+        ],
+        "pitfalls": [
+          "whether...or误译为'是否...或者...'，应理解为选择关系'是...还是...'",
+          "peculiar to误译为'奇怪的'，在此处应为'特有的'",
+          "in general误译为'一般来说'，应理解为修饰historical work表示'总体的'",
+          "忽略appropriate to中to的介词功能，误译为'适当的'"
+        ]
+      }
+    },
+    {
+      "num": 35,
+      "translation": "这种谬误同样存在于那些将历史学仅仅视为对史料进行外部和内部批评的传统历史学家之中，也存在于那些将自己的研究活动等同于某些具体技术的社会科学历史学家之中。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（含并列介词短语和定语从句）",
+        "mainClause": "It applies equally to traditional historians...and to social science historians...",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "who view history as only the external and internal criticism of sources",
+            "function": "修饰traditional historians，说明其观点"
+          },
+          {
+            "type": "定语从句",
+            "content": "who equate their activity with specific techniques",
+            "function": "修饰social science historians，说明其观点"
+          }
+        ],
+        "modifiers": [
+          "equally：副词修饰applies，表示'同样地'",
+          "only：副词修饰the external and internal criticism，表示'仅仅'",
+          "to traditional historians...and to social science historians：并列的介词短语，表示applies的两个对象"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "apply to",
+          "phonetic": "/əˈplaɪ tuː/",
+          "meaning": "适用于、存在于",
+          "usage": "It applies to...表示'这适用于...'，It指代上文的technicist fallacy"
+        },
+        {
+          "word": "external and internal criticism",
+          "phonetic": "/ɪkˈstɜːrnl ænd ɪnˈtɜːrnl ˈkrɪtɪsɪzəm/",
+          "meaning": "外部批评和内部批评",
+          "usage": "史学术语：外部批评指对史料来源真实性的考证，内部批评指对史料内容可靠性的分析"
+        },
+        {
+          "word": "sources",
+          "phonetic": "/sɔːrsɪz/",
+          "meaning": "史料、文献来源",
+          "usage": "历史学术语，指历史研究中使用的一手和二手资料"
+        },
+        {
+          "word": "equate...with",
+          "phonetic": "/ɪˈkweɪt wɪð/",
+          "meaning": "将...等同于、把...与...相提并论",
+          "usage": "带有贬义色彩，暗示将复杂事物简单化的错误倾向"
+        },
+        {
+          "word": "activity",
+          "phonetic": "/ækˈtɪvəti/",
+          "meaning": "活动、研究活动",
+          "usage": "此处指历史学家的研究工作和学术实践"
+        },
+        {
+          "word": "specific",
+          "phonetic": "/spəˈsɪfɪk/",
+          "meaning": "具体的、特定的",
+          "usage": "修饰techniques，强调将历史学简化为某些特定的技术手段"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "并列的to介词短语",
+          "explanation": "applies to A and to B构成平行结构，两个to介词短语并列作applies的宾语，表示同一谬误适用于两类人",
+          "inSentence": "applies equally to traditional historians...and to social science historians..."
+        },
+        {
+          "point": "who引导的定语从句",
+          "explanation": "两个who从句分别修饰两类历史学家，说明各自的错误观点，形成对称的批评结构",
+          "inSentence": "who view history as...修饰traditional historians；who equate their activity with...修饰social science historians"
+        },
+        {
+          "point": "view...as和equate...with的平行对照",
+          "explanation": "两组动宾结构在语义上形成平行：view history as criticism和equate activity with techniques，揭示两类历史学家犯了同质化的谬误",
+          "inSentence": "view history as only the external and internal criticism 和 equate their activity with specific techniques"
+        },
+        {
+          "point": "It的指代",
+          "explanation": "It指代上文的the technicist fallacy（技术主义谬误），需结合上文语境理解",
+          "inSentence": "It applies equally to...中的It承接上句"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "It applies equally / to traditional historians / who view history as only the external and internal criticism of sources, / and to social science historians / who equate their activity with specific techniques.",
+        "restructuring": "英语It applies equally to A and to B的平行结构，在汉语中转为'同样存在于...之中，也存在于...之中'的重复句式。英语who定语从句在汉语中前置为'那些...的历史学家'。It的指代在汉语中需显化为'这种谬误'。",
+        "techniques": [
+          {
+            "name": "指代显化",
+            "application": "将It译为'这种谬误'，使指代关系明确，避免汉语读者困惑"
+          },
+          {
+            "name": "定语前置",
+            "application": "两个who从句分别前置为'那些将...的传统历史学家'和'那些将...的社会科学历史学家'"
+          },
+          {
+            "name": "重复句式",
+            "application": "用'存在于...之中，也存在于...之中'的重复结构对应英语的equally to A and to B"
+          },
+          {
+            "name": "词义选择",
+            "application": "activity译为'研究活动'而非一般的'活动'，使学术语境更加明确"
+          }
+        ],
+        "pitfalls": [
+          "It的指代不清，未能联系上文理解为'技术主义谬误'",
+          "external and internal criticism误译为'外在和内在的批评'，应使用史学术语'外部批评和内部批评'",
+          "equate...with的贬义色彩未能体现，仅译为'等于'而非'等同于'（含贬义）",
+          "equally误译为'平等地'，应为'同样地'"
+        ]
+      }
+    }
+  ]
+}

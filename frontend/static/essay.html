@@ -37,7 +37,10 @@
     <aside class="shrink-0">
       <div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm flex flex-col h-full">
         <div class="flex items-center justify-between mb-3">
-          <h3 class="font-bold text-sm">会话历史</h3>
+          <div class="flex items-center gap-2">
+            <h3 class="font-bold text-sm">会话历史</h3>
+            <button id="clear-all-sessions" class="btn btn-ghost text-xs text-red-500">清空全部</button>
+          </div>
           <button id="new-session" class="btn btn-ghost text-xs">+ 新会话</button>
         </div>
         <div id="session-list" class="flex-1 overflow-auto space-y-1 text-sm min-h-0">
@@ -55,6 +58,18 @@
           <!-- 消息列表 -->
           <div id="messages-container" class="flex-1 overflow-auto space-y-3 text-sm min-h-0 pb-4">
             <div class="text-slate-400 text-xs text-center py-8">输入题目或范文，AI 将为你分析。</div>
+          </div>
+
+          <!-- 作文题目选择器 -->
+          <div id="essay-topic-selector" class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-medium text-slate-500">📋 作文题目快速选择</span>
+              <button id="toggle-topic-selector" class="text-xs text-slate-400 hover:text-slate-600">展开 ▼</button>
+            </div>
+            <div id="topic-selector-content" class="hidden flex flex-wrap gap-2">
+              <div class="text-xs text-slate-400 py-2">加载中...</div>
+            </div>
+            <div id="topic-tip" class="hidden text-xs text-slate-400 mt-2 px-1">💡 作文模块 1 为小作文（书信、通告等），2 为大作文（看图写话）</div>
           </div>
         </div>
       </div>

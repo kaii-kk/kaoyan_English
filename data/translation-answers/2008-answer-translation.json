@@ -1,0 +1,509 @@
+{
+  "year": 2008,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "他认为，正是这种困难本身也许具有补偿性的优势，因为它迫使他长时间专注地思考每一个句子，从而使他能够发现推理和自身观察中的错误。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ that引导的宾语从句",
+        "mainClause": "he believed that...（主句骨干：主语he + 谓语believed + that引导的宾语从句）",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "that this very difficulty may have had the compensating advantage of forcing him to think long and intently about every sentence and thus enabling him to detect errors in reasoning and in his own observations",
+            "function": "作believed的宾语，说明达尔文所相信的具体内容"
+          }
+        ],
+        "modifiers": [
+          "\"this very\" 中very为形容词，强调正是「这种「困难",
+          "\"of forcing him to think long and intently about every sentence\" 介词短语作后置定语，修饰advantage",
+          "\"and thus enabling him to detect errors in reasoning and in his own observations\" 现在分词短语作结果状语，与forcing并列，表示由此产生的结果",
+          "\"in reasoning and in his own observations\" 介词短语作定语，修饰errors"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "compensating",
+          "phonetic": "/ˈkɒmpenseɪtɪŋ/",
+          "meaning": "补偿性的，弥补性的",
+          "usage": "此处作前置定语修饰advantage，表示「起到补偿作用的「优势。动词compensate意为「补偿、弥补」"
+        },
+        {
+          "word": "intently",
+          "phonetic": "/ɪnˈtentli/",
+          "meaning": "专注地，专心地",
+          "usage": "副词修饰think，表示思考的深度和专注程度。形容词形式intent意为「专心的」"
+        },
+        {
+          "word": "detect",
+          "phonetic": "/dɪˈtekt/",
+          "meaning": "发现，察觉",
+          "usage": "此处指发现推理和观察中的错误。名词形式detection，名词detective意为「侦探」"
+        },
+        {
+          "word": "reasoning",
+          "phonetic": "/ˈriːzənɪŋ/",
+          "meaning": "推理，论证",
+          "usage": "此处为名词，指逻辑推理的过程。in reasoning意为「在推理方面」"
+        },
+        {
+          "word": "advantage",
+          "phonetic": "/ədˈvɑːntɪdʒ/",
+          "meaning": "优势，有利条件",
+          "usage": "compensating advantage译为「补偿性的优势「。have the advantage of...意为「具有……的优势」"
+        },
+        {
+          "word": "force",
+          "phonetic": "/fɔːs/",
+          "meaning": "迫使，强迫",
+          "usage": "force sb. to do sth.迫使某人做某事。此处forcing him to think表示「迫使他思考」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "may have had（情态动词+完成式）",
+          "explanation": "情态动词may后接完成式have had，表示对过去事情的推测或可能性，意为「也许曾经具有「。",
+          "inSentence": "this very difficulty may have had the compensating advantage，表示达尔文认为这种困难「也许曾经具有「补偿性的优势，体现了推测的语气"
+        },
+        {
+          "point": "this very中的very作形容词",
+          "explanation": "very除常见的副词用法外，还可作形容词，置于名词前，表示「正是那个，恰恰是「，起强调作用。",
+          "inSentence": "this very difficulty意为「正是这种困难本身「，强调困难的积极作用"
+        },
+        {
+          "point": "and thus enabling...现在分词作结果状语",
+          "explanation": "现在分词短语用and thus连接，表示自然而然的结果。enabling与forcing在逻辑上并列，但enabling表示forcing所带来的结果。",
+          "inSentence": "thus enabling him to detect errors...表示「从而使他能够发现错误「，是forcing him to think的自然结果"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "he believed that / this very difficulty may have had the compensating advantage / of forcing him to think long and intently about every sentence / and thus enabling him to detect errors / in reasoning and in his own observations. 依据：按主句/从句主干/定语/结果状语/修饰成分切分",
+        "restructuring": "英文结构为\"believed that difficulty had advantage of forcing... and enabling...\"，宾语从句中advantage后接长of介词短语。中文重组为：先说「正是这种困难「，再引出「具有补偿性优势「，然后用「因为「解释优势的具体内容，将英语的后置定语转化为中文的因果解释句。",
+        "techniques": [
+          {
+            "name": "词性转换",
+            "application": "compensating advantage由形容词+名词转为「补偿性的优势「；forcing由动名词转为动词「迫使」"
+          },
+          {
+            "name": "增译法",
+            "application": "增加「因为「来衔接advantage与其具体内容之间的逻辑关系，使中文更加连贯自然"
+          },
+          {
+            "name": "分译法",
+            "application": "将forcing...和enabling...两个并列成分分译为两个短句：「迫使他长时间专注地思考每一个句子「和「从而使他能够发现……错误」"
+          }
+        ],
+        "pitfalls": [
+          "\"this very difficulty\"中very易误译为「非常「，实际上very此处为形容词，意为「正是「，应译为「正是这种困难」",
+          "\"may have had\"易忽略推测语气，直译为「有「，应译为「也许具有/可能具有」",
+          "\"of forcing...and thus enabling...\"易将enabling与forcing误视为完全并列，忽略thus所表达的因果递进关系"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "他还断言，自己进行长时间纯抽象思维的能力非常有限，因此他确信自己永远不可能在数学方面取得成功。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ that宾语从句 + for which引导的非限制性定语从句",
+        "mainClause": "He asserted that...（主句骨干：主语He + 谓语asserted + that引导的宾语从句）",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "that his power to follow a long and purely abstract train of thought was very limited",
+            "function": "作asserted的宾语，说明他断言的内容"
+          },
+          {
+            "type": "非限制性定语从句",
+            "content": "for which reason he felt certain that he never could have succeeded with mathematics",
+            "function": "修饰前面整个主句，表示原因/结果关系，which指代前面整个情况"
+          },
+          {
+            "type": "宾语从句（嵌套）",
+            "content": "that he never could have succeeded with mathematics",
+            "function": "作felt certain后的宾语，说明他确信的内容"
+          }
+        ],
+        "modifiers": [
+          "\"also\"为插入语，表示「此外、还「，连接上下文",
+          "\"to follow a long and purely abstract train of thought\"不定式短语作后置定语，修饰power",
+          "\"purely\"副词修饰abstract，强调「纯粹抽象的」"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "assert",
+          "phonetic": "/əˈsɜːt/",
+          "meaning": "断言，宣称",
+          "usage": "assert that...表示「断言……「，语气比say更坚定，表示确信地陈述"
+        },
+        {
+          "word": "train of thought",
+          "phonetic": "/treɪn əv θɔːt/",
+          "meaning": "思路，思维过程",
+          "usage": "train此处为名词，意为「一系列、连续「，a train of thought指连续的思考过程"
+        },
+        {
+          "word": "abstract",
+          "phonetic": "/ˈæbstrækt/",
+          "meaning": "抽象的",
+          "usage": "purely abstract train of thought指「纯粹抽象的思维过程「，与具体实验观察相对"
+        },
+        {
+          "word": "limited",
+          "phonetic": "/ˈlɪmɪtɪd/",
+          "meaning": "有限的，受限的",
+          "usage": "very limited表示「非常有限「，形容能力的不足"
+        },
+        {
+          "word": "succeed",
+          "phonetic": "/səkˈsiːd/",
+          "meaning": "成功",
+          "usage": "succeed with mathematics意为「在数学方面取得成功「。succeed in doing sth.为常见搭配"
+        },
+        {
+          "word": "certain",
+          "phonetic": "/ˈsɜːtn/",
+          "meaning": "确信的，肯定的",
+          "usage": "feel certain that...表示「确信……「，certain作表语"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "for which reason引导的非限制性定语从句",
+          "explanation": "for which reason = and for this reason，其中which指代前面整个主句所表达的情况。这是一种正式书面语中的因果连接方式，相当于「因此/由于这个原因「。",
+          "inSentence": "for which reason he felt certain...中which指代「他的抽象思维能力有限「这一事实，引出结果"
+        },
+        {
+          "point": "could have succeeded（情态动词+完成式）",
+          "explanation": "could have done表示过去本来能够做但未做之事。never could have succeeded表示「过去永远不可能成功「。",
+          "inSentence": "he never could have succeeded with mathematics，达尔文对自己数学能力的否定性评价"
+        },
+        {
+          "point": "不定式作后置定语",
+          "explanation": "power to follow...中不定式短语作后置定语修饰抽象名词power，说明是什么方面的能力。",
+          "inSentence": "his power to follow a long and purely abstract train of thought，「进行长时间纯抽象思维的能力」"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "He asserted, also, / that his power to follow a long and purely abstract train of thought was very limited, / for which reason / he felt certain / that he never could have succeeded with mathematics. 依据：按主句/宾语从句/定语从句连接词/从句主干/嵌套从句切分",
+        "restructuring": "英文先说断言内容（power was limited），再用for which reason引出结果。中文按同样顺序，但将for which reason译为「因此「直接连接两个分句，将嵌套的that从句译为「确信「后的宾语。英语train of thought需转化为中文习惯表达「思维过程「或「思路「。",
+        "techniques": [
+          {
+            "name": "意译法",
+            "application": "train of thought不宜直译为「思想的火车「，应译为「思维过程「或「思路「，符合中文表达习惯"
+          },
+          {
+            "name": "语序调整",
+            "application": "a long and purely abstract译为「长时间纯抽象「，将英语的形容词并列转化为中文的递进修饰"
+          },
+          {
+            "name": "衔接词显化",
+            "application": "for which reason译为「因此「，将隐含的因果关系显性化"
+          }
+        ],
+        "pitfalls": [
+          "\"train of thought\"不可直译为「一系列想法「，应使用中文惯用语「思路「或「思维过程」",
+          "\"for which reason\"易被忽略或误译，这是连接前后句的因果纽带，必须体现",
+          "\"never could have succeeded\"中的否定与虚拟语气需同时体现，译为「永远不可能成功」"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "另一方面，他并不认为有些批评家对他的指责是有根据的，这些批评家说他虽然是一位优秀的观察者，却缺乏推理能力。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO），含宾语补足语前置的倒装结构",
+        "mainClause": "he did not accept the charge as well founded（主句骨干：主语he + 谓语did not accept + 宾语the charge + 宾补as well founded）",
+        "subordinateClauses": [
+          {
+            "type": "同位语从句",
+            "content": "that, while he was a good observer, he had no power of reasoning",
+            "function": "解释charge的具体内容，是charge的同位语"
+          },
+          {
+            "type": "让步状语从句",
+            "content": "while he was a good observer",
+            "function": "在同位语从句内部表示让步，「虽然他是一位好的观察者」"
+          }
+        ],
+        "modifiers": [
+          "\"On the other hand\"连接词组，表示转折，连接上下文",
+          "\"as well founded\"宾语补足语被前置到宾语the charge之前，因宾语过长",
+          "\"made by some of his critics\"过去分词短语作后置定语，修饰the charge",
+          "\"well founded\"复合形容词，意为「有充分根据的」"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "accept",
+          "phonetic": "/əkˈsept/",
+          "meaning": "接受，认可",
+          "usage": "accept...as...意为「认为……是……「，此处否定形式did not accept as well founded表示「不认为……是有根据的」"
+        },
+        {
+          "word": "well founded",
+          "phonetic": "/wel ˈfaʊndɪd/",
+          "meaning": "有充分根据的，有道理的",
+          "usage": "复合形容词，well意为「充分地「，founded意为「有基础的「。常修饰claim, charge, argument等"
+        },
+        {
+          "word": "charge",
+          "phonetic": "/tʃɑːdʒ/",
+          "meaning": "指责，控告",
+          "usage": "此处为名词，指批评家对达尔文的指责。the charge made by...即「由……提出的指责」"
+        },
+        {
+          "word": "observer",
+          "phonetic": "/əbˈzɜːvə/",
+          "meaning": "观察者",
+          "usage": "good observer意为「优秀的观察者「，指善于观察自然现象的人"
+        },
+        {
+          "word": "power of reasoning",
+          "phonetic": "/ˈpaʊə əv ˈriːzənɪŋ/",
+          "meaning": "推理能力",
+          "usage": "power此处意为「能力「，reasoning为「推理「。no power of reasoning即「没有推理能力」"
+        },
+        {
+          "word": "critic",
+          "phonetic": "/ˈkrɪtɪk/",
+          "meaning": "批评家，评论家",
+          "usage": "此处指对达尔文持批评态度的人。注意与critical（批评的）区分"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "宾语补足语前置（accept as well founded the charge）",
+          "explanation": "正常语序为accept the charge as well founded，但因宾语the charge后有很长的同位语从句修饰，为避免歧义和头重脚轻，将宾语补足语as well founded提前到宾语之前。",
+          "inSentence": "did not accept as well founded the charge...中，as well founded提前，the charge才是真正的宾语"
+        },
+        {
+          "point": "that引导的同位语从句",
+          "explanation": "that从句解释说明the charge的具体内容。同位语从句与定语从句不同，that不作从句成分，仅起连接作用。",
+          "inSentence": "the charge...that, while he was a good observer, he had no power of reasoning，that从句完整说明了批评的具体内容"
+        },
+        {
+          "point": "while引导的让步状语从句",
+          "explanation": "while除表示「当……时候「外，还可表示「虽然、尽管「，引导让步状语从句，常置于句首。",
+          "inSentence": "while he was a good observer译为「虽然他是一位优秀的观察者「，与后面的he had no power of reasoning形成对比"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "On the other hand, / he did not accept as well founded / the charge made by some of his critics / that, while he was a good observer, / he had no power of reasoning. 依据：按连接词/主句谓语和宾补/宾语及其定语/同位语从句中的让步从句/主句内容切分",
+        "restructuring": "英语原句采用宾语补足语前置的特殊语序，宾语the charge后有过去分词定语和同位语从句两个修饰成分。中文处理时：先译「另一方面「，再将accept as well founded整合为「不认为……有根据「，然后将the charge的内容拆分为「有些批评家对他的指责「，最后用分句展开同位语从句的内容。",
+        "techniques": [
+          {
+            "name": "语序还原",
+            "application": "将accept as well founded the charge还原为正常的动宾补顺序理解，译为「不认为指责是有根据的」"
+          },
+          {
+            "name": "分译法",
+            "application": "将同位语从句从charge后拆出，独立成句：「这些批评家说他虽然……却……「，使中文更清晰"
+          },
+          {
+            "name": "被动转主动",
+            "application": "the charge made by some of his critics译为「有些批评家对他的指责「，将过去分词被动含义转为主动表达"
+          }
+        ],
+        "pitfalls": [
+          "\"accept as well founded the charge\"语序特殊，易误认为accept的宾语是as well founded，实际宾语是the charge",
+          "\"while」易误译为「当……时「，此处表示让步「虽然」",
+          "\"charge」在此处意为「指责「而非「费用「或「充电「，需根据语境准确判断"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "他谦逊地补充道，也许他「在注意到那些容易被忽略的事物并仔细观察它们方面，优于普通人。」",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ that引导的宾语从句",
+        "mainClause": "He adds that...（主句骨干：主语He + 谓语adds + that引导的宾语从句）",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "that perhaps he was \"superior to the common run of men in noticing things which easily escape attention, and in observing them carefully.\"",
+            "function": "作adds的宾语，说明他补充的内容"
+          },
+          {
+            "type": "定语从句",
+            "content": "which easily escape attention",
+            "function": "修饰things，说明是什么样的事物"
+          }
+        ],
+        "modifiers": [
+          "\"humbly\"副词作状语，修饰adds，表示说话的态度",
+          "\"perhaps\"副词表示推测语气",
+          "\"in noticing things...and in observing them carefully\"两个并列的in介词短语作状语，说明在哪些方面优于常人",
+          "\"superior to\"形容词短语，表示「优于……」"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "humbly",
+          "phonetic": "/ˈhʌmbli/",
+          "meaning": "谦逊地，谦卑地",
+          "usage": "副词修饰adds，说明达尔文说话时的谦逊态度。形容词humble意为「谦逊的」"
+        },
+        {
+          "word": "superior to",
+          "phonetic": "/suːˈpɪəriə tuː/",
+          "meaning": "优于……，比……强",
+          "usage": "形容词短语，后接比较对象。superior to sb. in sth.意为「在某方面优于某人」"
+        },
+        {
+          "word": "common run of men",
+          "phonetic": "/ˈkɒmən rʌn əv men/",
+          "meaning": "普通人，一般人",
+          "usage": "固定表达，the common run of意为「普通的、一般的「。the common run of men即「普通大众」"
+        },
+        {
+          "word": "escape attention",
+          "phonetic": "/ɪˈskeɪp əˈtenʃən/",
+          "meaning": "被忽略，逃过注意",
+          "usage": "escape此处意为「未被注意到「。things which easily escape attention即「容易被忽略的事物」"
+        },
+        {
+          "word": "noticing",
+          "phonetic": "/ˈnəʊtɪsɪŋ/",
+          "meaning": "注意到",
+          "usage": "动名词形式，与observing并列，分别表示「注意到「和「观察」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "in doing...and in doing...并列介词短语",
+          "explanation": "两个in + 动名词短语并列，说明在哪些方面具有优势。并列结构要求语法形式一致。",
+          "inSentence": "in noticing things...and in observing them carefully，两个in短语并列说明达尔文自认为优于常人的两个具体方面"
+        },
+        {
+          "point": "which引导的限制性定语从句",
+          "explanation": "which引导定语从句修饰先行词things，which在从句中作主语。",
+          "inSentence": "things which easily escape attention，定语从句说明这些事物的特征——容易被忽略"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "He adds humbly / that perhaps he was \"superior to the common run of men / in noticing things which easily escape attention, / and in observing them carefully.\" 依据：按主句/宾语从句主干/第一个in短语/第二个in短语切分",
+        "restructuring": "英文结构为superior to...in A and in B，中文将in的两个方面提前到「优于普通人「之前，形成「在……方面优于普通人「的中文惯用句式。定语从句which easily escape attention转化为前置定语「容易被忽略的「。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将superior to...in...的英语语序调整为中文的「在……方面优于……「，先说方面再说比较"
+          },
+          {
+            "name": "定语前置",
+            "application": "which easily escape attention定语从句转化为前置定语「容易被忽略的「，修饰「事物」"
+          },
+          {
+            "name": "增译法",
+            "application": "在「方面「一词为增译，帮助中文读者理解in短语的功能"
+          }
+        ],
+        "pitfalls": [
+          "\"the common run of men\"不可直译为「普通的一群人「，应译为「普通人「或「一般人」",
+          "\"escape attention\"不可直译为「逃跑「，应译为「被忽略「或「未引起注意」",
+          "\"in noticing...and in observing...\"两个in短语的并列关系需清晰体现，不可遗漏其中一个"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "达尔文确信，失去这些爱好不仅意味着失去幸福，而且可能对智力有害，更有可能对道德品质有害。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ that引导的宾语从句，含not only...but...并列结构",
+        "mainClause": "Darwin was convinced that...（主句骨干：主语Darwin + 谓语was convinced + that引导的宾语从句）",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "that the loss of these tastes was not only a loss of happiness, but might possibly be injurious to the intellect, and more probably to the moral character",
+            "function": "作was convinced的宾语，说明达尔文确信的内容"
+          }
+        ],
+        "modifiers": [
+          "\"not only...but...\"并列连词，连接宾语从句中的两个谓语成分",
+          "\"of these tastes\"介词短语作定语修饰loss，指「这些爱好的丧失」",
+          "\"possibly\"副词修饰might be，表示可能性",
+          "\"more probably\"比较级副词短语，表示更大的可能性",
+          "\"to the intellect\"和\"to the moral character\"介词短语，分别作injurious的宾语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "convinced",
+          "phonetic": "/kənˈvɪnst/",
+          "meaning": "确信的，深信的",
+          "usage": "be convinced that...意为「确信……「。此处表示达尔文对此深信不疑"
+        },
+        {
+          "word": "tastes",
+          "phonetic": "/teɪsts/",
+          "meaning": "爱好，趣味",
+          "usage": "此处为名词复数，指达尔文曾经拥有的各种兴趣爱好（如文学、音乐等）。需结合上下文理解"
+        },
+        {
+          "word": "injurious",
+          "phonetic": "/ɪnˈdʒʊəriəs/",
+          "meaning": "有害的",
+          "usage": "形容词，be injurious to...意为「对……有害「。与harmful to同义"
+        },
+        {
+          "word": "intellect",
+          "phonetic": "/ˈɪntəlekt/",
+          "meaning": "智力，理智",
+          "usage": "名词，指人的智力能力或理智。the intellect即「智力」"
+        },
+        {
+          "word": "moral character",
+          "phonetic": "/ˈmɒrəl ˈkærəktə/",
+          "meaning": "道德品质，品格",
+          "usage": "moral作形容词修饰character，指人的道德品行"
+        },
+        {
+          "word": "loss",
+          "phonetic": "/lɒs/",
+          "meaning": "丧失，损失",
+          "usage": "the loss of these tastes指「这些爱好的丧失「，不是通常意义上的「损失」"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "not only...but...并列结构",
+          "explanation": "not only A but (also) B连接两个并列成分。此处连接宾语从句中的两个谓语：was a loss of happiness 和 might be injurious。",
+          "inSentence": "was not only a loss of happiness, but might possibly be injurious...，连接「丧失幸福「和「对智力有害「两个层面"
+        },
+        {
+          "point": "省略结构（and more probably to the moral character）",
+          "explanation": "最后一个并列成分省略了与前面相同的谓语might be injurious，完整形式为and (might) more probably (be injurious) to the moral character。",
+          "inSentence": "and more probably to the moral character省略了重复成分，用more probably强调对道德品质的危害可能性更大"
+        },
+        {
+          "point": "被动语态be convinced",
+          "explanation": "be convinced that...表示主语「被说服/确信「某事。虽为被动形式，中文常译为主动「确信「。",
+          "inSentence": "Darwin was convinced that...译为「达尔文确信……」"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Darwin was convinced / that the loss of these tastes / was not only a loss of happiness, / but might possibly be injurious to the intellect, / and more probably to the moral character. 依据：按主句/从句主语/第一个谓语/第二个谓语/第三个并列成分切分",
+        "restructuring": "英文not only...but...and...三层并列，中文用「不仅……而且……更……「对应。最后一处省略结构需补全谓语，译为「更有可能对道德品质有害「。tastes需结合上下文译为「爱好「而非「味道「。",
+        "techniques": [
+          {
+            "name": "增译法（补全省略）",
+            "application": "and more probably to the moral character省略了might be injurious，中文需补出「有害「：译为「更有可能对道德品质有害」"
+          },
+          {
+            "name": "词义选择",
+            "application": "tastes根据上下文（达尔文曾热爱文学、音乐等）译为「爱好「而非「味觉「或「品味」"
+          },
+          {
+            "name": "递进表达",
+            "application": "not only...but...and more probably...译为「不仅……而且可能……更有可能……「，体现三层递进关系"
+          }
+        ],
+        "pitfalls": [
+          "\"tastes\"极易误译为「味道「或「口味「，根据上文语境应译为「爱好「或「趣味」",
+          "最后一处省略结构易被忽略，导致翻译不完整",
+          "\"more probably\"的比较含义（比前面可能性更大）需体现出来"
+        ]
+      }
+    }
+  ]
+}

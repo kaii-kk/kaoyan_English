@@ -10,6 +10,7 @@ import studylogRouter from './routes/studylog.js';
 import configRouter from './routes/config.js';
 import uploadRouter from './routes/upload.js';
 import essayRouter from './routes/essay.js';
+import translationRouter from './routes/translation.js';
 
 const app = express();
 app.use(express.json({ limit: '2mb' }));
@@ -22,6 +23,7 @@ app.use('/api/study-log', studylogRouter);
 app.use('/api/config', configRouter);
 app.use('/api/upload', uploadRouter);
 app.use('/api/essay', essayRouter);
+app.use('/api/translation-answers', translationRouter);
 
 app.get('/api/status', (req, res) => {
   const papersExist = fs.existsSync(config.papersFile);
@@ -34,6 +36,15 @@ app.get('/api/status', (req, res) => {
 
 const staticDir = path.join(config.root, 'frontend', 'static');
 app.use(express.static(staticDir));
+
+// 新题型 HTML 文件静态服务
+const htmlNewDir = path.join(config.root, 'data', 'html-new');
+app.use('/html-new', express.static(htmlNewDir));
+
+// 答案数据
+app.get('/data/answers.json', (req, res) => {
+  res.sendFile(path.join(config.root, 'data', 'answers.json'));
+});
 
 app.listen(config.port, () => {
   console.log(`考研英语学习网站已启动: http://localhost:${config.port}`);

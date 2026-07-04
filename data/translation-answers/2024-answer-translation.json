@@ -1,0 +1,518 @@
+{
+  "year": 2024,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "它们有时会跋涉六十多英里去寻找食物或水源，而且非常擅长确定其他大象的位置——即使这些大象不在视线范围之内。",
+      "structureAnalysis": {
+        "sentencePattern": "并列谓语（and连接两个谓语），含宾语从句",
+        "mainClause": "They sometimes travel more than sixty miles and are very good at working out...",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "where other elephants are",
+            "function": "作work out的宾语，说明需要确定的内容"
+          },
+          {
+            "type": "让步状语从句（省略形式）",
+            "content": "even when they are out of sight",
+            "function": "补充说明即使不在视线范围内也能定位的能力"
+          }
+        ],
+        "modifiers": [
+          "sometimes — 频度副词修饰travel",
+          "more than sixty miles — 数量短语作距离状语",
+          "to find food or water — 不定式短语作目的状语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "work out",
+          "phonetic": "/wɜːrk aʊt/",
+          "meaning": "弄清楚，确定",
+          "usage": "短语动词，此处指通过推理或感知确定位置"
+        },
+        {
+          "word": "out of sight",
+          "phonetic": "/aʊt əv saɪt/",
+          "meaning": "在视线之外，看不见",
+          "usage": "固定表达，指超出目力所及的范围"
+        },
+        {
+          "word": "spatial acuity",
+          "phonetic": "/ˈspeɪʃəl əˈkjuːɪti/",
+          "meaning": "空间感知敏锐度",
+          "usage": "心理学术语，指对空间方位关系的精确感知能力（本句未直接出现但在上下文中）"
+        },
+        {
+          "word": "remarkable",
+          "phonetic": "/rɪˈmɑːrkəbl/",
+          "meaning": "非凡的，显著的",
+          "usage": "强调超出寻常的突出特征"
+        },
+        {
+          "word": "travel",
+          "phonetic": "/ˈtrævəl/",
+          "meaning": "行进，跋涉",
+          "usage": "此处指动物的长距离移动，译为'跋涉'更能体现距离之远"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "并列谓语",
+          "explanation": "and连接两个并列谓语，共享同一主语",
+          "inSentence": "travel... and are very good at... 两个谓语描述同一主语'它们'（大象）的行为"
+        },
+        {
+          "point": "where引导的宾语从句",
+          "explanation": "where引导的从句作介词或动词的宾语",
+          "inSentence": "where other elephants are 作work out的宾语"
+        },
+        {
+          "point": "破折号引出补充说明",
+          "explanation": "破折号后的内容对前面陈述进行补充或强调",
+          "inSentence": "even when they are out of sight 补充强调大象定位能力的超强程度"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "They sometimes travel more than sixty miles / to find food or water, / and are very good at working out / where other elephants are / —even when they are out of sight. 切分依据：按两个并列谓语各自的语义单位切分",
+        "restructuring": "英语travel后直接跟距离，汉语可增加'跋涉'以体现艰辛；working out where... 可译为'确定……的位置'以符合汉语表达；破折号后内容保持原文形式",
+        "techniques": [
+          {
+            "name": "增译法",
+            "application": "travel增译为'跋涉'，比单纯的'行进'更能体现长距离移动的艰辛"
+          },
+          {
+            "name": "词性转换",
+            "application": "working out where other elephants are 中的where从句转为名词短语'其他大象的位置'"
+          },
+          {
+            "name": "语序调整",
+            "application": "out of sight 译为'不在视线范围之内'，增加'这些大象'使指代更明确"
+          }
+        ],
+        "pitfalls": [
+          "they（第二个they）的指代容易混淆，第一个they指大象本身，第二个they指其他大象（other elephants）",
+          "working out 容易被误译为'锻炼'，此处含义为'弄清楚/确定'",
+          "more than sixty miles 需注意'多'的位置，是'六十多英里'而非'超过六十英里'"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "研究人员确信，大象始终能够精确地知道自己相对于所需所有资源的位置，因此它们既能抄近路，也能沿着熟悉的路线行进。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表（SVC）+ that引导的宾语从句（从句内含并列谓语）",
+        "mainClause": "The researchers are convinced that...",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "that the elephants always know precisely where they are in relation to all the resources they need, and can therefore take shortcuts, as well as following familiar routes",
+            "function": "作are convinced的宾语，说明研究人员确信的内容"
+          },
+          {
+            "type": "宾语从句（嵌套）",
+            "content": "where they are in relation to all the resources they need",
+            "function": "作know的宾语，说明大象知道的内容"
+          },
+          {
+            "type": "定语从句（省略that）",
+            "content": "they need",
+            "function": "修饰resources，省略了关系代词that/which"
+          }
+        ],
+        "modifiers": [
+          "precisely — 副词修饰know，强调认知的精确程度",
+          "in relation to all the resources — 介词短语说明位置参照系",
+          "therefore — 连接副词，表示因果关系",
+          "as well as following familiar routes — 并列结构，补充说明除抄近路外的另一种行进方式"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "convinced",
+          "phonetic": "/kənˈvɪnst/",
+          "meaning": "确信的，深信的",
+          "usage": "be convinced that 表示经过论证后的坚定信念"
+        },
+        {
+          "word": "precisely",
+          "phonetic": "/prɪˈsaɪsli/",
+          "meaning": "精确地，准确地",
+          "usage": "修饰know，强调大象定位能力的精确程度"
+        },
+        {
+          "word": "in relation to",
+          "phonetic": "/ɪn rɪˈleɪʃən tuː/",
+          "meaning": "相对于，关于",
+          "usage": "此处表示以资源为参照物的相对位置关系"
+        },
+        {
+          "word": "take shortcuts",
+          "phonetic": "/teɪk ˈʃɔːrtkʌts/",
+          "meaning": "抄近路，走捷径",
+          "usage": "固定搭配，指选择较短的路径到达目的地"
+        },
+        {
+          "word": "familiar routes",
+          "phonetic": "/fəˈmɪliər ruːts/",
+          "meaning": "熟悉的路线",
+          "usage": "指大象曾经走过的、已知路径"
+        },
+        {
+          "word": "resources",
+          "phonetic": "/ˈriːsɔːrsɪz/",
+          "meaning": "资源",
+          "usage": "此处指大象所需的食物、水源等生存资源"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "be convinced that 宾语从句",
+          "explanation": "convinced为形容词化的过去分词，that引导的从句作其宾语",
+          "inSentence": "are convinced that... 引出研究人员所确信的完整内容"
+        },
+        {
+          "point": "并列谓语与因果连接",
+          "explanation": "and连接两个动作，therefore表明第二个动作是第一个的结果",
+          "inSentence": "know...and can therefore take shortcuts 中therefore明确了因果关系"
+        },
+        {
+          "point": "as well as 并列结构",
+          "explanation": "as well as 表示'以及/也'，连接并列成分",
+          "inSentence": "take shortcuts, as well as following familiar routes 并列两种行进方式"
+        },
+        {
+          "point": "省略关系代词的定语从句",
+          "explanation": "当关系代词在从句中作宾语时可省略",
+          "inSentence": "the resources they need 中省略了that/which（作need的宾语）"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The researchers are convinced / that the elephants always know precisely / where they are in relation to all the resources they need, / and can therefore take shortcuts, / as well as following familiar routes. 切分依据：按主句—宾语从句主干—位置状语—并列动作层次切分",
+        "restructuring": "英语where从句需转为'自己相对于……的位置'的名词短语；in relation to 译为'相对于'前置；therefore的因果关系用'因此'体现；as well as 用'既……也……'的并列句式表达",
+        "techniques": [
+          {
+            "name": "语序重组",
+            "application": "where they are in relation to all the resources 重组为'自己相对于所需所有资源的位置'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'行进'补充following familiar routes后的隐含动作；增加'它们'使主语明确"
+          },
+          {
+            "name": "词性转换",
+            "application": "precisely由副词转为形容词'精确的'修饰'知道'，更符合汉语习惯"
+          }
+        ],
+        "pitfalls": [
+          "where they are 的they指大象本身（而非其他大象），需结合上下文判定",
+          "in relation to 容易被误译为'关于'，此处应译为'相对于'",
+          "as well as following 中following是动名词形式，需注意与take shortcuts并列而非修饰关系",
+          "therefore 体现的是因果逻辑，不能忽略——大象因为知道位置所以才能抄近路"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "一种可能性是，它们仅靠眼睛来尝试所发现的植物，但这可能会浪费大量时间和精力，尤其是因为它们的视力实际上并不怎么好。",
+      "structureAnalysis": {
+        "sentencePattern": "并列句（but连接），前一分句含表语从句，后一分句含原因状语从句",
+        "mainClause": "One possibility was that... but that would probably result in...",
+        "subordinateClauses": [
+          {
+            "type": "表语从句",
+            "content": "that they merely used their eyes and tried out the plants they found",
+            "function": "作was的表语，说明'可能性'的具体内容"
+          },
+          {
+            "type": "定语从句（省略that/which）",
+            "content": "they found",
+            "function": "修饰the plants，省略了关系代词"
+          },
+          {
+            "type": "原因状语从句",
+            "content": "because their eyesight is actually not very good",
+            "function": "解释为何会造成浪费，由not least修饰强调"
+          }
+        ],
+        "modifiers": [
+          "merely — 副词修饰used，强调仅仅依靠视觉",
+          "probably — 副词修饰would result，表示推测",
+          "not least — 固定短语修饰because，意为'尤其/特别'"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "merely",
+          "phonetic": "/ˈmɪrli/",
+          "meaning": "仅仅，只不过",
+          "usage": "表示限定，强调手段的单一和简单"
+        },
+        {
+          "word": "try out",
+          "phonetic": "/traɪ aʊt/",
+          "meaning": "尝试，试用",
+          "usage": "短语动词，此处指逐一尝试不同的植物"
+        },
+        {
+          "word": "result in",
+          "phonetic": "/rɪˈzʌlt ɪn/",
+          "meaning": "导致，造成",
+          "usage": "固定搭配，引出某行为的结果或后果"
+        },
+        {
+          "word": "not least",
+          "phonetic": "/nɒt liːst/",
+          "meaning": "尤其是，特别是",
+          "usage": "固定短语，相当于especially/particularly，用于强调某因素的重要性"
+        },
+        {
+          "word": "eyesight",
+          "phonetic": "/ˈaɪsaɪt/",
+          "meaning": "视力",
+          "usage": "指视觉能力，此处说明大象的视力并不出色"
+        },
+        {
+          "word": "wasted",
+          "phonetic": "/ˈweɪstɪd/",
+          "meaning": "浪费的，白费的",
+          "usage": "过去分词作定语修饰time and energy"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "表语从句",
+          "explanation": "that引导的从句跟在系动词was后作表语",
+          "inSentence": "that they merely used their eyes and tried out... 说明'一种可能性'是什么"
+        },
+        {
+          "point": "not least because",
+          "explanation": "固定搭配，意为'尤其是因为/特别重要的是'，强调该原因的核心地位",
+          "inSentence": "not least because their eyesight is actually not very good 突出视力差是关键原因"
+        },
+        {
+          "point": "would的推测用法",
+          "explanation": "would用于表示对假设情况的推测或判断",
+          "inSentence": "that would probably result in 表示在假设前提下的可能结果"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "One possibility was / that they merely used their eyes / and tried out the plants they found, / but that would probably result in / a lot of wasted time and energy, / not least because / their eyesight is actually not very good. 切分依据：按表语从句—并列转折—原因层次切分",
+        "restructuring": "英语表语从句中的并列动作used...and tried out需紧凑表达；英语定语从句they found前置于plants；not least because需突出强调语气，译为'尤其是因为'",
+        "techniques": [
+          {
+            "name": "定语从句前置",
+            "application": "the plants they found 译为'所发现的植物'，将定语从句前移"
+          },
+          {
+            "name": "词性转换",
+            "application": "wasted time and energy 中的wasted由过去分词转为动词短语'浪费'，译为'浪费大量时间和精力'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'来'连接'靠眼睛'和'尝试'之间的动作关系；'实际上'体现actually的语气"
+          }
+        ],
+        "pitfalls": [
+          "not least because 容易被误译为'不仅仅是因为'，实际含义是'尤其是因为/特别重要的一点是'",
+          "that（第二个that）指代前面的整个假设情况，容易被误译为某个具体名词",
+          "tried out 与 tried 含义不同，try out 强调'试验性地尝试'",
+          "actually 修饰的是 not very good，而非修饰整个句子"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "植物释放的挥发性化学物质能够传播很远的距离，而且它们具有很强的特征性：每种植物或树木都有自己独特的气味标识。",
+      "structureAnalysis": {
+        "sentencePattern": "并列句（and连接）+ 冒号引出解释说明",
+        "mainClause": "The volatile chemicals can be carried a long way, and they are very characteristic",
+        "subordinateClauses": [],
+        "modifiers": [
+          "produced by plants — 过去分词短语作后置定语，修饰chemicals，说明化学物质的来源",
+          "volatile — 形容词前置定语，修饰chemicals",
+          "a long way — 名词短语作距离状语",
+          "very — 副词修饰characteristic"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "volatile",
+          "phonetic": "/ˈvɒlətaɪl/",
+          "meaning": "挥发性的，易挥发的",
+          "usage": "化学术语，指容易蒸发扩散的物质特性"
+        },
+        {
+          "word": "chemicals",
+          "phonetic": "/ˈkemɪkəlz/",
+          "meaning": "化学物质",
+          "usage": "此处指植物产生的气味分子"
+        },
+        {
+          "word": "characteristic",
+          "phonetic": "/ˌkærɪktəˈrɪstɪk/",
+          "meaning": "有特征的，独特的",
+          "usage": "形容词用法，指具有辨识度和区别性"
+        },
+        {
+          "word": "odor",
+          "phonetic": "/ˈoʊdər/",
+          "meaning": "气味，味道",
+          "usage": "指可被嗅觉感知的气味，此处为中性用法"
+        },
+        {
+          "word": "signature",
+          "phonetic": "/ˈsɪɡnətʃər/",
+          "meaning": "标识，特征签名",
+          "usage": "比喻用法，指独特的、可识别的标志，如同个人签名般独一无二"
+        },
+        {
+          "word": "particular",
+          "phonetic": "/pəˈtɪkjələr/",
+          "meaning": "独特的，特有的",
+          "usage": "强调个体之间的差异和独特性"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "过去分词作后置定语",
+          "explanation": "过去分词短语置于名词后，表示被动意义",
+          "inSentence": "produced by plants 修饰chemicals，表示'被植物产生的'化学物质"
+        },
+        {
+          "point": "被动语态",
+          "explanation": "can be carried 为被动语态，表示化学物质被携带/传播",
+          "inSentence": "can be carried a long way 表示化学物质可以被远距离传播"
+        },
+        {
+          "point": "冒号引出解释",
+          "explanation": "冒号后是对前面陈述的具体解释或展开说明",
+          "inSentence": "冒号后具体解释为什么说这些化学物质'具有很强的特征性'"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The volatile chemicals / produced by plants / can be carried a long way, / and they are very characteristic: / Each plant or tree has its own particular odor signature. 切分依据：按主语—定语—谓语—并列分句—冒号解释层次切分",
+        "restructuring": "英语produced by plants后置于chemicals，汉语前移为'植物释放的'；被动语态can be carried转为主动含义'能够传播'；冒号后内容直译即可",
+        "techniques": [
+          {
+            "name": "定语前置",
+            "application": "produced by plants 前移为'植物释放的'，置于'挥发性化学物质'前"
+          },
+          {
+            "name": "被动转主动",
+            "application": "can be carried 译为'能够传播'，化被动为主动"
+          },
+          {
+            "name": "增译法",
+            "application": "a long way 增译为'很远的距离'使表达完整；增加'释放'使produced的含义更明确"
+          }
+        ],
+        "pitfalls": [
+          "produced by plants 容易被误译为'植物生产的'，在化学语境中应译为'植物释放/产生的'",
+          "carried 不是'搬运'而是'传播/扩散'的含义",
+          "odor signature 是比喻用法，不能直译为'气味签名'，应译为'气味标识/气味特征'",
+          "characteristic 此处是形容词'有特征的'，不是名词'特征'"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "实验表明，大象很可能会利用嗅觉来识别哪些树林片区的树木适合食用，其次还可以评估每个片区内树木的质量。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ that宾语从句（从句内含并列不定式）",
+        "mainClause": "The experiment showed that...",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "that elephants may well use smell to identify patches of trees that are good to eat, and secondly to assess the quality of the trees within each patch",
+            "function": "作showed的宾语，说明实验揭示的内容"
+          },
+          {
+            "type": "定语从句",
+            "content": "that are good to eat",
+            "function": "修饰patches of trees，说明可食用的树林片区"
+          }
+        ],
+        "modifiers": [
+          "may well — 情态动词短语修饰use，表示'很可能'",
+          "secondly — 副词标记第二个并列目的",
+          "within each patch — 介词短语作后置定语，修饰the trees"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "may well",
+          "phonetic": "/meɪ wel/",
+          "meaning": "很可能，有充分理由",
+          "usage": "固定搭配，表示有充分根据的推测，语气比may更强"
+        },
+        {
+          "word": "patches of trees",
+          "phonetic": "/ˈpætʃɪz əv triːz/",
+          "meaning": "树林片区，成片的树木",
+          "usage": "patch指一片、一块区域，此处指分布成片的树林区域"
+        },
+        {
+          "word": "assess",
+          "phonetic": "/əˈses/",
+          "meaning": "评估，评定",
+          "usage": "指对某事物的质量或价值做出判断"
+        },
+        {
+          "word": "identify",
+          "phonetic": "/aɪˈdentɪfaɪ/",
+          "meaning": "识别，辨别",
+          "usage": "此处指通过嗅觉区分和辨识可食用的树林"
+        },
+        {
+          "word": "secondly",
+          "phonetic": "/ˈsekəndli/",
+          "meaning": "其次，第二",
+          "usage": "用于列举中引出第二点"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "may well 表示推测",
+          "explanation": "may well比may的推测语气更强，表示有充分理由的合理推断",
+          "inSentence": "elephants may well use smell 表示实验证据支持的合理推测"
+        },
+        {
+          "point": "并列不定式",
+          "explanation": "两个不定式通过and连接，共享同一谓语use smell",
+          "inSentence": "to identify... and secondly to assess... 两个不定式分别表示嗅觉的两个用途"
+        },
+        {
+          "point": "定语从句",
+          "explanation": "that引导定语从句修饰先行词",
+          "inSentence": "that are good to eat 修饰patches of trees"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The experiment showed / that elephants may well use smell / to identify patches of trees / that are good to eat, / and secondly / to assess the quality of the trees within each patch. 切分依据：按主句—宾语从句主干—目的1—定语—目的2层次切分",
+        "restructuring": "英语may well 译为'很可能'；定语从句that are good to eat前移为'适合食用的'前置定语；英语patches of trees译为'树林片区'更符合汉语表达习惯",
+        "techniques": [
+          {
+            "name": "定语从句前置",
+            "application": "that are good to eat 前移为'适合食用的'，修饰'树木/树林片区'"
+          },
+          {
+            "name": "语序调整",
+            "application": "patches of trees 译为'树林片区'或'哪些树木'，将英语后置结构前置化"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'还可以'使secondly的递进关系更加自然流畅"
+          }
+        ],
+        "pitfalls": [
+          "may well 容易被误译为简单的'可能'，实际含义是'很可能/有充分理由'",
+          "patches 容易被误译为'补丁'，此处是地理概念'片区/地块'",
+          "good to eat 的主语是trees（树木/植物），不是大象，需注意语义关系",
+          "secondly 容易被忽略，需明确体现'其次'的列举功能"
+        ]
+      }
+    }
+  ]
+}

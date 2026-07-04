@@ -1,0 +1,498 @@
+{
+  "year": 2020,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "随着教会的教义和思维方式被文艺复兴所取代，中世纪与近代之间的鸿沟已被弥合，从而通向全新的、尚未探索的知识领域。",
+      "structureAnalysis": {
+        "sentencePattern": "SVO（主谓宾结构）+ with独立主格结构",
+        "mainClause": "the gap between the Medieval and modern periods had been bridged（中世纪与近代之间的鸿沟已被弥合）",
+        "subordinateClauses": [],
+        "modifiers": [
+          "With the Church's teachings and ways of thinking eclipsed by the Renaissance：with复合结构作原因/背景状语，说明教会教义被文艺复兴取代的背景",
+          "between the Medieval and modern periods：介词短语作后置定语，修饰 the gap",
+          "leading to new and unexplored intellectual territories：现在分词短语作结果状语，表示弥合鸿沟后的结果"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "eclipse",
+          "phonetic": "/ɪˈklɪps/",
+          "meaning": "使黯然失色，取代，使失去光辉",
+          "usage": "此处为动词过去分词，be eclipsed by 表示\"被……所取代/黯然失色\"，原义为日食/月食，引申为\"使失去重要性\""
+        },
+        {
+          "word": "teachings",
+          "phonetic": "/ˈtiːtʃɪŋz/",
+          "meaning": "教义，学说",
+          "usage": "the Church's teachings 指天主教会的教义和信条"
+        },
+        {
+          "word": "gap",
+          "phonetic": "/ɡæp/",
+          "meaning": "鸿沟，差距，断层",
+          "usage": "the gap between... and... 表示两者之间的差距或断层，此处指中世纪与近代之间的思想断裂"
+        },
+        {
+          "word": "bridge",
+          "phonetic": "/brɪdʒ/",
+          "meaning": "弥合，架桥，消除（差距）",
+          "usage": "bridge the gap 为固定搭配，意为\"弥合鸿沟/消除差距\"，此处为被动语态"
+        },
+        {
+          "word": "unexplored",
+          "phonetic": "/ˌʌnɪkˈsplɔːd/",
+          "meaning": "尚未探索的，未知的",
+          "usage": "un- + explored，表示\"尚未被探索的\"，修饰 intellectual territories"
+        },
+        {
+          "word": "intellectual territories",
+          "phonetic": "/ˌɪntəˈlektʃuəl ˈterɪtəriz/",
+          "meaning": "知识领域，思想疆域",
+          "usage": "territory 此处为抽象含义，指\"领域、范围\"；intellectual territories 指思想和学术的领域"
+        },
+        {
+          "word": "the Medieval period",
+          "phonetic": "/ðə ˌmediˈiːvl ˈpɪəriəd/",
+          "meaning": "中世纪时期",
+          "usage": "Medieval 指\"中世纪的\"（约公元5世纪至15世纪），the Medieval period 与 modern period 形成对比"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "with复合结构作状语",
+          "explanation": "with + 名词 + 过去分词 构成独立主格结构，作原因或背景状语，说明主句动作发生的背景或原因。",
+          "inSentence": "With the Church's teachings and ways of thinking eclipsed by the Renaissance 中，the Church's teachings and ways of thinking 是名词短语，eclipsed 是过去分词表被动（被文艺复兴取代），整个结构作背景状语。"
+        },
+        {
+          "point": "过去完成时被动语态（had been bridged）",
+          "explanation": "过去完成时表示在过去某一时间之前已经完成的动作，被动语态强调动作的承受者。",
+          "inSentence": "the gap... had been bridged 表示到某个过去时间点为止，中世纪与近代之间的鸿沟已经被弥合。"
+        },
+        {
+          "point": "现在分词短语作结果状语（leading to）",
+          "explanation": "现在分词短语放在句末，表示主句动作带来的自然结果。",
+          "inSentence": "leading to new and unexplored intellectual territories 表示弥合鸿沟之后自然而然地通向了新的知识领域。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "With the Church's teachings and ways of thinking / eclipsed by the Renaissance, / the gap / between the Medieval and modern periods / had been bridged, / leading to new and unexplored intellectual territories.",
+        "restructuring": "英文以 with 复合结构作背景状语开头，主句为被动句，末尾以现在分词短语作结果状语。中文保留了这一顺序：with 结构译为\"随着……被……\"的句式；主句被动句译为\"鸿沟已被弥合\"；leading to 译为\"从而通向……\"。the gap 的后置定语 between the Medieval and modern periods 前移为\"中世纪与近代之间的\"。",
+        "techniques": [
+          {
+            "name": "with结构转化",
+            "application": "with + 名词 + 过去分词结构译为\"随着……被……\"的从句形式，将独立的状语结构转化为中文的时间/原因从句。"
+          },
+          {
+            "name": "语序调整",
+            "application": "the gap between the Medieval and modern periods 中后置定语前移为\"中世纪与近代之间的鸿沟\"，符合中文定语前置习惯。"
+          },
+          {
+            "name": "增译法",
+            "application": "new and unexplored intellectual territories 译为\"全新的、尚未探索的知识领域\"，增加\"全新的\"对应 new，增加\"尚未\"对应 unexplored 的否定含义。"
+          }
+        ],
+        "pitfalls": [
+          "将 eclipsed 误译为\"发生日食\"，此处为比喻用法，意为\"被取代、黯然失色\"",
+          "将 gap 误译为\"差距\"，在此语境中更应译为\"鸿沟\"或\"断层\"，强调历史时期的断裂代",
+          "将 bridged 误译为\"架桥\"的字面义，bridge the gap 为固定搭配，应译为\"弥合鸿沟\"",
+          "将 intellectual territories 误译为\"领土\"或\"领地\"，territories 此处为抽象含义，应译为\"领域\"",
+          "将 leading to 误译为\"导致\"，此处应译为更积极的\"通向\"或\"引向\""
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "在他们每个人做出重大发现之前，当时的许多思想家一直秉持着更为古老的思维方式，包括地球位于宇宙中心的地心说。",
+      "structureAnalysis": {
+        "sentencePattern": "SVO（主谓宾结构）",
+        "mainClause": "many thinkers at the time had sustained more ancient ways of thinking（当时的许多思想家一直秉持着更为古老的思维方式）",
+        "subordinateClauses": [
+          {
+            "type": "同位语从句",
+            "content": "that the Earth was at the centre of our universe",
+            "function": "解释 the geocentric view 的具体内容"
+          }
+        ],
+        "modifiers": [
+          "Before each of their revelations：时间状语，置于句首，说明时间节点",
+          "at the time：介词短语作后置定语，修饰 thinkers",
+          "including the geocentric view...：现在分词短语作补充说明，列举 ancient ways of thinking 的具体例子"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "revelations",
+          "phonetic": "/ˌrevəˈleɪʃənz/",
+          "meaning": "重大发现，揭示",
+          "usage": "此处指哥白尼、开普勒和伽利略等人在科学上的重大发现和突破"
+        },
+        {
+          "word": "sustained",
+          "phonetic": "/səˈsteɪnd/",
+          "meaning": "坚持，维持，秉持",
+          "usage": "此处指思想家们一直坚持旧的思维方式，sustain 强调持续性地维持某种状态"
+        },
+        {
+          "word": "geocentric",
+          "phonetic": "/ˌdʒiːəʊˈsentrɪk/",
+          "meaning": "地心说的，以地球为中心的",
+          "usage": "geo-（地球）+ -centric（中心的），指认为地球位于宇宙中心的宇宙观"
+        },
+        {
+          "word": "ancient ways of thinking",
+          "phonetic": "/ˈeɪnʃənt weɪz əv ˈθɪŋkɪŋ/",
+          "meaning": "古老的思维方式",
+          "usage": "指在中世纪占主导地位的、基于宗教和古典哲学的传统思维范式"
+        },
+        {
+          "word": "universe",
+          "phonetic": "/ˈjuːnɪvɜːs/",
+          "meaning": "宇宙",
+          "usage": "our universe 指\"我们所处的宇宙\""
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "过去完成时（had sustained）",
+          "explanation": "过去完成时表示在过去某一时间点之前已经持续进行的动作或状态。",
+          "inSentence": "had sustained 表示在科学家们做出发现之前，思想家们\"一直秉持着\"旧的思维方式，强调这种状态的持续性。"
+        },
+        {
+          "point": "including 补充说明结构",
+          "explanation": "including 引导的短语用于列举前文提到的内容中的具体例子，起补充说明作用。",
+          "inSentence": "including the geocentric view that... 对 more ancient ways of thinking 进行具体举例，说明其中一种典型的古老思维方式就是地心说。"
+        },
+        {
+          "point": "同位语从句（that引导）",
+          "explanation": "that 引导的从句作为 the geocentric view 的同位语，具体说明地心说的内容。",
+          "inSentence": "the geocentric view that the Earth was at the centre of our universe 中 that 从句解释地心说的具体主张。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Before each of their revelations, / many thinkers at the time / had sustained more ancient ways of thinking, / including the geocentric view / that the Earth was at the centre of our universe.",
+        "restructuring": "英文以时间状语开头，主句后接 including 补充说明短语和 that 同位语从句。中文基本保持原文语序：时间状语前置（\"在……之前\"），主句译为\"思想家一直秉持……\"，including 短语译为\"包括……\"，同位语从句的内容融入\"地心说\"的译文中。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "at the time 从后置定语前移为\"当时的\"，置于\"思想家\"之前；each of their revelations 译为\"他们每个人做出重大发现\"，将名词短语转化为动宾结构。"
+          },
+          {
+            "name": "融合翻译",
+            "application": "the geocentric view that the Earth was at the centre of our universe 将同位语从句的内容融入名词的翻译中，译为\"地球位于宇宙中心的地心说\"，避免了\"地心说，即地球位于宇宙中心的观点\"这种冗长表达。"
+          },
+          {
+            "name": "增译法",
+            "application": "revelations 译为\"重大发现\"，增加\"重大\"来体现 revelation 的分量；their 明确译为\"他们每个人\"对应 each of。"
+          }
+        ],
+        "pitfalls": [
+          "将 revelations 误译为\"启示\"（宗教含义），在此语境中指科学上的\"重大发现\"",
+          "将 sustained 误译为\"承受\"或\"维持\"（物理含义），此处应译为\"秉持、坚持\"（思维方式）",
+          "将 geocentric 误译为\"地质的\"，geo- 此处指\"地球\"而非\"地质\"，应译为\"地心说的\"",
+          "将 at the centre of our universe 误译为\"在宇宙中心的中心\"，at the centre of 就是\"在……的中心\"的意思"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "尽管教会企图压制新一代逻辑学家和理性主义者，但关于宇宙如何运行的越来越多的解释正以人们再也无法忽视的速度不断涌现。",
+      "structureAnalysis": {
+        "sentencePattern": "SVO（主谓结构）+ 让步状语",
+        "mainClause": "more explanations for how the universe functioned were being made at a rate（关于宇宙如何运行的更多解释正以某种速度被提出）",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "how the universe functioned",
+            "function": "作介词 for 的宾语，说明 explanations 的具体内容"
+          },
+          {
+            "type": "定语从句",
+            "content": "that the people could no longer ignore",
+            "function": "修饰先行词 a rate，说明这种速度的特征"
+          }
+        ],
+        "modifiers": [
+          "Despite attempts by the Church to suppress this new generation of logicians and rationalists：让步状语，由 despite 引导",
+          "by the Church：介词短语作后置定语，修饰 attempts",
+          "to suppress this new generation of logicians and rationalists：不定式短语作后置定语，修饰 attempts",
+          "at a rate：介词短语作状语，修饰 were being made"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "suppress",
+          "phonetic": "/səˈpres/",
+          "meaning": "压制，镇压，压制",
+          "usage": "此处指教会试图压制新的科学思想，suppress 常用于指当权者压制异见"
+        },
+        {
+          "word": "logicians",
+          "phonetic": "/ləˈdʒɪʃənz/",
+          "meaning": "逻辑学家",
+          "usage": "指运用逻辑推理方法研究自然现象的学者"
+        },
+        {
+          "word": "rationalists",
+          "phonetic": "/ˈræʃənəlɪsts/",
+          "meaning": "理性主义者",
+          "usage": "指主张以理性而非宗教权威作为知识来源的思想家"
+        },
+        {
+          "word": "at a rate",
+          "phonetic": "/æt ə reɪt/",
+          "meaning": "以……的速度/速率",
+          "usage": "at a rate that... 表示\"以……的速度\"，rate 强调频率或速度"
+        },
+        {
+          "word": "no longer",
+          "phonetic": "/nəʊ ˈlɒŋgər/",
+          "meaning": "不再",
+          "usage": "no longer ignore 意为\"不再忽视\"，强调达到了一个临界点"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "Despite 让步状语",
+          "explanation": "Despite 为介词，后接名词或名词短语（不接从句），表示\"尽管、虽然\"，引导让步状语。",
+          "inSentence": "Despite attempts by the Church to suppress... 意为\"尽管教会试图压制……\"，用 Despite 引出与主句形成转折的让步信息。"
+        },
+        {
+          "point": "过去进行时的被动语态（were being made）",
+          "explanation": "were being + 过去分词表示过去某一时刻正在被进行的动作，强调动作的持续性和进行性。",
+          "inSentence": "more explanations... were being made 表示新的解释\"正在不断被提出\"，强调这是一个持续进行的过程。"
+        },
+        {
+          "point": "定语从句修饰 rate",
+          "explanation": "that 引导的定语从句修饰 a rate，说明这种速度达到了什么程度。",
+          "inSentence": "at a rate that the people could no longer ignore 意为\"以人们再也无法忽视的速度\"，强调新解释涌现的速度之快。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Despite attempts by the Church / to suppress this new generation / of logicians and rationalists, / more explanations / for how the universe functioned / were being made / at a rate / that the people could no longer ignore.",
+        "restructuring": "英文以 Despite 让步状语开头，主句较长，包含宾语从句和定语从句。中文保留了 despite 的让步关系（\"尽管……但……\"）；主句中 explanations 的长修饰语 for how the universe functioned 前移为\"关于宇宙如何运行的\"；at a rate that... 重组为\"以……的速度\"的中文状语结构。被动语态 were being made 转为主动表达\"不断涌现\"。",
+        "techniques": [
+          {
+            "name": "被动转主动",
+            "application": "were being made 原文为被动语态（\"被提出\"），翻译时转化为主动表达\"不断涌现\"，更符合中文表达习惯。"
+          },
+          {
+            "name": "语序调整",
+            "application": "for how the universe functioned 从后置修饰语前移为\"关于宇宙如何运行的\"前置定语；that the people could no longer ignore 定语从句转化为\"人们再也无法忽视的\"前置定语，修饰\"速度\"。"
+          },
+          {
+            "name": "增译法",
+            "application": "more explanations 译为\"越来越多的解释\"，增加\"越来越\"来体现 more 的递进含义；were being made 译为\"不断涌现\"，增加\"不断\"体现进行时的持续性。"
+          }
+        ],
+        "pitfalls": [
+          "将 Despite 误用为 although（接从句），Despite 后应接名词短语，翻译时用\"尽管\"即可",
+          "将 suppress 误译为\"镇压\"（暴力含义），在此语境中应译为\"压制\"或\"打压\"（思想层面的压制）",
+          "将 were being made 误译为一般过去时被动（\"被提出了\"），忽略了进行时态表示\"正在不断被提出\"的持续含义",
+          "将 at a rate that... 误译为\"以一种速度，这种速度是……\"，应融合为\"以人们再也无法忽视的速度\"的流畅表达"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "当许多人承担起将理性思维和科学哲学融入世界的责任时，文艺复兴结束了，一个新的时代——理性时代——到来了。",
+      "structureAnalysis": {
+        "sentencePattern": "主从复合句（时间状语从句 + 并列主句）",
+        "mainClause": "并列主句1：the Renaissance was over；并列主句2：it was time for a new era - the Age of Reason",
+        "subordinateClauses": [
+          {
+            "type": "时间状语从句",
+            "content": "As many took on the duty of trying to integrate reasoning and scientific philosophies into the world",
+            "function": "表示\"随着、当……的时候\"，说明文艺复兴结束的时代背景"
+          }
+        ],
+        "modifiers": [
+          "of trying to integrate reasoning and scientific philosophies into the world：介词短语作后置定语，修饰 duty",
+          "- the Age of Reason：破折号后的同位语，解释 a new era 的具体名称"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "take on",
+          "phonetic": "/teɪk ɒn/",
+          "meaning": "承担，担负",
+          "usage": "take on the duty of 意为\"承担起……的责任/义务\""
+        },
+        {
+          "word": "integrate...into...",
+          "phonetic": "/ˈɪntɪɡreɪt ˈɪntuː/",
+          "meaning": "将……融入……，使……成为……的一部分",
+          "usage": "integrate A into B 表示\"把A融入B中\"，此处指将理性思维融入世界"
+        },
+        {
+          "word": "reasoning",
+          "phonetic": "/ˈriːzənɪŋ/",
+          "meaning": "理性思维，推理",
+          "usage": "此处指基于逻辑和证据的理性思考方法，区别于宗教启示"
+        },
+        {
+          "word": "scientific philosophies",
+          "phonetic": "/ˌsaɪənˈtɪfɪk fɪˈlɒsəfiz/",
+          "meaning": "科学哲学，科学思想体系",
+          "usage": "指以科学方法为基础的认识论和世界观"
+        },
+        {
+          "word": "the Age of Reason",
+          "phonetic": "/ði eɪdʒ əv ˈriːzən/",
+          "meaning": "理性时代（17-18世纪欧洲启蒙运动时期）",
+          "usage": "专有名词，指以理性主义为标志的欧洲思想时代"
+        },
+        {
+          "word": "era",
+          "phonetic": "/ˈɪərə/",
+          "meaning": "时代，纪元",
+          "usage": "指一个具有显著特征的历史时期，比 age 更强调划时代的意义"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "As 引导的时间状语从句",
+          "explanation": "As 可以表示\"当……的时候\"或\"随着\"，强调两个事件同时发生或伴随关系。",
+          "inSentence": "As many took on the duty... 意为\"当/随着许多人承担起……的责任\"，表示在人们积极推行理性思维的同时，文艺复兴走到了尽头。"
+        },
+        {
+          "point": "不定式短语层层嵌套",
+          "explanation": "the duty of trying to integrate... into... 中 of 后接动名词 trying，trying 后接不定式 to integrate，形成层层嵌套的修饰关系。",
+          "inSentence": "the duty of trying to integrate reasoning and scientific philosophies into the world 中，duty → of trying → to integrate → into the world，层层递进。"
+        },
+        {
+          "point": "破折号引出同位语",
+          "explanation": "破折号后的 the Age of Reason 是 a new era 的同位语，对其具体说明。",
+          "inSentence": "a new era - the Age of Reason 中破折号引出新时代的名称\"理性时代\"。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "As many took on the duty / of trying to integrate / reasoning and scientific philosophies into the world, / the Renaissance was over / and it was time for a new era / - the Age of Reason.",
+        "restructuring": "英文以 As 时间状语从句开头，后接两个并列主句。中文保留原文结构：As 从句译为\"当……时\"；第一个主句 the Renaissance was over 译为\"文艺复兴结束了\"；第二个主句 it was time for a new era 译为\"一个新的时代到来了\"，将\"到来\"补充为谓语使句子完整。破折号后的同位语保留破折号格式。",
+        "techniques": [
+          {
+            "name": "增译法",
+            "application": "it was time for a new era 字面为\"是时候了\"，增译为\"一个新的时代到来了\"使含义更明确；the duty 译为\"责任\"时增加了\"承担起\"搭配动词。"
+          },
+          {
+            "name": "语序调整",
+            "application": "the duty of trying to integrate reasoning and scientific philosophies into the world 中，不定式短语 to integrate... into the world 从后置修饰语前移，重组为\"将理性思维和科学哲学融入世界的责任\"，符合中文定语前置习惯。"
+          },
+          {
+            "name": "分译法",
+            "application": "the Renaissance was over and it was time for a new era 两个并列主句用\"了\"和\"到来了\"分别翻译，形成\"结束了\"\"到来了\"的对仗句式，增强了节奏感。"
+          }
+        ],
+        "pitfalls": [
+          "将 reasoning 误译为\"推理\"（数学或逻辑学含义），此处应译为\"理性思维\"或\"理性思考\"",
+          "将 As 误译为\"因为\"（因果关系），此处 As 表示\"当……的时候\"或\"随着\"（时间/伴随关系）",
+          "将 the Age of Reason 误译为\"理性的时代\"（一般描述），作为专有名词应译为\"理性时代\"",
+          "将 was over 误译为\"已经结束了\"（过度强调完成时），was over 简单表示\"结束了\"",
+          "将 integrate into the world 误译为\"融入世界\"（物理空间），此处\"世界\"指人类社会和文明"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "这种追求知识并理解我们已知信息的行动，被拉丁语短语\"sapere aude\"即\"敢于求知\"所概括，这一短语因伊曼努尔·康德在其论文《回答这个问题：什么是启蒙？》中使用而广为人知。",
+      "structureAnalysis": {
+        "sentencePattern": "SVO被动句",
+        "mainClause": "Such actions were captured by the Latin phrase 'sapere aude' or 'dare to know'（这些行动被拉丁语短语'sapere aude'即'dare to know'所概括）",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句",
+            "content": "what information we already knew",
+            "function": "作 understand 的宾语，说明需要理解的内容"
+          },
+          {
+            "type": "时间状语从句",
+            "content": "after Immanuel Kant used it in his essay An Answer to the Question: What is Enlightenment?",
+            "function": "说明该拉丁语短语被广泛使用的时间和场合"
+          }
+        ],
+        "modifiers": [
+          "to seek knowledge and to understand what information we already knew：并列不定式短语作后置定语，修饰 Such actions",
+          "by the Latin phrase 'sapere aude' or 'dare to know'：介词短语作被动句的施事者"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "sapere aude",
+          "phonetic": "/sɑːˈpere ˈaʊdeɪ/",
+          "meaning": "敢于求知（拉丁语），出自贺拉斯，因康德引用而成为启蒙运动的座右铭",
+          "usage": "拉丁语短语，sapere 意为\"知道、有智慧\"，aude 意为\"敢于\"，合起来即\"敢于求知\""
+        },
+        {
+          "word": "captured",
+          "phonetic": "/ˈkæptʃəd/",
+          "meaning": "概括，捕捉，表达",
+          "usage": "此处指拉丁语短语\"概括/捕捉\"了某种精神或行动的本质"
+        },
+        {
+          "word": "enlightenment",
+          "phonetic": "/ɪnˈlaɪtənmənt/",
+          "meaning": "启蒙（运动）",
+          "usage": "此处指18世纪欧洲启蒙运动，What is Enlightenment? 是康德1784年的著名论文标题"
+        },
+        {
+          "word": "essay",
+          "phonetic": "/ˈeseɪ/",
+          "meaning": "论文，文章",
+          "usage": "此处指康德的学术论著，An Answer to the Question: What is Enlightenment? 为论文标题"
+        },
+        {
+          "word": "Immanuel Kant",
+          "phonetic": "/ɪˈmænjuəl kænt/",
+          "meaning": "伊曼努尔·康德（1724-1804），德国哲学家",
+          "usage": "启蒙运动时期最重要的哲学家之一"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "并列不定式作定语",
+          "explanation": "to seek... and to understand... 两个并列的不定式短语共同修饰 Such actions，说明这些行动的具体内容。",
+          "inSentence": "Such actions to seek knowledge and to understand what information we already knew 中两个不定式并列，表示\"追求知识\"和\"理解已知信息\"两种行动。"
+        },
+        {
+          "point": "被动语态（were captured by）",
+          "explanation": "被动语态将主语 Such actions 放在突出位置，by 引出施事者（拉丁语短语）。",
+          "inSentence": "Such actions... were captured by the Latin phrase 表示这些行动\"被拉丁语短语所概括\"。"
+        },
+        {
+          "point": "after 引导的时间状语从句",
+          "explanation": "after 引导的从句说明该短语被广泛使用的时间节点。",
+          "inSentence": "after Immanuel Kant used it in his essay... 说明这个短语是在康德在其论文中使用之后才广为人知的。"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Such actions / to seek knowledge / and to understand what information we already knew / were captured / by the Latin phrase 'sapere aude' or 'dare to know' / after Immanuel Kant used it / in his essay An Answer to the Question: What is Enlightenment?.",
+        "restructuring": "英文主干为 Such actions were captured by...，主语有较长的并列不定式定语，句末有 after 时间从句。中文将不定式定语前移为\"这种……的行动\"；被动句保留被动含义；after 从句处理为独立的分句，补充说明该短语的来源。dare to know 译为中文\"敢于求知\"与拉丁语原文并列。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "to seek knowledge and to understand what information we already knew 从后置定语前移为\"追求知识并理解我们已知信息的\"前置定语，修饰\"行动\"。"
+          },
+          {
+            "name": "分译法",
+            "application": "after 时间状语从句较长，翻译时将其从主句中分离，独立成句\"这一短语因……而广为人知\"，避免了中文句子过长。"
+          },
+          {
+            "name": "增译法",
+            "application": "after Kant used it 不仅译为\"康德使用之后\"，还增加了\"广为人知\"来体现 after 的隐含因果关系——正因为康德使用，该短语才获得了广泛的知名度。"
+          },
+          {
+            "name": "书名号添加",
+            "application": "论文标题 An Answer to the Question: What is Enlightenment? 翻译时添加书名号《》，译为《回答这个问题：什么是启蒙？》，符合中文学术文体规范。"
+          }
+        ],
+        "pitfalls": [
+          "将 captured 误译为\"捕获\"或\"俘获\"，此处应译为\"概括\"或\"体现\"（抽象含义）",
+          "将 dare to know 误译为\"敢于了解\"，更精准的译法是\"敢于求知\"，体现了启蒙运动的精神核心",
+          "将 what information we already knew 误译为\"我们已经知道的信息是什么\"（疑问句），此处 what 引导的是宾语从句而非疑问句",
+          "将 after 从句简单译为\"在康德使用之后\"，忽略了其隐含的因果含义（\"因康德的使用而广为人知\"）",
+          "忽略论文标题的格式规范，未给 An Answer to the Question: What is Enlightenment? 添加书名号"
+        ]
+      }
+    }
+  ]
+}

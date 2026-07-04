@@ -1,0 +1,541 @@
+{
+  "year": 2013,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "然而，当人们看到无家可归者创造的花园的照片时，就会猛然意识到，尽管这些花园风格各异，但它们所表达的远不止装饰和创造性表达之外，还诉说着各种其他根本性的需求。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（主从复合句，含时间状语从句和主语从句）",
+        "mainClause": "it strikes one that these gardens speak of various other fundamental urges",
+        "subordinateClauses": [
+          {
+            "type": "时间状语从句",
+            "content": "when one looks at the photographs of the gardens created by the homeless",
+            "function": "说明'猛然意识到'的时间背景"
+          },
+          {
+            "type": "主语从句（that引导的真正主语从句，it为形式主语）",
+            "content": "that these gardens speak of various other fundamental urges, beyond that of decoration and creative expression",
+            "function": "作为strikes的真正内容"
+          }
+        ],
+        "modifiers": [
+          "created by the homeless：过去分词短语作后置定语，修饰gardens",
+          "for all their diversity of styles：让步状语，意为'尽管风格多样'",
+          "beyond that of decoration and creative expression：介词短语作状语，表示'超出……的范围'",
+          "of the gardens：介词短语作后置定语，修饰photographs"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "strike",
+          "phonetic": "/straɪk/",
+          "meaning": "使突然想到；使猛然意识到",
+          "usage": "it strikes sb. that... 为固定句型，表示'某人突然意识到'"
+        },
+        {
+          "word": "diversity",
+          "phonetic": "/daɪˈvɜːrsəti/",
+          "meaning": "多样性；差异",
+          "usage": "diversity of styles 风格的多样性"
+        },
+        {
+          "word": "fundamental",
+          "phonetic": "/ˌfʌndəˈmentl/",
+          "meaning": "根本的；基本的",
+          "usage": "修饰urges，强调这些需求是最本质层面的"
+        },
+        {
+          "word": "urge",
+          "phonetic": "/ɜːrdʒ/",
+          "meaning": "强烈的欲望；冲动；需求",
+          "usage": "此处作名词，指人类内在的驱动力"
+        },
+        {
+          "word": "decoration",
+          "phonetic": "/ˌdekəˈreɪʃn/",
+          "meaning": "装饰；装潢",
+          "usage": "与creative expression并列，指花园的基本功能之一"
+        },
+        {
+          "word": "speak of",
+          "phonetic": "/spiːk əv/",
+          "meaning": "表达；诉说；表明",
+          "usage": "此处为拟人化用法，花园'诉说'着各种需求"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "it strikes sb. that... 句型",
+          "explanation": "it为形式主语，that从句为真正主语。strike表示'使突然想到'，是考研翻译高频句型。",
+          "inSentence": "it strikes one that... these gardens speak of various other fundamental urges"
+        },
+        {
+          "point": "for all 引导的让步状语",
+          "explanation": "for all + 名词短语 = in spite of / despite，表示'尽管'，是考研常考让步表达。",
+          "inSentence": "for all their diversity of styles = 尽管它们风格多样"
+        },
+        {
+          "point": "过去分词作后置定语",
+          "explanation": "过去分词短语放在名词后作定语，相当于一个被动语态的定语从句。",
+          "inSentence": "the gardens created by the homeless = the gardens that were created by the homeless"
+        },
+        {
+          "point": "beyond的介词用法",
+          "explanation": "beyond表示'超出……的范围'，后接名词或名词短语。",
+          "inSentence": "beyond that of decoration and creative expression，其中that指代urge"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "yet / when one looks at the photographs of the gardens created by the homeless, / it strikes one that, / for all their diversity of styles, / these gardens speak of various other fundamental urges, / beyond that of decoration and creative expression. 切分依据：按从句边界和修饰成分切分，先处理时间状语从句，再处理主句，最后处理让步和补充成分。",
+        "restructuring": "英语将it strikes one that...置于主句位置，汉语宜译为'人们猛然意识到'的主动表达；for all their diversity of styles作为插入的让步成分，汉语中提前至主语后、谓语前；beyond...短语在英语中后置，汉语中可融入'远不止……还……'的句式。",
+        "techniques": [
+          {
+            "name": "增译法",
+            "application": "将it strikes one增译为'人们猛然意识到'，补充主语'人们'使句意完整"
+          },
+          {
+            "name": "词性转换",
+            "application": "将名词diversity转换为形容词性表达'风格各异'，更符合汉语习惯"
+          },
+          {
+            "name": "意译法",
+            "application": "speak of直译为'说到'，此处意译为'诉说/表达'，体现花园的拟人化含义"
+          },
+          {
+            "name": "语序调整",
+            "application": "将for all引导的让步状语从插入位置调整到汉语句子的前部，'尽管……但……'的结构更自然"
+          }
+        ],
+        "pitfalls": [
+          "误将it理解为实义代词而非形式主语，导致主句翻译混乱",
+          "将for all误解为'为了所有的'而非'尽管'，导致逻辑关系错误",
+          "忽视speak of的拟人化用法，直译过于生硬",
+          "that of中that指代urge容易被忽略，导致比较对象不明确"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "一个宁静的圣地，无论它多么简陋，都是一种 distinctly 属于人类的需求，这与作为动物需求的栖身之所截然不同。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表结构（SVC），含让步状语从句和非限制性定语从句",
+        "mainClause": "A sacred place of peace is a distinctly human need",
+        "subordinateClauses": [
+          {
+            "type": "让步状语从句",
+            "content": "however crude it may be",
+            "function": "表示让步，强调无论多么简陋"
+          },
+          {
+            "type": "非限制性定语从句",
+            "content": "which is a distinctly animal need",
+            "function": "补充说明shelter的性质"
+          }
+        ],
+        "modifiers": [
+          "of peace：介词短语作后置定语，修饰place",
+          "sacred：形容词作前置定语，修饰place",
+          "as opposed to shelter：介词短语作状语，表示对比"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "sacred",
+          "phonetic": "/ˈseɪkrɪd/",
+          "meaning": "神圣的；庄严的",
+          "usage": "修饰place，强调花园作为精神寄托之地的神圣性"
+        },
+        {
+          "word": "crude",
+          "phonetic": "/kruːd/",
+          "meaning": "简陋的；粗糙的",
+          "usage": "指无家可归者建造的花园可能很粗糙，但不影响其精神价值"
+        },
+        {
+          "word": "distinctly",
+          "phonetic": "/dɪˈstɪŋktli/",
+          "meaning": "明显地；独特地；特有地",
+          "usage": "修饰human/animal，强调'特有的、独有的'含义"
+        },
+        {
+          "word": "as opposed to",
+          "phonetic": "/əz əˈpoʊzd tuː/",
+          "meaning": "与……相反；与……截然不同",
+          "usage": "固定短语，用于对比两种不同事物"
+        },
+        {
+          "word": "shelter",
+          "phonetic": "/ˈʃeltər/",
+          "meaning": "庇护所；栖身之处",
+          "usage": "此处指基本的生存需求——住所"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "however引导的让步状语从句",
+          "explanation": "however + 形容词/副词 + 主语 + 谓语 = no matter how + 形容词/副词 + 主语 + 谓语，表示'无论多么……'。",
+          "inSentence": "however crude it may be = 无论它可能多么简陋"
+        },
+        {
+          "point": "as opposed to 对比结构",
+          "explanation": "用于引出与前文相对照的事物，强调两者的差异。",
+          "inSentence": "as opposed to shelter 将'精神需求'与'物质需求（栖身之所）'进行对比"
+        },
+        {
+          "point": "which引导的非限制性定语从句",
+          "explanation": "which指代先行词shelter，对其进行补充说明，与主句用逗号隔开。",
+          "inSentence": "which is a distinctly animal need 补充说明shelter是一种动物性的需求"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "A sacred place of peace, / however crude it may be, / is a distinctly human need, / as opposed to shelter, / which is a distinctly animal need. 切分依据：按从句边界和对比结构切分。",
+        "restructuring": "英语将however引导的让步从句作为插入语放在主语和谓语之间，汉语中可将其译为'无论……都……'的结构，放在主谓之间或谓语之前；as opposed to引导的对比部分在英语中后置，汉语中可独立成句或前置处理。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将as opposed to shelter及其定语从句独立成句，译为'这与……截然不同'，使对比更鲜明"
+          },
+          {
+            "name": "词性转换",
+            "application": "将distinctly（副词）转换为形容词性表达'特有的/独有的'，更符合汉语表达习惯"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'这'作为对比句的主语，使汉语句子结构完整"
+          }
+        ],
+        "pitfalls": [
+          "将however误解为'然而'（转折连词），而非'无论多么'（让步副词）",
+          "将distinctly误解为'清楚地'而非'特有地/明显地'，导致语义偏差",
+          "忽视as opposed to的对比功能，将其简单译为'反对'",
+          "将crude仅理解为'粗糙的'而忽略其在语境中'简陋的'含义"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "无家可归者的花园——实际上就是无家可归的花园——将形式引入了城市环境，而这种形式在城市环境中要么不曾存在，要么不曾被辨识出来。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾结构（SVO），含非限制性定语从句和定语从句",
+        "mainClause": "The gardens of the homeless introduce form into an urban environment",
+        "subordinateClauses": [
+          {
+            "type": "非限制性定语从句",
+            "content": "which are in effect homeless gardens",
+            "function": "对主语the gardens of the homeless进行补充说明"
+          },
+          {
+            "type": "定语从句",
+            "content": "where it either didn't exist or was not discernible as such",
+            "function": "修饰urban environment，说明城市环境的特征"
+          }
+        ],
+        "modifiers": [
+          "of the homeless：介词短语作后置定语，修饰gardens",
+          "in effect：插入语，意为'实际上'",
+          "either...or...：并列连词，连接两个谓语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "in effect",
+          "phonetic": "/ɪn ɪˈfekt/",
+          "meaning": "实际上；事实上",
+          "usage": "固定短语，相当于in fact / actually"
+        },
+        {
+          "word": "introduce",
+          "phonetic": "/ˌɪntrəˈduːs/",
+          "meaning": "引入；引进",
+          "usage": "此处不是'介绍'的意思，而是'将……引入'"
+        },
+        {
+          "word": "form",
+          "phonetic": "/fɔːrm/",
+          "meaning": "形式；形态；结构",
+          "usage": "此处指花园赋予城市环境的一种有序的结构感"
+        },
+        {
+          "word": "discernible",
+          "phonetic": "/dɪˈsɜːrnəbl/",
+          "meaning": "可辨认的；可识别的",
+          "usage": "be discernible as such 能被识别为那种形式"
+        },
+        {
+          "word": "as such",
+          "phonetic": "/əz sʌtʃ/",
+          "meaning": "就其本身而言；作为这样的东西",
+          "usage": "such指代前文提到的form"
+        },
+        {
+          "word": "urban",
+          "phonetic": "/ˈɜːrbən/",
+          "meaning": "城市的；都市的",
+          "usage": "修饰environment，强调城市环境"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "which引导的非限制性定语从句",
+          "explanation": "which指代先行词the gardens of the homeless，对其进行补充说明，用逗号与主句隔开。",
+          "inSentence": "which are in effect homeless gardens 补充说明这些花园本质上也是'无家可归的'"
+        },
+        {
+          "point": "where引导的定语从句",
+          "explanation": "where引导定语从句修饰地点名词urban environment，在从句中作地点状语。",
+          "inSentence": "where it either didn't exist or was not discernible as such"
+        },
+        {
+          "point": "either...or... 并列结构",
+          "explanation": "连接两个并列的谓语成分，表示'要么……要么……'的选择关系。",
+          "inSentence": "either didn't exist or was not discernible as such"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "The gardens of the homeless, / which are in effect homeless gardens, / introduce form into an urban environment / where it either didn't exist or was not discernible as such. 切分依据：按从句边界切分，先处理主语和插入语，再处理主谓宾，最后处理定语从句。",
+        "restructuring": "英语将which非限制性定语从句作为插入语置于主语之后，汉语可用破折号处理，保留插入语的功能；where定语从句在英语中后置，汉语中可用'而这种形式……'的方式独立成句，避免长定语。",
+        "techniques": [
+          {
+            "name": "插入语处理法",
+            "application": "将which引导的非限制性定语从句用破折号处理为插入语：'——实际上就是无家可归的花园——'"
+          },
+          {
+            "name": "分译法",
+            "application": "将where引导的定语从句独立译出，用'而这种形式'连接，避免过长的定语"
+          },
+          {
+            "name": "增译法",
+            "application": "在定语从句翻译中增译'在城市环境中'，使指代更明确"
+          },
+          {
+            "name": "词义选择",
+            "application": "homeless gardens不能直译为'无家可归的花园'，此处暗示花园像其创造者一样没有归属，译为'无家可归的花园'保留原文的修辞效果"
+          }
+        ],
+        "pitfalls": [
+          "将homeless gardens机械直译，不理解其深层含义——这些花园本身也处于无归属状态",
+          "将form误解为'表格/形状'而非语境中的'形式/结构感'",
+          "as such中的such指代不明，容易误译",
+          "either...or...的并列结构处理不当，可能遗漏其中一个选项"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "我们大多数人会屈服于一种精神上的颓丧，通常将其归咎于某些心理状况，直到有一天我们发现自己置身于花园之中，感到那种压抑仿佛魔术般消失了。",
+      "structureAnalysis": {
+        "sentencePattern": "复合句（主从复合句，含定语从句和时间状语从句）",
+        "mainClause": "most of us give in to a demoralization of spirit",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which we usually blame on some psychological conditions",
+            "function": "修饰demoralization of spirit"
+          },
+          {
+            "type": "时间状语从句",
+            "content": "until one day we find ourselves in a garden and feel the oppression vanish as if by magic",
+            "function": "表示时间延续至某一转折点"
+          }
+        ],
+        "modifiers": [
+          "of spirit：介词短语作后置定语，修饰demoralization",
+          "as if by magic：方式状语，意为'仿佛魔术般'"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "give in to",
+          "phonetic": "/ɡɪv ɪn tuː/",
+          "meaning": "屈服于；向……让步",
+          "usage": "后接名词或名词短语，表示无法抵抗"
+        },
+        {
+          "word": "demoralization",
+          "phonetic": "/dɪˌmɒrəlaɪˈzeɪʃn/",
+          "meaning": "士气低落；颓丧；沮丧",
+          "usage": "demoralization of spirit 精神上的颓丧"
+        },
+        {
+          "word": "blame on",
+          "phonetic": "/bleɪm ɒn/",
+          "meaning": "归咎于；归因于",
+          "usage": "blame sth. on sth./sb. 将某事归咎于某人/某事"
+        },
+        {
+          "word": "oppression",
+          "phonetic": "/əˈpreʃn/",
+          "meaning": "压抑；沉重感；压迫",
+          "usage": "此处指精神上的压抑感，与demoralization呼应"
+        },
+        {
+          "word": "vanish",
+          "phonetic": "/ˈvænɪʃ/",
+          "meaning": "消失；消散",
+          "usage": "此处用作不及物动词，feel后接宾语补足语结构"
+        },
+        {
+          "word": "as if by magic",
+          "phonetic": "/əz ɪf baɪ ˈmædʒɪk/",
+          "meaning": "仿佛施了魔法似的；神奇地",
+          "usage": "固定表达，用于描述某事发生得不可思议"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "which引导的定语从句",
+          "explanation": "which指代demoralization of spirit，在从句中作blame的宾语。",
+          "inSentence": "which we usually blame on some psychological conditions"
+        },
+        {
+          "point": "until引导的时间状语从句",
+          "explanation": "until表示'直到……为止'，主句的动作持续到从句所述时间点才发生变化。",
+          "inSentence": "until one day we find ourselves in a garden and feel..."
+        },
+        {
+          "point": "feel + 宾语 + 宾补（不带to的不定式）",
+          "explanation": "感官动词feel后接宾语和不带to的不定式作宾语补足语，表示感受到某个动作的完成。",
+          "inSentence": "feel the oppression vanish，vanish为不带to的不定式作宾补"
+        },
+        {
+          "point": "find oneself + 地点状语",
+          "explanation": "find oneself in/at... 表示'不知不觉来到/发现自己在某处'。",
+          "inSentence": "we find ourselves in a garden"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "most of us give in to a demoralization of spirit / which we usually blame on some psychological conditions, / until one day we find ourselves in a garden / and feel the oppression vanish as if by magic. 切分依据：按定语从句和时间状语从句的边界切分。",
+        "restructuring": "英语将which定语从句紧跟先行词后，汉语中可将其译为独立的短句，用'通常将其归咎于'连接；until从句在英语中后置，汉语中保留其时间顺序，用'直到……'引出转折。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将which定语从句独立译为短句'通常将其归咎于某些心理状况'，避免过长的定语"
+          },
+          {
+            "name": "增译法",
+            "application": "在'感到那种压抑'中增译'那种'，使oppression的指代更明确"
+          },
+          {
+            "name": "顺译法",
+            "application": "until引导的时间状语从句按照英语原文顺序翻译，保持叙事的时间线"
+          },
+          {
+            "name": "意译法",
+            "application": "as if by magic译为'仿佛魔术般'，保留原文的生动比喻"
+          }
+        ],
+        "pitfalls": [
+          "将give in to误译为'放弃'而非'屈服于'，语义不够精确",
+          "将demoralization误译为'道德败坏'而非'士气低落/颓丧'",
+          "blame on的宾语是which（指代demoralization），而非psychological conditions，容易搞混归咎关系",
+          "忽视feel后vanish为不带to的不定式作宾补的语法结构"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "正是这种对自然的或隐或显的参照，充分证明了用'花园'一词——尽管是在一种'解放'的意义上——来描述这些人工构造物的合理性。",
+      "structureAnalysis": {
+        "sentencePattern": "强调句（It is...that...）",
+        "mainClause": "It is this implicit or explicit reference to nature that fully justifies the use of the word garden to describe these synthetic constructions",
+        "subordinateClauses": [
+          {
+            "type": "让步状语",
+            "content": "though in a \"liberated\" sense",
+            "function": "对garden一词的使用方式进行限定和让步"
+          }
+        ],
+        "modifiers": [
+          "implicit or explicit：并列形容词，修饰reference",
+          "to nature：介词短语作后置定语，修饰reference",
+          "in a 'liberated' sense：介词短语作状语，修饰use",
+          "to describe these synthetic constructions：不定式短语作目的状语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "implicit",
+          "phonetic": "/ɪmˈplɪsɪt/",
+          "meaning": "含蓄的；隐含的",
+          "usage": "与explicit相对，指不直接表达但暗含的参照"
+        },
+        {
+          "word": "explicit",
+          "phonetic": "/ɪkˈsplɪsɪt/",
+          "meaning": "明确的；显性的",
+          "usage": "与implicit构成对比"
+        },
+        {
+          "word": "justify",
+          "phonetic": "/ˈdʒʌstɪfaɪ/",
+          "meaning": "证明……是正当的；为……提供理由",
+          "usage": "fully justifies 充分证明了……的合理性"
+        },
+        {
+          "word": "liberated",
+          "phonetic": "/ˈlɪbəreɪtɪd/",
+          "meaning": "解放的；自由的；不拘泥于传统的",
+          "usage": "加引号表示特殊用法，指对garden一词的非常规使用"
+        },
+        {
+          "word": "synthetic",
+          "phonetic": "/sɪnˈθetɪk/",
+          "meaning": "合成的；人工的；综合的",
+          "usage": "修饰constructions，强调这些花园是人工构造物"
+        },
+        {
+          "word": "construction",
+          "phonetic": "/kənˈstrʌkʃn/",
+          "meaning": "构造物；建筑物",
+          "usage": "此处指无家可归者搭建的花园构造"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "It is...that... 强调句型",
+          "explanation": "强调句的基本结构为It is/was + 被强调部分 + that + 其余部分。本句强调主语this implicit or explicit reference to nature。",
+          "inSentence": "It is this implicit or explicit reference to nature that... 强调正是'这种对自然的参照'证明了使用garden一词的合理性"
+        },
+        {
+          "point": "though引导的让步状语（省略结构）",
+          "explanation": "though in a 'liberated' sense 是 though it is in a 'liberated' sense 的省略形式。",
+          "inSentence": "though in a 'liberated' sense 对garden的使用方式做出限定"
+        },
+        {
+          "point": "不定式作目的状语",
+          "explanation": "to describe these synthetic constructions 说明使用garden一词的目的。",
+          "inSentence": "to describe these synthetic constructions"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "It is this implicit or explicit reference to nature / that fully justifies the use of the word garden, / though in a \"liberated\" sense, / to describe these synthetic constructions. 切分依据：按强调句结构、让步状语和不定式短语切分。",
+        "restructuring": "英语强调句It is...that...在汉语中用'正是……充分证明了……'来体现强调语气；though引导的让步成分作为插入语，汉语中用破折号处理；不定式短语to describe...在英语中后置，汉语中可提前至'使用garden一词'之前。",
+        "techniques": [
+          {
+            "name": "强调句译法",
+            "application": "将It is...that...强调句译为'正是……充分证明了……'，用'正是'体现强调语气"
+          },
+          {
+            "name": "插入语处理法",
+            "application": "将though in a 'liberated' sense用破折号处理为插入语：'——尽管是在一种\"解放\"的意义上——'"
+          },
+          {
+            "name": "语序调整",
+            "application": "将不定式to describe these synthetic constructions调整到'用garden一词'之前，译为'用garden一词来描述这些人工构造物'"
+          },
+          {
+            "name": "对译法",
+            "application": "implicit or explicit译为'或隐或显'，简洁对称，保留原文的修辞效果"
+          }
+        ],
+        "pitfalls": [
+          "忽视It is...that...为强调句型，误译为主语从句",
+          "将liberated误解为'被解放的'而非语境中'不拘传统的、自由诠释的'含义",
+          "将synthetic constructions误解为'合成建筑'而非'人工构造物'",
+          "未能将though in a 'liberated' sense正确理解为对garden一词使用方式的限定"
+        ]
+      }
+    }
+  ]
+}

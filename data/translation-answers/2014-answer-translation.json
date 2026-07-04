@@ -1,0 +1,505 @@
+{
+  "year": 2014,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "这也是为什么当我们试图用语言来描述音乐时，我们所能做的只是表达我们对音乐的反应，而无法把握音乐本身的原因。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表结构（SVC），含why引导的表语从句和when引导的时间状语从句",
+        "mainClause": "It is also the reason",
+        "subordinateClauses": [
+          {
+            "type": "表语从句（why引导）",
+            "content": "why when we try to describe music with words, all we can do is articulate our reactions to it, and not grasp music itself",
+            "function": "说明reason的具体内容"
+          },
+          {
+            "type": "时间状语从句",
+            "content": "when we try to describe music with words",
+            "function": "在表语从句中充当时间状语"
+          }
+        ],
+        "modifiers": [
+          "with words：介词短语作方式状语，修饰describe",
+          "all we can do：主语部分，all后省略了that引导的定语从句",
+          "to it：介词短语，it指代music"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "articulate",
+          "phonetic": "/ɑːrˈtɪkjuleɪt/",
+          "meaning": "清楚地表达；阐述",
+          "usage": "此处作动词，指用语言表达出对音乐的感受"
+        },
+        {
+          "word": "reaction",
+          "phonetic": "/riˈækʃn/",
+          "meaning": "反应；回应",
+          "usage": "reactions to it 对音乐的反应"
+        },
+        {
+          "word": "grasp",
+          "phonetic": "/ɡræsp/",
+          "meaning": "理解；把握；领会",
+          "usage": "此处不是'抓住'的意思，而是'理解/把握'音乐的本质"
+        },
+        {
+          "word": "describe",
+          "phonetic": "/dɪˈskraɪb/",
+          "meaning": "描述；描绘",
+          "usage": "describe music with words 用语言来描述音乐"
+        },
+        {
+          "word": "metaphysical",
+          "phonetic": "/ˌmetəˈfɪzɪkl/",
+          "meaning": "形而上学的；超验的",
+          "usage": "上文提到音乐的形而上学特性，此句解释其原因"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "the reason why... 表语从句",
+          "explanation": "why引导表语从句，说明reason的具体内容。This/That/It is the reason why... 是常见句型。",
+          "inSentence": "It is also the reason why... all we can do is articulate our reactions to it"
+        },
+        {
+          "point": "all (that) sb. can do is... 句型",
+          "explanation": "当主语部分含有实义动词do时，作表语的不定式可以省略to。all we can do is articulate = all we can do is (to) articulate。",
+          "inSentence": "all we can do is articulate our reactions to it, and not grasp music itself"
+        },
+        {
+          "point": "and not 并列否定",
+          "explanation": "and连接两个并列的不定式，第二个用not表示否定，形成对比。",
+          "inSentence": "articulate our reactions to it, and not grasp music itself"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "It is also the reason / why when we try to describe music with words, / all we can do is articulate our reactions to it, / and not grasp music itself. 切分依据：按从句层次和并列结构切分。",
+        "restructuring": "英语the reason why从句结构复杂，汉语中可将why从句的内容整体前移，译为'这也是为什么……的原因'，中间用逗号分隔；all we can do is...译为'我们所能做的只是……'，保持原文的对比关系。",
+        "techniques": [
+          {
+            "name": "顺译法",
+            "application": "按照原文的语序依次翻译，保持reason why从句的逻辑顺序"
+          },
+          {
+            "name": "增译法",
+            "application": "在'对音乐的反应'中增译'音乐'，使it的指代更明确"
+          },
+          {
+            "name": "词性转换",
+            "application": "将with words译为'用语言'，名词words转换为泛指'语言'"
+          }
+        ],
+        "pitfalls": [
+          "将articulate误译为'发音'而非'表达/阐述'",
+          "忽视all we can do is后接不带to的不定式这一语法特点",
+          "将grasp误译为'抓住'而非语境中的'理解/把握'",
+          "why从句中的when时间状语从句容易与主句混淆"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "据人们所说，他是一个思想自由的人，也是一个勇敢的人，而我认为勇气是理解其作品的基本品质，更不用说演奏其作品了。",
+      "structureAnalysis": {
+        "sentencePattern": "并列复合句（由and连接两个并列分句）",
+        "mainClause": "he was a freethinking person, and a courageous one; I find courage an essential quality",
+        "subordinateClauses": [],
+        "modifiers": [
+          "By all accounts：介词短语作状语，意为'据各方面说'",
+          "for the understanding, let alone the performance, of his works：介词短语作后置定语，修饰quality",
+          "let alone the performance：插入语，表示递进否定"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "by all accounts",
+          "phonetic": "/baɪ ɔːl əˈkaʊnts/",
+          "meaning": "据大家所说；根据各方面的说法",
+          "usage": "固定短语，相当于according to everyone"
+        },
+        {
+          "word": "freethinking",
+          "phonetic": "/ˈfriːθɪŋkɪŋ/",
+          "meaning": "思想自由的；不受教条束缚的",
+          "usage": "形容一个人独立思考，不受传统观念限制"
+        },
+        {
+          "word": "courageous",
+          "phonetic": "/kəˈreɪdʒəs/",
+          "meaning": "勇敢的；有胆量的",
+          "usage": "修饰person，与上文的freethinking并列描述贝多芬的品质"
+        },
+        {
+          "word": "essential",
+          "phonetic": "/ɪˈsenʃl/",
+          "meaning": "基本的；必要的；不可或缺的",
+          "usage": "修饰quality，强调勇气是关键品质"
+        },
+        {
+          "word": "let alone",
+          "phonetic": "/let əˈloʊn/",
+          "meaning": "更不用说；更不必说",
+          "usage": "表示递进关系，后接的内容比前面的更难实现"
+        },
+        {
+          "word": "performance",
+          "phonetic": "/pərˈfɔːrməns/",
+          "meaning": "演奏；表演",
+          "usage": "此处指音乐演奏，与understanding（理解）形成递进"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "find + 宾语 + 宾补",
+          "explanation": "find后可接宾语和宾语补足语，表示'认为/觉得……是……'。",
+          "inSentence": "I find courage an essential quality = 我认为勇气是一种基本品质"
+        },
+        {
+          "point": "let alone 递进结构",
+          "explanation": "let alone表示'更不用说'，用于否定句或含否定意味的语境中，后接比前文程度更高的内容。",
+          "inSentence": "for the understanding, let alone the performance, of his works = 理解尚且不易，演奏就更难了"
+        },
+        {
+          "point": "and连接并列分句",
+          "explanation": "本句用两个and连接三个并列成分，形成层层推进的节奏。",
+          "inSentence": "he was a freethinking person, and a courageous one, and I find..."
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "By all accounts / he was a freethinking person, / and a courageous one, / and I find courage an essential quality / for the understanding, / let alone the performance, / of his works. 切分依据：按并列分句和插入成分切分。",
+        "restructuring": "英语用and连续连接三个分句，汉语中可将第一个and译为'也'，第二个and译为'而'，体现递进和转折关系；let alone作为插入成分，汉语中保留其插入位置，用'更不用说'表达。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将三个and连接的并列成分分别译为独立短句，使汉语表达更清晰"
+          },
+          {
+            "name": "词性转换",
+            "application": "将freethinking译为'思想自由的'，将复合形容词拆分为短语"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'其'指代贝多芬，使'其作品'指代明确"
+          },
+          {
+            "name": "语序调整",
+            "application": "将for the understanding...of his works整体移到quality之后，译为'理解其作品的基本品质'"
+          }
+        ],
+        "pitfalls": [
+          "将by all accounts误译为'所有的账目'而非'据大家所说'",
+          "忽视let alone的递进含义，误译为'除了……之外'",
+          "find的宾补结构识别不清，可能误译find courage为'找到勇气'",
+          "of his works同时修饰understanding和performance，容易遗漏后者"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "贝多芬习惯以极强的力度增加音量，然后突然紧接着一段轻柔的乐段，这种手法在他之前的作曲家中很少被使用。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（主谓结构，被动语态），主语为含复杂修饰的名词短语",
+        "mainClause": "Beethoven's habit was only rarely used by composers before him",
+        "subordinateClauses": [],
+        "modifiers": [
+          "of increasing the volume with an extreme intensity and then abruptly following it with a sudden soft passage：of介词短语作后置定语，修饰habit，其中包含两个并列的动名词短语",
+          "with an extreme intensity：介词短语作方式状语，修饰increasing",
+          "with a sudden soft passage：介词短语，表示'用一段突然的轻柔乐段'",
+          "before him：介词短语作后置定语，修饰composers"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "volume",
+          "phonetic": "/ˈvɑːljuːm/",
+          "meaning": "音量；响度",
+          "usage": "此处为音乐术语，指声音的大小"
+        },
+        {
+          "word": "intensity",
+          "phonetic": "/ɪnˈtensəti/",
+          "meaning": "强度；强烈",
+          "usage": "extreme intensity 极强的力度"
+        },
+        {
+          "word": "abruptly",
+          "phonetic": "/əˈbrʌptli/",
+          "meaning": "突然地；陡然",
+          "usage": "修饰following，表示转折的突然性"
+        },
+        {
+          "word": "passage",
+          "phonetic": "/ˈpæsɪdʒ/",
+          "meaning": "（音乐的）乐段；乐句",
+          "usage": "此处为音乐术语，不是'通道/段落'的一般含义"
+        },
+        {
+          "word": "composer",
+          "phonetic": "/kəmˈpoʊzər/",
+          "meaning": "作曲家",
+          "usage": "composers before him 他之前的作曲家"
+        },
+        {
+          "word": "soft",
+          "phonetic": "/sɒft/",
+          "meaning": "轻柔的；柔和的",
+          "usage": "修饰passage，与前面的extreme intensity形成对比"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "of + 动名词复合结构作后置定语",
+          "explanation": "of后接动名词短语修饰名词habit，详细说明习惯的具体内容。其中包含increasing和following两个并列的动名词。",
+          "inSentence": "habit of increasing the volume... and then abruptly following it with..."
+        },
+        {
+          "point": "被动语态",
+          "explanation": "was only rarely used by composers before him 使用被动语态，强调这种手法被使用的罕见性。",
+          "inSentence": "was only rarely used by composers before him"
+        },
+        {
+          "point": "only rarely 双重强调",
+          "explanation": "only和rarely叠加使用，强调极其罕见。",
+          "inSentence": "was only rarely used 极少被使用"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Beethoven's habit / of increasing the volume with an extreme intensity / and then abruptly following it with a sudden soft passage / was only rarely used / by composers before him. 切分依据：按主语核心词、修饰成分和谓语部分切分。",
+        "restructuring": "英语主语极长（habit of...passage），谓语短（was only rarely used）。汉语中宜将主语中的habit具体内容先译为独立短句，再用'这种手法'回指，将被动语态转换为主动表达或保留被动但调整语序。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将过长的主语修饰成分独立译为短句'贝多芬习惯以极强的力度增加音量，然后突然紧接着一段轻柔的乐段'，再用'这种手法'回指"
+          },
+          {
+            "name": "被动转主动",
+            "application": "将was rarely used by composers译为'在他之前的作曲家中很少被使用'，保留被动但调整表达方式"
+          },
+          {
+            "name": "术语翻译",
+            "application": "passage译为'乐段'，volume译为'音量'，体现音乐领域的专业术语"
+          },
+          {
+            "name": "增译法",
+            "application": "增译'这种手法'作为后半句的主语，使句子衔接自然"
+          }
+        ],
+        "pitfalls": [
+          "将passage误译为'通道/段落'而非音乐术语'乐段'",
+          "将volume误译为'体积/卷'而非音乐术语'音量'",
+          "主语过长导致翻译时顾此失彼，遗漏部分内容",
+          "it指代the volume increase（音量的增强），容易误认为指代volume本身"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "尤为重要的是他的自由观，在他看来，自由与个人的权利和责任息息相关：他倡导思想自由和个人表达自由。",
+      "structureAnalysis": {
+        "sentencePattern": "倒装句（表语前置）+ 非限制性定语从句",
+        "mainClause": "Especially significant was his view of freedom（倒装结构，正常语序为His view of freedom was especially significant）",
+        "subordinateClauses": [
+          {
+            "type": "非限制性定语从句",
+            "content": "which, for him, was associated with the rights and responsibilities of the individual",
+            "function": "补充说明his view of freedom的内涵"
+          }
+        ],
+        "modifiers": [
+          "Especially significant：表语前置，起强调作用",
+          "for him：插入语，表示'在他看来'",
+          "of the individual：介词短语作后置定语，修饰rights and responsibilities",
+          "冒号后的he advocated...为对前文的进一步解释"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "significant",
+          "phonetic": "/sɪɡˈnɪfɪkənt/",
+          "meaning": "重要的；意义重大的",
+          "usage": "especially significant 尤为重要"
+        },
+        {
+          "word": "view",
+          "phonetic": "/vjuː/",
+          "meaning": "观点；看法；观念",
+          "usage": "view of freedom 自由观"
+        },
+        {
+          "word": "associate with",
+          "phonetic": "/əˈsoʊʃieɪt wɪð/",
+          "meaning": "与……联系在一起；与……相关联",
+          "usage": "be associated with 与……有关联"
+        },
+        {
+          "word": "advocate",
+          "phonetic": "/ˈædvəkeɪt/",
+          "meaning": "倡导；提倡；拥护",
+          "usage": "advocate freedom of thought 倡导思想自由"
+        },
+        {
+          "word": "individual",
+          "phonetic": "/ˌɪndɪˈvɪdʒuəl/",
+          "meaning": "个人的；个体的",
+          "usage": "rights and responsibilities of the individual 个人的权利和责任"
+        },
+        {
+          "word": "expression",
+          "phonetic": "/ɪkˈspreʃn/",
+          "meaning": "表达；表述",
+          "usage": "personal expression 个人表达"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "表语前置倒装句",
+          "explanation": "将表语Especially significant提到句首，起强调作用。正常语序为His view of freedom was especially significant。当表语为形容词且较长或有强调需要时，可将其前置。",
+          "inSentence": "Especially significant was his view of freedom"
+        },
+        {
+          "point": "which引导的非限制性定语从句",
+          "explanation": "which指代his view of freedom，对其进行补充说明。for him作为插入语插入从句中。",
+          "inSentence": "which, for him, was associated with the rights and responsibilities of the individual"
+        },
+        {
+          "point": "冒号的解释功能",
+          "explanation": "冒号后面的句子对前文进行解释或举例说明。",
+          "inSentence": "he advocated freedom of thought and of personal expression 具体说明他的自由观的内容"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Especially significant was his view of freedom, / which, for him, was associated with the rights and responsibilities of the individual: / he advocated freedom of thought and of personal expression. 切分依据：按倒装主句、定语从句和冒号后解释部分切分。",
+        "restructuring": "英语倒装句Especially significant was...在汉语中可译为'尤为重要的是……'，保留强调效果；which从句中的for him作为插入语，汉语中用'在他看来'独立处理；冒号后的内容在汉语中保留冒号结构。",
+        "techniques": [
+          {
+            "name": "倒装句译法",
+            "application": "将表语前置的倒装句译为'尤为重要的是……'，用'的'字结构将形容词名词化"
+          },
+          {
+            "name": "插入语处理法",
+            "application": "将for him译为'在他看来'，作为独立成分插入句中"
+          },
+          {
+            "name": "顺译法",
+            "application": "冒号后的解释部分按原文顺序直接翻译"
+          },
+          {
+            "name": "省略重复",
+            "application": "freedom of thought and of personal expression中第二个of可省略翻译，译为'思想自由和个人表达自由'"
+          }
+        ],
+        "pitfalls": [
+          "不能识别表语前置倒装句，误将Especially significant理解为主语",
+          "将for him误解为'为了他'而非'在他看来'",
+          "将associate with误译为'交往'而非'联系/关联'",
+          "忽视冒号的解释功能，将前后内容处理为并列关系"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "人们可以这样来诠释贝多芬的大部分作品：苦难是不可避免的，但与之抗争的勇气使生命值得活下去。",
+      "structureAnalysis": {
+        "sentencePattern": "简单句（SVO），含by + 动名词作方式状语和that引导的宾语从句",
+        "mainClause": "One could interpret much of the work of Beethoven",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句（that引导）",
+            "content": "that suffering is inevitable, but the courage to fight it renders life worth living",
+            "function": "作saying的宾语，说明诠释的具体内容"
+          }
+        ],
+        "modifiers": [
+          "by saying that...：介词+动名词短语作方式状语",
+          "of Beethoven：介词短语作后置定语，修饰work",
+          "to fight it：不定式作后置定语，修饰courage",
+          "worth living：形容词短语作宾语补足语"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "interpret",
+          "phonetic": "/ɪnˈtɜːrprɪt/",
+          "meaning": "诠释；解读；阐释",
+          "usage": "interpret the work of Beethoven 诠释贝多芬的作品"
+        },
+        {
+          "word": "inevitable",
+          "phonetic": "/ɪnˈevɪtəbl/",
+          "meaning": "不可避免的；必然发生的",
+          "usage": "suffering is inevitable 苦难不可避免"
+        },
+        {
+          "word": "render",
+          "phonetic": "/ˈrendər/",
+          "meaning": "使……成为；使得",
+          "usage": "render life worth living 使生命值得活下去"
+        },
+        {
+          "word": "courage",
+          "phonetic": "/ˈkʌrɪdʒ/",
+          "meaning": "勇气；胆量",
+          "usage": "the courage to fight it 与之抗争的勇气"
+        },
+        {
+          "word": "suffering",
+          "phonetic": "/ˈsʌfərɪŋ/",
+          "meaning": "苦难；痛苦",
+          "usage": "此处作名词，指人生中不可避免的痛苦"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "by + 动名词 作方式状语",
+          "explanation": "by saying that... 表示'通过这样说的方式来……'，说明interpret的方式。",
+          "inSentence": "by saying that suffering is inevitable, but the courage to fight it renders life worth living"
+        },
+        {
+          "point": "render + 宾语 + 宾补",
+          "explanation": "render表示'使……成为某种状态'，后接宾语和宾语补足语。",
+          "inSentence": "renders life worth living，其中worth living为形容词短语作宾补"
+        },
+        {
+          "point": "worth + 动名词",
+          "explanation": "worth后接动名词的主动形式表示被动含义。life worth living = life that is worth being lived。",
+          "inSentence": "renders life worth living"
+        },
+        {
+          "point": "but连接并列分句",
+          "explanation": "在that宾语从句中，but连接两个并列分句，形成转折对比。",
+          "inSentence": "suffering is inevitable, but the courage to fight it renders life worth living"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "One could interpret much of the work of Beethoven / by saying / that suffering is inevitable, / but the courage to fight it renders life worth living. 切分依据：按方式状语和宾语从句中的并列结构切分。",
+        "restructuring": "英语by saying that...结构在汉语中可译为'可以这样来诠释：……'，用冒号引出具体内容；but连接的并列分句在汉语中保留转折关系，用'但'连接。",
+        "techniques": [
+          {
+            "name": "语序调整",
+            "application": "将by saying that...转换为'可以这样来诠释：……'，使表达更简洁自然"
+          },
+          {
+            "name": "增译法",
+            "application": "在'与之抗争'中增译'之'指代suffering，使指代明确"
+          },
+          {
+            "name": "意译法",
+            "application": "renders life worth living译为'使生命值得活下去'，保留原文的哲理性"
+          },
+          {
+            "name": "对译法",
+            "application": "suffering is inevitable译为'苦难是不可避免的'，直译保留原文的简洁有力"
+          }
+        ],
+        "pitfalls": [
+          "将interpret误译为'翻译'而非'诠释/解读'",
+          "将render误译为'给予/归还'而非'使得'",
+          "it指代suffering，容易误认为指代其他内容",
+          "worth living中living的主动形式被动含义容易误解"
+        ]
+      }
+    }
+  ]
+}

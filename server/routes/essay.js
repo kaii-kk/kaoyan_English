@@ -80,6 +80,12 @@ router.delete('/sessions/:id', (req, res) => {
   res.json({ ok: true });
 });
 
+// DELETE /api/essay/sessions/clear-all — 清空所有会话
+router.delete('/sessions/clear-all', (req, res) => {
+  saveSessions([]);
+  res.json({ ok: true });
+});
+
 // GET /api/essay/sessions/:id/messages
 router.get('/sessions/:id/messages', (req, res) => {
   const sessions = loadSessions();

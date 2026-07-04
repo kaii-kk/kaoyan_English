@@ -87,7 +87,24 @@ router.post('/switch-translate-llm', (req, res) => {
 
 router.delete('/translate-llm/:id', (req, res) => {
   try {
-    res.json({ ok: true, ...deleteTranslateLLM(req.params.id) });
+    const before = llmProviders.length;
+    const result = deleteTranslateLLM(req.params.id);
+    const deleted = before - llmProviders.length;
+    res.json({ ok: true, deleted, ...result });
+  } catch (e) {
+    res.status(400).json({ error: e.message });
+  }
+});
+
+// POST-based delete for better reliability
+router.post('/translate-llm/delete', (req, res) => {
+  const { id } = req.body || {};
+  if (!id) return res.status(400).json({ error: 'id required' });
+  try {
+    const before = llmProviders.length;
+    const result = deleteTranslateLLM(id);
+    const deleted = before - llmProviders.length;
+    res.json({ ok: true, deleted, ...result });
   } catch (e) {
     res.status(400).json({ error: e.message });
   }

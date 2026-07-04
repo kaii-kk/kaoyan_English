@@ -724,7 +724,12 @@ export function switchTranslateLLM(id) {
 }
 
 export function deleteTranslateLLM(id) {
+  if (!id) throw new Error('id is required');
+  const before = llmProviders.length;
   llmProviders = llmProviders.filter(p => p.id !== id);
+  if (llmProviders.length === before) {
+    throw new Error('LLM provider not found: ' + id);
+  }
   _reorderLLMEnabled();
   _persistProviders();
   return getConfigStatus();

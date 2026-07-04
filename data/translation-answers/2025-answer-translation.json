@@ -1,0 +1,472 @@
+{
+  "year": 2025,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "近几十年来人们越来越多地参与这一领域，而过去这种参与只能通过大学等机构才能实现。",
+      "structureAnalysis": {
+        "sentencePattern": "存在句变体（时间作主语）+ 省略连接词的对比从句",
+        "mainClause": "Recent decades have seen more engagement in the subject",
+        "subordinateClauses": [
+          {
+            "type": "对比性从句（省略but/while）",
+            "content": "(but previously engagement in the subject) can only be done through institutions such as a university",
+            "function": "与前半句形成时间对比，说明过去参与科学研究的限制条件"
+          }
+        ],
+        "modifiers": [
+          "Recent decades — 时间名词短语作主语，采用拟人化的see结构",
+          "only — 副词强调唯一性和排他性",
+          "such as a university — 介词短语举例说明institutions"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "engagement",
+          "phonetic": "/ɪnˈɡeɪdʒmənt/",
+          "meaning": "参与，投入",
+          "usage": "指公众对科学研究活动的参与和介入"
+        },
+        {
+          "word": "institutions",
+          "phonetic": "/ˌɪnstɪˈtjuːʃənz/",
+          "meaning": "机构，学术机构",
+          "usage": "此处特指正规的学术研究机构如大学"
+        },
+        {
+          "word": "subject",
+          "phonetic": "/ˈsʌbdʒɪkt/",
+          "meaning": "学科，领域",
+          "usage": "此处指科学研究这一领域"
+        },
+        {
+          "word": "decades",
+          "phonetic": "/ˈdekeɪdz/",
+          "meaning": "数十年",
+          "usage": "recent decades指最近的几十年"
+        },
+        {
+          "word": "seen",
+          "phonetic": "/siːn/",
+          "meaning": "见证，经历",
+          "usage": "此处为拟人化用法，时间作主语搭配see表示'经历了/见证了'"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "时间名词作主语的拟人化结构",
+          "explanation": "英语中常用时间或地点名词作主语搭配see/witness等动词，汉语需转换表达方式",
+          "inSentence": "Recent decades have seen 译为'近几十年来……越来越多地'，将时间主语转为时间状语"
+        },
+        {
+          "point": "省略对比结构",
+          "explanation": "原句后半部分省略了连接词（but/while）和部分主语，形成较为紧凑的对比句式",
+          "inSentence": "can only be done through institutions 与前半句形成过去与现在的对比"
+        },
+        {
+          "point": "such as举例结构",
+          "explanation": "such as 用于列举例子，说明前面提到的类别",
+          "inSentence": "institutions such as a university 用大学作为机构的例子"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Recent decades have seen / more engagement in the subject / (but previously this) can only be done / through institutions such as a university. 切分依据：按时间状语—主语动作—对比从句—方式状语层次切分",
+        "restructuring": "英语时间主语 Recent decades have seen 需转为汉语时间状语'近几十年来'；省略的对比关系需补充'而过去'使逻辑清晰；被动语态can only be done需转为主动表达",
+        "techniques": [
+          {
+            "name": "主语转换",
+            "application": "Recent decades have seen 从时间主语转为时间状语'近几十年来'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'而过去'补充省略的对比连接词和时间信息，使句意完整"
+          },
+          {
+            "name": "被动转主动",
+            "application": "can only be done 转为主动表达'只能通过……才能实现'"
+          }
+        ],
+        "pitfalls": [
+          "have seen 是拟人化用法，不能直译为'看见'，应译为'经历了/见证了'",
+          "原句语法上省略了连接词，需根据上下文补充对比逻辑",
+          "engagement in the subject 中的subject指'科学研究'这一领域，不能译为'科目'",
+          "can only be done 的主语是engagement（参与），不是decades"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "但是，通过利用公众天生的好奇心，让非科学家直接参与研究过程，就有可能克服其中许多挑战。",
+      "structureAnalysis": {
+        "sentencePattern": "it作形式主语的不定式句型",
+        "mainClause": "it is possible to overcome many of these challenges",
+        "subordinateClauses": [],
+        "modifiers": [
+          "by utilising the natural curiosity of the general public — 介词短语作方式状语（前置），说明克服挑战的手段之一",
+          "by engaging non-scientists directly in the research process — 介词短语作方式状语（后置），说明克服挑战的具体途径",
+          "the natural curiosity — 形容词natural修饰curiosity，强调天生的特质",
+          "directly — 副词修饰engaging，强调直接参与"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "utilising",
+          "phonetic": "/ˈjuːtɪlaɪzɪŋ/",
+          "meaning": "利用，运用",
+          "usage": "正式用语，指有效地利用某种资源或特质"
+        },
+        {
+          "word": "curiosity",
+          "phonetic": "/ˌkjʊriˈɒsɪti/",
+          "meaning": "好奇心",
+          "usage": "此处指公众对未知事物的天然求知欲"
+        },
+        {
+          "word": "overcome",
+          "phonetic": "/ˌoʊvərˈkʌm/",
+          "meaning": "克服，战胜",
+          "usage": "指成功解决困难或挑战"
+        },
+        {
+          "word": "engaging",
+          "phonetic": "/ɪnˈɡeɪdʒɪŋ/",
+          "meaning": "使参与，使投入",
+          "usage": "动词engage的动名词形式，指让某人参与到某项活动中"
+        },
+        {
+          "word": "general public",
+          "phonetic": "/ˈdʒenrəl ˈpʌblɪk/",
+          "meaning": "公众，一般大众",
+          "usage": "指非专业的普通社会群体"
+        },
+        {
+          "word": "directly",
+          "phonetic": "/dɪˈrektli/",
+          "meaning": "直接地",
+          "usage": "强调参与方式的直接性，不经过中间环节"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "it作形式主语",
+          "explanation": "it is possible to do 结构中it为形式主语，真正的主语是后面的不定式短语",
+          "inSentence": "it is possible to overcome... 中it是形式主语，to overcome many of these challenges是真正主语"
+        },
+        {
+          "point": "双重by方式状语",
+          "explanation": "句中出现了两个by引导的方式状语，分别从不同层面说明方法",
+          "inSentence": "by utilising...（利用好奇心这一宏观策略）和by engaging...（让非科学家参与这一具体手段）"
+        },
+        {
+          "point": "动名词作介词宾语",
+          "explanation": "by后接动名词构成方式状语",
+          "inSentence": "by utilising 和 by engaging 均为介词+动名词结构"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "But / by utilising the natural curiosity of the general public / it is possible to overcome many of these challenges / by engaging non-scientists directly in the research process. 切分依据：按转折词—方式1—主句—方式2层次切分",
+        "restructuring": "英语中两个by方式状语分别位于主句前后，汉语需将两者合并前置，用'通过……让……'的句式串联；it形式主语句需转为'有可能……'的无主句式",
+        "techniques": [
+          {
+            "name": "语序重组",
+            "application": "将两个by方式状语合并前置：'通过利用……让……直接参与……'"
+          },
+          {
+            "name": "去形式主语",
+            "application": "it is possible to overcome 不译为'它是可能的'，而译为'就有可能克服'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'让'使engaging的使役含义更加明确"
+          }
+        ],
+        "pitfalls": [
+          "两个by状语容易被理解为重复，实际是从不同层面阐述方法",
+          "it is possible to 容易被直译为'它是可能的'，应采用更自然的汉语表达",
+          "natural curiosity 中的natural强调'天生的/与生俱来的'，不是'自然的'",
+          "engaging是使役动词'使参与'，不是'吸引'的含义"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "科学家们采用了多种方式来让公众参与他们的研究，例如将数据分析变成网络游戏，或将样本采集变成智能手机应用程序。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾（SVO）+ such as举例",
+        "mainClause": "Scientists have employed a variety of ways",
+        "subordinateClauses": [],
+        "modifiers": [
+          "to engage the general public in their research — 不定式短语作目的状语，说明采用多种方式的目的",
+          "such as making data analysis into an online game or sample collection into a smartphone application — such as引导的举例结构，具体说明所采用的方式"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "employed",
+          "phonetic": "/ɪmˈplɔɪd/",
+          "meaning": "采用，运用",
+          "usage": "正式用语，此处指运用方法或策略"
+        },
+        {
+          "word": "a variety of",
+          "phonetic": "/ə vəˈraɪɪti əv/",
+          "meaning": "多种，各种各样的",
+          "usage": "表示数量和种类的多样性"
+        },
+        {
+          "word": "engage...in",
+          "phonetic": "/ɪnˈɡeɪdʒ ɪn/",
+          "meaning": "使……参与……",
+          "usage": "固定搭配，让某人参与到某项活动中"
+        },
+        {
+          "word": "data analysis",
+          "phonetic": "/ˈdeɪtə əˈnælɪsɪs/",
+          "meaning": "数据分析",
+          "usage": "科研术语，指对数据进行系统性的检查和处理"
+        },
+        {
+          "word": "sample collection",
+          "phonetic": "/ˈsæmpəl kəˈlekʃən/",
+          "meaning": "样本采集",
+          "usage": "科研术语，指收集研究所需的各种样本"
+        },
+        {
+          "word": "smartphone application",
+          "phonetic": "/ˈsmɑːrtfoʊn ˌæplɪˈkeɪʃən/",
+          "meaning": "智能手机应用程序",
+          "usage": "指在手机上运行的软件应用"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "make...into... 结构",
+          "explanation": "make A into B 表示将A转变/改造为B",
+          "inSentence": "making data analysis into an online game 和 sample collection into a smartphone application 两个并列的make...into结构"
+        },
+        {
+          "point": "such as 列举结构",
+          "explanation": "such as后接动名词短语，用于具体举例说明前面提到的一般概念",
+          "inSentence": "such as 后接两个并列的动名词短语，具体说明科学家们采用的方式"
+        },
+        {
+          "point": "并列动名词短语",
+          "explanation": "or连接两个动名词短语，形成并列结构",
+          "inSentence": "making data analysis into an online game or sample collection into a smartphone application"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Scientists have employed a variety of ways / to engage the general public in their research, / such as / making data analysis into an online game / or sample collection into a smartphone application. 切分依据：按主干—目的—举例结构层次切分",
+        "restructuring": "英语不定式目的状语后置，汉语可前移为'采用……方式来让公众参与'；such as后的举例可保持原有顺序，用'例如……或……'连接",
+        "techniques": [
+          {
+            "name": "词性转换",
+            "application": "employed由'雇用'的含义转为'采用/运用'，更符合搭配ways的语境"
+          },
+          {
+            "name": "增译法",
+            "application": "在第二个并列结构中增加'将'和'变成'使make...into结构更清晰；增加'或'使选择关系明确"
+          },
+          {
+            "name": "简化表达",
+            "application": "online game译为'网络游戏'而非'在线游戏'，更符合汉语习惯"
+          }
+        ],
+        "pitfalls": [
+          "employed 容易被误译为'雇用'，在此语境中应译为'采用/运用'",
+          "or 连接的是两个并列的make...into结构（第二个省略了making），需注意识别省略",
+          "engage...in 是使役结构'使……参与'，不是'从事'",
+          "sample collection 是名词短语'样本采集'，不是动词性表达"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "这些群体是一场迅速扩大的生物技术社会运动的组成部分，这场运动由公民科学家和专业科学家共同推动，旨在将科学发现从学术机构中解放出来，交到任何有热情的人手中。",
+      "structureAnalysis": {
+        "sentencePattern": "主系表（SVC）+ 现在分词短语作后置定语",
+        "mainClause": "These groups of people are part of a rapidly expanding biotechnological social movement",
+        "subordinateClauses": [],
+        "modifiers": [
+          "of citizen scientists and professional scientists — 介词短语作movement的后置定语，说明运动的参与者",
+          "rapidly expanding — 现在分词短语作前置定语，修饰movement",
+          "biotechnological social — 并列形容词修饰movement",
+          "seeking to take discovery out of institutions and put it into the hands of anyone with the enthusiasm — 现在分词短语作后置定语，修饰scientists，说明他们的目标"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "biotechnological",
+          "phonetic": "/ˌbaɪoʊteknəˈlɒdʒɪkəl/",
+          "meaning": "生物技术的",
+          "usage": "涉及生物技术领域的形容词"
+        },
+        {
+          "word": "social movement",
+          "phonetic": "/ˈsoʊʃəl ˈmuːvmənt/",
+          "meaning": "社会运动",
+          "usage": "指具有共同目标的大规模群体性社会活动"
+        },
+        {
+          "word": "citizen scientists",
+          "phonetic": "/ˈsɪtɪzən ˈsaɪəntɪsts/",
+          "meaning": "公民科学家",
+          "usage": "指参与科学研究活动的非专业科学家公众"
+        },
+        {
+          "word": "discovery",
+          "phonetic": "/dɪˈskʌvəri/",
+          "meaning": "科学发现",
+          "usage": "此处指科学研究中的发现和成果"
+        },
+        {
+          "word": "enthusiasm",
+          "phonetic": "/ɪnˈθjuːziæzəm/",
+          "meaning": "热情，热忱",
+          "usage": "指对某项活动的强烈兴趣和积极投入"
+        },
+        {
+          "word": "institutions",
+          "phonetic": "/ˌɪnstɪˈtjuːʃənz/",
+          "meaning": "机构，学术机构",
+          "usage": "此处指传统正规的研究机构，如大学和研究所"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "现在分词短语作后置定语",
+          "explanation": "seeking to... 为现在分词短语修饰前面的scientists，表示主动行为",
+          "inSentence": "seeking to take discovery out of institutions and put it into the hands of anyone 说明科学家们的目标"
+        },
+        {
+          "point": "并列不定式",
+          "explanation": "to take... and put... 两个不定式并列作seeking的宾语",
+          "inSentence": "to take discovery out of institutions and put it into the hands of anyone 两个并列动作"
+        },
+        {
+          "point": "介词短语多层嵌套",
+          "explanation": "of短语层层修饰，形成复杂的后置定语链",
+          "inSentence": "movement of citizen scientists and professional scientists seeking to... 形成多层修饰关系"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "These groups of people are part of / a rapidly expanding biotechnological social movement / of citizen scientists and professional scientists / seeking to take discovery out of institutions / and put it into the hands of anyone with the enthusiasm. 切分依据：按主句—运动描述—参与者—目标1—目标2层次切分",
+        "restructuring": "英语长定语链of citizen scientists...seeking to...需拆分处理：先将'公民科学家和专业科学家'独立说明，再将seeking to转译为'旨在'的独立分句；英语后置的修饰链需按汉语习惯分段前置或拆分为短句",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将英语长句拆分为多个汉语短句：先说'是什么运动的组成部分'，再说'这场运动由谁推动'，最后说'旨在……'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'这场运动'使seeking的主语更明确；增加'解放出来'使take...out of的含义更生动"
+          },
+          {
+            "name": "语序重组",
+            "application": "将后置定语链of citizen scientists...重新组织为独立的短句'由公民科学家和专业科学家共同推动'"
+          }
+        ],
+        "pitfalls": [
+          "seeking的逻辑主语是scientists而非movement，需注意判定",
+          "take discovery out of institutions 是比喻性表达，不能直译为'拿出'，应译为'解放出来/带出'",
+          "anyone with the enthusiasm 中with短语修饰anyone，不能忽略'有热情的'这一限定",
+          "biotechnological social movement 中两个形容词并列修饰，不能遗漏任何一个"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "他们汇集资源、协同合作、打破常规思维，并寻找解决方案和绕过障碍的途径，在没有正规研究环境传统束缚的情况下，纯粹为了探索科学而探索科学。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓（并列谓语）+ 目的状语 + 方式状语",
+        "mainClause": "They pool resources, collaborate, think outside the box, and find solutions and ways around obstacles",
+        "subordinateClauses": [],
+        "modifiers": [
+          "to explore science for the sake of science — 不定式短语作目的状语，说明上述行为的目标",
+          "without the traditional boundaries of working inside a formal setting — 介词短语作伴随状语，说明开展活动的条件/方式",
+          "around obstacles — 介词短语修饰ways，说明路径的性质",
+          "for the sake of science — 介词短语修饰explore science，强调目的的纯粹性"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "pool resources",
+          "phonetic": "/puːl ˈriːsɔːrsɪz/",
+          "meaning": "汇集资源，共享资源",
+          "usage": "pool作动词表示将资源集中到一起共同使用"
+        },
+        {
+          "word": "think outside the box",
+          "phonetic": "/θɪŋk ˌaʊtˈsaɪd ðə bɒks/",
+          "meaning": "打破常规思维，跳出框框思考",
+          "usage": "英语习语，指不拘泥于传统思维方式进行创新性思考"
+        },
+        {
+          "word": "for the sake of",
+          "phonetic": "/fər ðə seɪk əv/",
+          "meaning": "为了……的缘故",
+          "usage": "强调目的的纯粹性，science for the sake of science指'为科学而科学'"
+        },
+        {
+          "word": "boundaries",
+          "phonetic": "/ˈbaʊndəriz/",
+          "meaning": "边界，界限",
+          "usage": "比喻用法，指传统研究环境中的限制和约束"
+        },
+        {
+          "word": "formal setting",
+          "phonetic": "/ˈfɔːrməl ˈsetɪŋ/",
+          "meaning": "正规环境，正式场所",
+          "usage": "此处指大学、研究所等正规科研机构的工作环境"
+        },
+        {
+          "word": "ways around",
+          "phonetic": "/weɪz əˈraʊnd/",
+          "meaning": "绕过……的途径",
+          "usage": "指规避或绕过障碍的方法"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "多个并列谓语",
+          "explanation": "四个动词/动词短语通过逗号并列，描述主语的一系列行为",
+          "inSentence": "pool resources, collaborate, think outside the box, and find solutions and ways 四个并列动作"
+        },
+        {
+          "point": "for the sake of 固定搭配",
+          "explanation": "表示'为了……的缘故'，强调目的的纯粹性",
+          "inSentence": "explore science for the sake of science 强调纯粹为科学而科学的精神"
+        },
+        {
+          "point": "without引导的伴随状语",
+          "explanation": "without介词短语表示缺少或没有某种条件，在此作伴随状语",
+          "inSentence": "without the traditional boundaries... 说明不受传统束缚的工作状态"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "They pool resources, / collaborate, / think outside the box, / and find solutions and ways around obstacles / to explore science for the sake of science / without the traditional boundaries / of working inside a formal setting. 切分依据：按四个并列动作—目的状语—伴随状语层次切分",
+        "restructuring": "英语四个并列谓语需紧凑排列，用顿号连接；to explore...purpose状语译为'为了……'前置；without状语需转为'在没有……的情况下'的条件状语",
+        "techniques": [
+          {
+            "name": "习语翻译",
+            "application": "think outside the box 译为'打破常规思维'，传达其创新性含义而非字面意思"
+          },
+          {
+            "name": "增译法",
+            "application": "增加'纯粹'强调for the sake of的纯粹性；增加'束缚'使boundaries的含义更明确"
+          },
+          {
+            "name": "语序重组",
+            "application": "将without短语提前到目的状语前，形成'在没有……的情况下，为了……'的汉语逻辑顺序"
+          }
+        ],
+        "pitfalls": [
+          "think outside the box 是习语，不能直译为'在盒子外面思考'",
+          "for the sake of science 中的重复science不能省略，需要保留'为科学而科学'的表达",
+          "without the traditional boundaries 修饰的是整个行为而非某个具体动作",
+          "ways around obstacles 中的around是'绕过'不是'围绕'"
+        ]
+      }
+    }
+  ]
+}

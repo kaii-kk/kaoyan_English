@@ -815,12 +815,26 @@ async function libreTranslate(text, from, to) {
 // ----- Ollama（本地 LLM 翻译）-----
 async function ollamaTranslate(text, from, to) {
   const { endpoint, model } = config.translateApis?.ollama || {};
-  if (!endpoint) throw new Error('Ollama not configured');
+  if (!endpoint) throw new Error('Ollama 未配置。请在配置页面设置 OLLAMA_ENDPOINT 环境变量或翻译引擎配置。');
   const baseUrl = endpoint.replace(/\/$/, '');
   const modelName = model || 'qwen3:1.7b';
+
+  // 先测试 Ollama 服务是否可达
+  let serverOk = false;
+  try {
+    const testRes = await proxyFetch(baseUrl, { method: 'GET' });
+    serverOk = testRes.ok;
+  } catch (e) {
+    throw new Error(`无法连接到 Ollama 服务（${baseUrl}）。请确保 Ollama 已在运行。错误：${e.message}`);
+  }
+  if (!serverOk) {
+    throw new Error(`Ollama 服务返回错误（${baseUrl}）。请检查 Ollama 是否正常运行。`);
+  }
+
   const { PROMPTS } = await import('../llm/prompts.js');
   const defaultPrompt = PROMPTS.llmTranslate;
   const prompt = defaultPrompt({ langFrom: from || 'en', langTo: to || 'zh', text, context: '' });
+
   const res = await proxyFetch(`${baseUrl}/api/chat`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -830,9 +844,15 @@ async function ollamaTranslate(text, from, to) {
       stream: false,
     }),
   });
-  const data = await res.json();
-  if (!res.ok) throw new Error('Ollama error: ' + (data?.error?.message || JSON.stringify(data)));
+
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const errMsg = data?.error?.message || data?.error || JSON.stringify(data).slice(0, 200);
+    throw new Error(`Ollama API 错误 (${res.status})：${errMsg}`);
+  }
+
   const raw = data?.message?.content || '';
+  if (!raw) throw new Error('Ollama 返回了空响应。请检查模型名称是否正确（当前模型：' + modelName + '）。');
   return cleanLLMTranslation(raw);
 }
 

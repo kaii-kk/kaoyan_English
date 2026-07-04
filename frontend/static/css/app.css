@@ -457,6 +457,45 @@ nav .active { color: var(--accent); font-weight: 500; }
   border-radius: var(--radius-sm);
 }
 
+/* ===== 完型填空空位标记 ===== */
+.cloze-blank {
+  border-bottom: 1.5px solid var(--accent);
+  color: var(--accent);
+  cursor: pointer;
+  padding: 0 2px;
+  border-radius: 2px;
+  transition: background 0.2s;
+}
+.cloze-blank:hover {
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+}
+
+/* ===== 翻译题句子标记 ===== */
+.trans-blank {
+  border-bottom: 1.5px solid var(--accent);
+  color: var(--accent);
+  cursor: pointer;
+  padding: 0 2px;
+  border-radius: 2px;
+  transition: background 0.2s;
+}
+.trans-blank:hover {
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+}
+
+/* ===== 题目卡片高亮闪烁 ===== */
+@keyframes highlight-flash {
+  0%, 100% { background: var(--bg-elev); }
+  30% { background: color-mix(in srgb, var(--accent) 20%, var(--bg-elev)); }
+}
+.question-card {
+  transition: background 0.3s ease;
+}
+.question-card.highlight-flash {
+  animation: highlight-flash 1.5s ease;
+  border-radius: var(--radius);
+}
+
 /* ===== 阅读面板（暖白纸张）===== */
 .passage-panel {
   background: var(--bg-paper);
@@ -471,7 +510,191 @@ nav .active { color: var(--accent); font-weight: 500; }
   min-height: calc(100vh - 56px);
 }
 
-/* ===== AI 面板 ===== */
+/* ===== 左文右题布局 ===== */
+.layout-left-right {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+.layout-left-right .passage-column {
+  flex: 1;
+  min-width: 0;
+}
+.layout-left-right .questions-column {
+  flex: 0 0 420px;
+  max-width: 480px;
+  position: sticky;
+  top: 5rem;
+  max-height: calc(100vh - 6rem);
+  overflow-y: auto;
+}
+
+/* ===== 浮动AI面板 ===== */
+.ai-panel-floating {
+  position: fixed;
+  left: 1.5rem;
+  right: auto;
+  bottom: 1.5rem;
+  width: 380px;
+  height: 420px;
+  z-index: 50;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+  border-radius: 0.75rem;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  resize: both;
+  overflow: hidden;
+  min-width: 320px;
+  min-height: 240px;
+  max-width: calc(100vw - 3rem);
+  max-height: calc(100vh - 3rem);
+}
+/* 头部区域 */
+.ai-panel-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+.ai-panel-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+/* 拖动把手 */
+.ai-panel-floating .ai-drag-handle {
+  cursor: move;
+  user-select: none;
+  -webkit-user-select: none;
+  flex: 1;
+}
+.ai-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.ai-panel-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+/* 展开/折叠按钮专属区域 */
+.ai-panel-toggle-bar {
+  display: flex;
+  justify-content: flex-end;
+  padding: 2px 0;
+}
+.ai-panel-floating #llm-output {
+  flex: 1;
+  overflow-y: auto;
+}
+/* 折叠状态 */
+.ai-panel-collapsed {
+  width: auto !important;
+  height: 42px !important;
+  min-height: 42px !important;
+  max-height: 42px !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  padding: 0 10px !important;
+  resize: none !important;
+  overflow: hidden !important;
+}
+.ai-panel-collapsed #llm-output { display: none !important; }
+.ai-panel-collapsed .ai-panel-actions { display: none !important; }
+.ai-panel-collapsed .ai-panel-title-row {
+  margin-bottom: 0;
+  height: 42px;
+}
+.ai-panel-collapsed .ai-hint-text { display: none !important; }
+.ai-panel-collapsed .ai-panel-title { font-size: 13px; line-height: 42px; }
+.ai-panel-collapsed .flex.items-center.gap-1.mb-2 { display: none !important; }
+.ai-panel-collapsed .text-xs.mb-2[style*="color:var(--text-muted)"] { display: none !important; }
+.ai-panel-collapsed .resize-handle { display: none !important; }
+.ai-panel-collapsed .ai-panel-toggle-bar { padding: 0; }
+
+@media (max-width: 1200px) {
+  .layout-left-right { flex-direction: column; }
+  .layout-left-right .questions-column { flex: none; width: 100%; max-width: none; position: static; max-height: none; }
+  .ai-panel-floating { width: calc(100vw - 3rem); }
+}
+
+/* ===== 8向拉伸手柄 ===== */
+.ai-panel-floating { resize: none; }
+.resize-handle {
+  position: absolute;
+  z-index: 10;
+  border-radius: 2px;
+}
+.resize-handle.nw { top: -4px; left: -4px; width: 14px; height: 14px; cursor: nwse-resize; background: transparent; }
+.resize-handle.ne { top: -4px; right: -4px; width: 14px; height: 14px; cursor: nesw-resize; background: transparent; }
+.resize-handle.sw { bottom: -4px; left: -4px; width: 14px; height: 14px; cursor: nesw-resize; background: transparent; }
+.resize-handle.se { bottom: -4px; right: -4px; width: 14px; height: 14px; cursor: nwse-resize; background: transparent; }
+.resize-handle.n { top: -4px; left: 14px; right: 14px; height: 10px; cursor: ns-resize; background: transparent; }
+.resize-handle.s { bottom: -4px; left: 14px; right: 14px; height: 10px; cursor: ns-resize; background: transparent; }
+.resize-handle.e { right: -4px; top: 14px; bottom: 14px; width: 10px; cursor: ew-resize; background: transparent; }
+.resize-handle.w { left: -4px; top: 14px; bottom: 14px; width: 10px; cursor: ew-resize; background: transparent; }
+
+/* ===== 答案面板折叠 ===== */
+.answer-group {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.answer-toggle {
+  padding: 6px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  color: var(--text-secondary);
+  user-select: none;
+}
+.answer-toggle:hover { background: var(--bg); }
+.answer-content {
+  padding: 6px 10px;
+  font-size: 12px;
+  border-top: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-primary);
+}
+
+/* ===== 新题型答案容器 ===== */
+.newtype-answer-panel {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+}
+.newtype-answer-content {
+  transition: all 0.2s ease;
+}
+
+/* ===== 新题型选项卡片 ===== */
+.newtype-option-card {
+  border-left: 3px solid var(--border);
+  cursor: text;
+}
+.newtype-option-card:hover {
+  border-left-color: var(--blue-500, #3b82f6);
+}
+
+/* ===== 隐藏答案高亮 ===== */
+.question-card.hide-answer .bg-green-100,
+.question-card.hide-answer .dark\:bg-green-900\/40 {
+  background-color: transparent !important;
+  color: inherit !important;
+  font-weight: normal !important;
+}
+
+/* ===== AI 面板（固定侧边栏模式，保留备用）===== */
 .ai-panel {
   width: 300px;
   flex-shrink: 0;
@@ -623,4 +846,185 @@ html.dark .provider-card .p-config-fields select {
 .activation-pill.inactive { border-color: #cbd5e1; background: transparent; opacity: 0.7; }
 .activation-pill:hover { opacity: 1; }
 html.dark .activation-pill.active { color: #6ee7b7; }
+
+/* ── 翻译题结构化解析卡片 ─────────────────────────────────────────────────── */
+
+.trans-answer-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  background: var(--bg-elev);
+  transition: box-shadow 0.2s;
+}
+.trans-answer-card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+
+.trans-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  cursor: pointer;
+  user-select: none;
+  background: var(--bg);
+}
+.trans-card-header:hover { background: var(--bg-elev); }
+html.dark .trans-card-header:hover { background: var(--bg); }
+
+.trans-card-num {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.trans-card-toggle {
+  font-size: 10px;
+  color: var(--text-muted);
+  transition: transform 0.2s;
+}
+.trans-answer-card.trans-card-open .trans-card-toggle { transform: rotate(90deg); }
+
+.trans-card-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+.trans-answer-card.trans-card-open .trans-card-body {
+  max-height: 2000px;
+}
+
+/* 各区块 */
+.trans-section { margin-top: 14px; }
+
+.trans-section-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.trans-section-title::before {
+  content: '';
+  display: inline-block;
+  width: 3px;
+  height: 12px;
+  border-radius: 2px;
+  background: #3b82f6;
+  flex-shrink: 0;
+}
+
+.trans-section-content {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* 句子结构 */
+.trans-struct-item {
+  margin-bottom: 4px;
+  line-height: 1.6;
+}
+.trans-label {
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-right: 4px;
+}
+.trans-clause-tag {
+  display: inline-block;
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+html.dark .trans-clause-tag { background: #1e3a5f; color: #93c5fd; }
+
+/* 词汇 */
+.trans-vocab-item {
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--border);
+}
+.trans-vocab-item:last-child { border-bottom: none; }
+.trans-word {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-right: 6px;
+}
+.trans-phonetic {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-right: 8px;
+  font-family: monospace;
+}
+.trans-meaning {
+  color: var(--text-secondary);
+}
+.trans-usage {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* 语法 */
+.trans-grammar-item {
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--border);
+}
+.trans-grammar-item:last-child { border-bottom: none; }
+.trans-gram-point {
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+.trans-gram-explain, .trans-gram-in {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* 翻译策略 */
+.trans-strat-item {
+  margin-bottom: 4px;
+  line-height: 1.6;
+}
+.trans-tech-tag {
+  display: inline-block;
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #fef3c7;
+  color: #92400e;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+html.dark .trans-tech-tag { background: #451a03; color: #fcd34d; }
+
+/* AI 按钮行 */
+.trans-ai-row {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  text-align: right;
+}
+
+/* 卡头标题组 */
+.trans-card-title-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+}
+.trans-card-stem {
+  font-size: 14px;
+  color: var(--text-primary);
+  line-height: 1.5;
+  word-break: break-all;
+}
+
 html.dark .activation-pill.inactive { border-color: #475569; }

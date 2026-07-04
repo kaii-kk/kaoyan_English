@@ -6,6 +6,7 @@ data/config.json
 data/wordbook.json
 data/studylog.json
 data/dict-cache.json
+data/essay-sessions.json
 __pycache__/
 *.pyc
 .DS_Store
@@ -15,3 +16,7 @@ __pycache__/
 .Trashes
 ehthumbs.db
 Thumbs.db
+data/html-new/
+frontend/static/uploads/
+frontend/static/config.html.bak
+server/server.log

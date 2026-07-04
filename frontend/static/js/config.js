@@ -13,6 +13,7 @@ async function init() {
   renderUI();
   bindEvents();
   bindActivationToggle();
+  bindTLLMCardEvents();  // 一次性绑定，避免重复
   await loadPrompts();
   bindPromptEvents();
 }
@@ -374,7 +375,6 @@ async function loadTranslateLLMs() {
   }
 
   list.innerHTML = llmProviders.map(p => tllmCard(p)).join('');
-  bindTLLMCardEvents();
   syncUI();
 }
 
@@ -403,9 +403,9 @@ function tllmCard(p) {
         ${needsTest ? '<span class="shrink-0 text-[10px] text-amber-500 font-medium">需测试</span>' : ''}
       </button>
       <div class="flex items-center gap-1.5 shrink-0">
-        ${p.configured && !isEnabled ? `<button data-tllm-enable="${escapeHtml(p.id)}" class="text-xs px-2.5 py-1 rounded-md bg-violet-500 hover:bg-violet-600 text-white font-medium transition-colors">激活</button>` : ''}
-        ${isEnabled ? `<button data-tllm-disable="${escapeHtml(p.id)}" class="text-xs px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors">取消激活</button>` : ''}
-        <button data-tllm-delete="${escapeHtml(p.id)}" class="text-xs px-2.5 py-1 rounded-md text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20 transition-colors">删除</button>
+        ${p.configured && !isEnabled ? `<button data-tllm-action="enable" data-id="${escapeHtml(p.id)}" class="text-xs px-2.5 py-1 rounded-md bg-violet-500 hover:bg-violet-600 text-white font-medium transition-colors">激活</button>` : ''}
+        ${isEnabled ? `<button data-tllm-action="disable" data-id="${escapeHtml(p.id)}" class="text-xs px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors">取消激活</button>` : ''}
+        <button data-tllm-action="delete" data-id="${escapeHtml(p.id)}" class="text-xs px-2.5 py-1 rounded-md text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20 transition-colors">删除</button>
       </div>
     </div>
     <div data-tllm-panel class="${isEnabled ? '' : 'hidden'} px-4 pb-4 pt-2 border-t border-slate-100 dark:border-slate-700/50 space-y-3 bg-slate-50/60 dark:bg-slate-900/30">
@@ -457,113 +457,135 @@ function tllmCard(p) {
 function bindTLLMCardEvents() {
   const list = document.getElementById('translate-llm-list');
   if (!list) return;
+  if (list.dataset.bound === '1') return; // 防止重复绑定
+  list.dataset.bound = '1';
 
-  // Expand/collapse
-  list.addEventListener('click', e => {
-    const btn = e.target.closest('[data-tllm-expand]');
-    if (!btn) return;
-    const card = btn.closest('[data-tllm-card]');
-    const panel = card.querySelector('[data-tllm-panel]');
-    const open = !panel.classList.contains('hidden');
-    panel.classList.toggle('hidden', open);
-    btn.querySelector('[data-arrow]').textContent = open ? '▸' : '▾';
-  });
-
-  // Enable (Activate)
+  // 单 click 委托：所有动作通过 [data-tllm-action] 分发
   list.addEventListener('click', async e => {
-    const btn = e.target.closest('[data-tllm-enable]');
-    if (!btn) return;
-    const id = btn.dataset.tllmEnable;
-    await api.post(`/api/config/llm-provider/${encodeURIComponent(id)}/enabled`, { enabled: true });
-    await loadTranslateLLMs();
-  });
-
-  // Disable (Deactivate)
-  list.addEventListener('click', async e => {
-    const btn = e.target.closest('[data-tllm-disable]');
-    if (!btn) return;
-    const id = btn.dataset.tllmDisable;
-    await api.post(`/api/config/llm-provider/${encodeURIComponent(id)}/enabled`, { enabled: false });
-    await loadTranslateLLMs();
-  });
-
-  // Delete
-  list.addEventListener('click', async e => {
-    const btn = e.target.closest('[data-tllm-delete]');
-    if (!btn) return;
-    if (!confirm('确认删除该 LLM 翻译引擎？')) return;
-    const id = btn.dataset.tllmDelete;
-    testedLLMIds.delete(id);
-    await api.delete(`/api/config/translate-llm/${encodeURIComponent(id)}`);
-    await loadTranslateLLMs();
-  });
-
-  // Save
-  list.addEventListener('click', async e => {
-    const btn = e.target.closest('[data-tllm-save]');
-    if (!btn) return;
-    const card = btn.closest('[data-tllm-card]');
-    const id = card.dataset.tllmCard;
-    const name    = card.querySelector('[data-f="name"]').value.trim();
-    const baseUrl = card.querySelector('[data-f="baseUrl"]').value.trim();
-    const apiKey  = card.querySelector('[data-f="apiKey"]').value.trim();
-    const model   = card.querySelector('[data-f="model"]').value.trim();
-    const temp    = card.querySelector('[data-f="temperature"]').value;
-    const prompt  = card.querySelector('[data-f="prompt"]').value.trim();
-    if (!name) { alert('名称不能为空'); return; }
-
-    // Find original to preserve key
-    const orig = llmProviders.find(x => x.id === id);
-    const finalKey = apiKey || orig?.apiKey || '';
-    if (!finalKey && !orig?.apiKey) { alert('请填写 API Key'); return; }
-
-    // 已配置但未测试连通，禁止保存
-    if (orig?.configured && !testedLLMIds.has(id)) {
-      alert('请先点击"测试连通"按钮，验证配置有效后再保存');
+    // 1. 展开/收起卡片
+    const expandBtn = e.target.closest('[data-tllm-expand]');
+    if (expandBtn) {
+      const card = expandBtn.closest('[data-tllm-card]');
+      const panel = card.querySelector('[data-tllm-panel]');
+      const open = !panel.classList.contains('hidden');
+      panel.classList.toggle('hidden', open);
+      const arrow = expandBtn.querySelector('[data-arrow]');
+      if (arrow) arrow.textContent = open ? '▸' : '▾';
       return;
     }
 
-    const msgEl = card.querySelector('[data-tllm-msg]');
-    msgEl.textContent = '保存中...';
-    msgEl.className = 'text-[11px] text-slate-500';
-    const r = await api.post('/api/config', {
-      llmProviders: [{ id, name, apiKey: finalKey, endpoint: baseUrl, model,
-        temperature: temp === '' ? 0.1 : Number(temp), prompt }],
-    });
-    if (r.ok) {
-      msgEl.textContent = '✓ 已保存（需手动激活）';
-      msgEl.className = 'text-[11px] text-green-600';
-    } else {
-      msgEl.textContent = '✗ ' + (r.error || '失败');
-      msgEl.className = 'text-[11px] text-red-500';
+    // 2. 激活 / 取消激活 / 删除 —— 三者都必须用 guard 防止重复点击
+    const actionBtn = e.target.closest('[data-tllm-action]');
+    if (!actionBtn) return;
+    const action = actionBtn.dataset.tllmAction;
+    const id = actionBtn.dataset.id;
+    if (!action || !id) return;
+
+    // 防重复点击：本次请求未结束前禁用按钮
+    if (actionBtn.dataset.busy === '1') return;
+    actionBtn.dataset.busy = '1';
+    const restoreBtn = () => { actionBtn.dataset.busy = '0'; };
+
+    try {
+      if (action === 'enable') {
+        await api.post(`/api/config/llm-provider/${encodeURIComponent(id)}/enabled`, { enabled: true });
+        await loadTranslateLLMs();
+      } else if (action === 'disable') {
+        await api.post(`/api/config/llm-provider/${encodeURIComponent(id)}/enabled`, { enabled: false });
+        await loadTranslateLLMs();
+      } else if (action === 'delete') {
+        if (!confirm('确认删除该 LLM 翻译引擎？')) { restoreBtn(); return; }
+        testedLLMIds.delete(id);
+        const r = await api.post('/api/config/translate-llm/delete', { id });
+        if (!r.ok) {
+          alert('删除失败：' + (r.error || '未知错误'));
+        } else if (r.deleted === 0) {
+          alert('删除未生效，请刷新页面重试');
+        }
+        await loadTranslateLLMs();
+      }
+    } catch (err) {
+      alert('操作失败：' + err.message);
+    } finally {
+      // 如果按钮还在 DOM 中（删除/激活后被刷新替换），restoreBtn 是 no-op
+      restoreBtn();
     }
-    await loadTranslateLLMs();
   });
 
-  // Test connectivity
+  // 保存
+  list.addEventListener('click', async e => {
+    const btn = e.target.closest('[data-tllm-save]');
+    if (!btn) return;
+    if (btn.dataset.busy === '1') return;
+    btn.dataset.busy = '1';
+    try {
+      const card = btn.closest('[data-tllm-card]');
+      const id = card.dataset.tllmCard;
+      const name    = card.querySelector('[data-f="name"]').value.trim();
+      const baseUrl = card.querySelector('[data-f="baseUrl"]').value.trim();
+      const apiKey  = card.querySelector('[data-f="apiKey"]').value.trim();
+      const model   = card.querySelector('[data-f="model"]').value.trim();
+      const temp    = card.querySelector('[data-f="temperature"]').value;
+      const prompt  = card.querySelector('[data-f="prompt"]').value.trim();
+      if (!name) { alert('名称不能为空'); return; }
+
+      const orig = llmProviders.find(x => x.id === id);
+      const finalKey = apiKey || orig?.apiKey || '';
+      if (!finalKey && !orig?.apiKey) { alert('请填写 API Key'); return; }
+
+      if (orig?.configured && !testedLLMIds.has(id)) {
+        alert('请先点击"测试连通"按钮，验证配置有效后再保存');
+        return;
+      }
+
+      const msgEl = card.querySelector('[data-tllm-msg]');
+      msgEl.textContent = '保存中...';
+      msgEl.className = 'text-[11px] text-slate-500';
+      const r = await api.post('/api/config', {
+        llmProviders: [{ id, name, apiKey: finalKey, endpoint: baseUrl, model,
+          temperature: temp === '' ? 0.1 : Number(temp), prompt }],
+      });
+      if (r.ok) {
+        msgEl.textContent = '✓ 已保存（需手动激活）';
+        msgEl.className = 'text-[11px] text-green-600';
+      } else {
+        msgEl.textContent = '✗ ' + (r.error || '失败');
+        msgEl.className = 'text-[11px] text-red-500';
+      }
+      await loadTranslateLLMs();
+    } finally {
+      btn.dataset.busy = '0';
+    }
+  });
+
+  // 测试连通
   list.addEventListener('click', async e => {
     const btn = e.target.closest('[data-tllm-test]');
     if (!btn) return;
-    const card = btn.closest('[data-tllm-card]');
-    const msgEl = card.querySelector('[data-tllm-msg]');
-    const id = btn.dataset.tllmTest;
-    msgEl.textContent = '测试中...';
-    msgEl.className = 'text-[11px] text-slate-500';
-    const r = await api.post('/api/config/test-translate-llm', { id });
-    if (r.ok) {
-      testedLLMIds.add(id);
-      msgEl.textContent = '✓ ' + (r.reply || 'OK');
-      msgEl.className = 'text-[11px] text-green-600';
-      // 启用保存按钮
-      const saveBtn = card.querySelector('[data-tllm-save]');
-      if (saveBtn) { saveBtn.disabled = false; saveBtn.classList.remove('opacity-50', 'cursor-not-allowed'); }
-      // 移除"需测试"标签
-      const tag = card.querySelector('.text-amber-500');
-      if (tag) tag.remove();
-    } else {
-      testedLLMIds.delete(id);
-      msgEl.textContent = '✗ ' + (r.error || '失败');
-      msgEl.className = 'text-[11px] text-red-500';
+    if (btn.dataset.busy === '1') return;
+    btn.dataset.busy = '1';
+    try {
+      const card = btn.closest('[data-tllm-card]');
+      const msgEl = card.querySelector('[data-tllm-msg]');
+      const id = btn.dataset.tllmTest;
+      msgEl.textContent = '测试中...';
+      msgEl.className = 'text-[11px] text-slate-500';
+      const r = await api.post('/api/config/test-translate-llm', { id });
+      if (r.ok) {
+        testedLLMIds.add(id);
+        msgEl.textContent = '✓ ' + (r.reply || 'OK');
+        msgEl.className = 'text-[11px] text-green-600';
+        const saveBtn = card.querySelector('[data-tllm-save]');
+        if (saveBtn) { saveBtn.disabled = false; saveBtn.classList.remove('opacity-50', 'cursor-not-allowed'); }
+        const tag = card.querySelector('.text-amber-500');
+        if (tag) tag.remove();
+      } else {
+        testedLLMIds.delete(id);
+        msgEl.textContent = '✗ ' + (r.error || '失败');
+        msgEl.className = 'text-[11px] text-red-500';
+      }
+    } finally {
+      btn.dataset.busy = '0';
     }
   });
 }
@@ -933,7 +955,7 @@ function bindEvents() {
     panel.classList.remove('hidden');
     card.querySelector('[data-arrow]').textContent = '▾';
     card.querySelector('[data-f="apiKey"]').focus();
-    bindTLLMCardEvents();
+    // 委托监听器已绑定在 list 容器，无需再次绑定
     document.getElementById('add-tllm-preset').value = '';
   });
 }

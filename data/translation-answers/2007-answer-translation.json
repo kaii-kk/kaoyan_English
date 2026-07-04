@@ -1,0 +1,477 @@
+{
+  "year": 2007,
+  "questions": [
+    {
+      "num": 46,
+      "translation": "传统上，在这些大学中，法律学习一直被看作是律师们特有的专属领域，而不是一个受过教育的人所应具备的知识素养的必要组成部分。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓(被动语态) + rather than并列结构",
+        "mainClause": "legal learning has been viewed in such institutions as the special preserve of lawyers",
+        "subordinateClauses": [],
+        "modifiers": [
+          "Traditionally：副词作时间状语，置于句首",
+          "in such institutions：介词短语作地点状语，指前文提到的加拿大大学",
+          "as the special preserve of lawyers：介词短语作主语补足语，与viewed搭配",
+          "rather than a necessary part of the intellectual equipment of an educated person：并列结构，与the special preserve of lawyers形成对比",
+          "of the intellectual equipment：介词短语修饰part",
+          "of an educated person：介词短语修饰intellectual equipment"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "preserve",
+          "phonetic": "/prɪˈzɜːrv/",
+          "meaning": "专属领域，独占的范围",
+          "usage": "此处为名词，指某一群体独占的领域或活动范围"
+        },
+        {
+          "word": "intellectual equipment",
+          "phonetic": "/ˌɪntəˈlektʃuəl ɪˈkwɪpmənt/",
+          "meaning": "知识素养，知识储备",
+          "usage": "equipment此处为比喻用法，指一个人所具备的知识和能力"
+        },
+        {
+          "word": "viewed...as...",
+          "phonetic": "/vjuːd/",
+          "meaning": "被看作……",
+          "usage": "view A as B 把A看作B，此处为被动语态"
+        },
+        {
+          "word": "rather than",
+          "phonetic": "/ˈrɑːðər ðæn/",
+          "meaning": "而不是",
+          "usage": "连接两个并列成分，表示取舍关系"
+        },
+        {
+          "word": "educated",
+          "phonetic": "/ˈedʒukeɪtɪd/",
+          "meaning": "受过教育的",
+          "usage": "an educated person指受过良好教育的人"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "被动语态 + as结构",
+          "explanation": "be viewed as... 被看作……，是学术文体中常用的被动表达",
+          "inSentence": "legal learning has been viewed...as the special preserve of lawyers"
+        },
+        {
+          "point": "rather than连接并列成分",
+          "explanation": "rather than连接两个名词短语，形成对比，表示'是……而不是……'",
+          "inSentence": "the special preserve of lawyers, rather than a necessary part of..."
+        },
+        {
+          "point": "多层介词短语嵌套",
+          "explanation": "of the intellectual equipment of an educated person中两个of介词短语层层修饰",
+          "inSentence": "part of the intellectual equipment of an educated person"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "Traditionally, / legal learning has been viewed / in such institutions / as the special preserve of lawyers, / rather than a necessary part / of the intellectual equipment of an educated person.",
+        "restructuring": "英文被动语态has been viewed as...在中文中用'被看作是……'保留被动含义；rather than译为'而不是'。in such institutions提前至中文谓语之前。多层of短语转化为中文前置定语'一个受过教育的人所应具备的知识素养的必要组成部分'。",
+        "techniques": [
+          {
+            "name": "定语前置",
+            "application": "将of the intellectual equipment of an educated person的多层后置定语转化为前置定语'一个受过教育的人所应具备的知识素养的'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加了'所应具备的'来使intellectual equipment的含义更清晰"
+          },
+          {
+            "name": "词义选择",
+            "application": "preserve译为'专属领域'而非'保护'，equipment译为'知识素养'而非'设备'"
+          }
+        ],
+        "pitfalls": [
+          "preserve在此为名词'专属领域'而非动词'保护'",
+          "intellectual equipment不是'智力设备'而是'知识素养/知识储备'",
+          "such institutions指上文的加拿大大学，需根据上下文理解"
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "translation": "另一方面，它把这些概念与日常现实联系起来，其方式与记者在报道和评论新闻时每天所建立的联系是相似的。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓宾(SVO) + 方式状语 + 定语从句 + 时间状语从句",
+        "mainClause": "it links these concepts to everyday realities",
+        "subordinateClauses": [
+          {
+            "type": "定语从句",
+            "content": "which is parallel to the links journalists forge on a daily basis",
+            "function": "修饰manner，说明法律联系现实的方式与记者工作方式的相似性"
+          },
+          {
+            "type": "时间状语从句",
+            "content": "as they cover and comment on the news",
+            "function": "说明记者在什么时候建立这些联系"
+          }
+        ],
+        "modifiers": [
+          "On the other：与上文的On the one hand呼应，表示'另一方面'",
+          "in a manner：介词短语作方式状语",
+          "parallel to：形容词短语，与……平行/相似",
+          "on a daily basis：介词短语作频率状语，意为'每天'",
+          "journalists forge on a daily basis：省略了that/which的定语从句，修饰links"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "link...to...",
+          "phonetic": "/lɪŋk/",
+          "meaning": "把……与……联系起来",
+          "usage": "动词用法，表示建立联系"
+        },
+        {
+          "word": "parallel",
+          "phonetic": "/ˈpærəlel/",
+          "meaning": "平行的，相似的",
+          "usage": "be parallel to 与……平行/类似"
+        },
+        {
+          "word": "forge",
+          "phonetic": "/fɔːrdʒ/",
+          "meaning": "建立，缔造",
+          "usage": "forge links意为'建立联系'，forge有'锻造'的比喻义"
+        },
+        {
+          "word": "cover",
+          "phonetic": "/ˈkʌvər/",
+          "meaning": "报道",
+          "usage": "新闻业术语，指对新闻事件进行采访报道"
+        },
+        {
+          "word": "on a daily basis",
+          "phonetic": "/ɒn ə ˈdeɪli ˈbeɪsɪs/",
+          "meaning": "每天，日常地",
+          "usage": "正式用语，相当于daily/every day"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "which引导的定语从句修饰manner",
+          "explanation": "which指代前面的manner（方式），从句说明这种方式的特点",
+          "inSentence": "in a manner which is parallel to the links..."
+        },
+        {
+          "point": "省略关系代词的定语从句",
+          "explanation": "journalists forge on a daily basis是省略了that/which的定语从句，修饰links",
+          "inSentence": "the links (that) journalists forge on a daily basis = 记者每天建立的联系"
+        },
+        {
+          "point": "as引导的时间状语从句",
+          "explanation": "as引导时间状语从句，表示'当……的时候'",
+          "inSentence": "as they cover and comment on the news = 当他们报道和评论新闻时"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "On the other, / it links these concepts to everyday realities / in a manner / which is parallel to the links / journalists forge on a daily basis / as they cover and comment on the news.",
+        "restructuring": "英文方式状语in a manner后带有定语从句，定语从句中又嵌套省略关系代词的定语从句和时间状语从句；中文翻译时用'其方式'替代manner，将定语从句转化为'与……是相似的'的结构。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将in a manner which...拆分为'其方式与……是相似的'"
+          },
+          {
+            "name": "增译法",
+            "application": "增加了'其方式'来指代in a manner，使中文衔接更自然"
+          },
+          {
+            "name": "语序调整",
+            "application": "as they cover and comment on the news调整为'在报道和评论新闻时'置于中文句末"
+          }
+        ],
+        "pitfalls": [
+          "links在此处是名词'联系'而非动词",
+          "journalists forge是省略了关系代词的定语从句，修饰links，不能将forge理解为主句谓语",
+          "cover在此是新闻术语'报道'而非'覆盖'"
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "translation": "但是，记者必须比普通公民更深刻地理解法律，这一观点建立在对新闻媒体的既定惯例和特殊责任的理解基础之上。",
+      "structureAnalysis": {
+        "sentencePattern": "主谓(SV)，主语带有同位语从句",
+        "mainClause": "the idea...rests on an understanding of the established conventions and special responsibilities of the news media",
+        "subordinateClauses": [
+          {
+            "type": "同位语从句",
+            "content": "that the journalist must understand the law more profoundly than an ordinary citizen",
+            "function": "解释the idea的具体内容"
+          }
+        ],
+        "modifiers": [
+          "more profoundly than an ordinary citizen：比较状语，修饰understand",
+          "of the established conventions and special responsibilities of the news media：多层介词短语修饰understanding",
+          "established：形容词修饰conventions，意为'既定的'",
+          "of the news media：介词短语修饰conventions and responsibilities"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "rest on",
+          "phonetic": "/rest ɒn/",
+          "meaning": "基于，建立在……之上",
+          "usage": "rest on/upon sth. 表示以某事为基础或依据"
+        },
+        {
+          "word": "profoundly",
+          "phonetic": "/prəˈfaʊndli/",
+          "meaning": "深刻地，深入地",
+          "usage": "修饰understand，表示理解的程度"
+        },
+        {
+          "word": "established",
+          "phonetic": "/ɪˈstæblɪʃt/",
+          "meaning": "既定的，公认的",
+          "usage": "修饰conventions，表示已经确立并被广泛接受的"
+        },
+        {
+          "word": "conventions",
+          "phonetic": "/kənˈvenʃənz/",
+          "meaning": "惯例，常规",
+          "usage": "指某一行业或社会中长期形成的行为规范"
+        },
+        {
+          "word": "responsibilities",
+          "phonetic": "/rɪˌspɒnsɪˈbɪlɪtiz/",
+          "meaning": "责任，职责",
+          "usage": "special responsibilities指新闻媒体所承担的特殊社会责任"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "that引导的同位语从句",
+          "explanation": "that从句紧跟在抽象名词idea之后，解释其具体内容，从句完整不缺成分",
+          "inSentence": "the idea that the journalist must understand the law more profoundly than an ordinary citizen"
+        },
+        {
+          "point": "主语与谓语之间的长距离分隔",
+          "explanation": "主语the idea和谓语rests on之间被同位语从句隔开，需要识别真正的主谓关系",
+          "inSentence": "the idea (that...) rests on... 主语是idea，谓语是rests on"
+        },
+        {
+          "point": "比较结构more...than...",
+          "explanation": "more profoundly than表示程度比较",
+          "inSentence": "understand the law more profoundly than an ordinary citizen"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "But the idea / that the journalist must understand the law more profoundly than an ordinary citizen / rests on an understanding / of the established conventions and special responsibilities / of the news media.",
+        "restructuring": "英文主语the idea与谓语rests on之间被长同位语从句分隔；中文翻译时，先将同位语从句独立译出'记者必须比普通公民更深刻地理解法律'，然后用'这一观点'回指the idea，再接谓语'建立在……基础之上'。",
+        "techniques": [
+          {
+            "name": "分译法",
+            "application": "将同位语从句从主语中拆出，独立翻译，然后用'这一观点'衔接"
+          },
+          {
+            "name": "增译法",
+            "application": "增加了'这一观点'来承接同位语从句的内容"
+          },
+          {
+            "name": "定语前置",
+            "application": "将of the established conventions and special responsibilities of the news media转化为前置定语'新闻媒体的既定惯例和特殊责任的'"
+          }
+        ],
+        "pitfalls": [
+          "that引导的是同位语从句而非定语从句，因为从句完整不缺成分",
+          "rests on的主语是the idea而非the journalist，需注意主谓关系",
+          "established conventions不宜译为'建立的传统'，应译为'既定惯例'"
+        ]
+      }
+    },
+    {
+      "num": 49,
+      "translation": "事实上，很难想象那些对加拿大宪法的基本特征没有清晰了解的记者如何能胜任政治新闻的报道工作。",
+      "structureAnalysis": {
+        "sentencePattern": "形式主语句(it is...) + how引导的宾语从句",
+        "mainClause": "it is difficult to see how...",
+        "subordinateClauses": [
+          {
+            "type": "宾语从句（how引导）",
+            "content": "how journalists who do not have a clear grasp of the basic features of the Canadian Constitution can do a competent job on political stories",
+            "function": "作see的宾语，表示'看出/理解……如何能……'"
+          },
+          {
+            "type": "定语从句（嵌套于宾语从句中）",
+            "content": "who do not have a clear grasp of the basic features of the Canadian Constitution",
+            "function": "修饰journalists，说明是哪些记者"
+          }
+        ],
+        "modifiers": [
+          "In fact：副词短语，表示强调或转折",
+          "it为形式主语，真正主语是to see...这一不定式",
+          "of the basic features of the Canadian Constitution：多层介词短语修饰grasp"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "grasp",
+          "phonetic": "/ɡræsp/",
+          "meaning": "了解，掌握",
+          "usage": "have a clear grasp of sth. 对某事有清晰的掌握/了解"
+        },
+        {
+          "word": "Constitution",
+          "phonetic": "/ˌkɒnstɪˈtjuːʃən/",
+          "meaning": "宪法",
+          "usage": "大写时特指某国的宪法文件"
+        },
+        {
+          "word": "competent",
+          "phonetic": "/ˈkɒmpɪtənt/",
+          "meaning": "胜任的，称职的",
+          "usage": "do a competent job 把工作做好、胜任工作"
+        },
+        {
+          "word": "stories",
+          "phonetic": "/ˈstɔːriz/",
+          "meaning": "新闻报道",
+          "usage": "新闻业术语，political stories指政治新闻报道"
+        },
+        {
+          "word": "see",
+          "phonetic": "/siː/",
+          "meaning": "理解，看出",
+          "usage": "此处不是'看见'，而是'理解、明白'，it is difficult to see how... = 很难理解……怎么能……"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "it作形式主语",
+          "explanation": "it为形式主语，真正的主语是to see how...这一不定式短语",
+          "inSentence": "it is difficult to see how... = to see how... is difficult"
+        },
+        {
+          "point": "how引导的宾语从句中嵌套定语从句",
+          "explanation": "how从句中，主语journalists带有who引导的定语从句",
+          "inSentence": "how journalists (who do not have...) can do..."
+        },
+        {
+          "point": "反问语气的表达",
+          "explanation": "it is difficult to see how...实际上表达的是否定含义，即'看不出……如何能……'，暗含'不能'之意",
+          "inSentence": "整句实际含义是：不掌握宪法知识的记者无法胜任政治报道"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "In fact, / it is difficult to see / how journalists / who do not have a clear grasp / of the basic features of the Canadian Constitution / can do a competent job / on political stories.",
+        "restructuring": "英文it is difficult to see how...暗含否定语气；中文翻译时用'很难想象……如何能……'来传达这种反问语气。定语从句who do not have...转化为前置定语'那些对……没有清晰了解的'。",
+        "techniques": [
+          {
+            "name": "定语前置",
+            "application": "将who引导的定语从句转化为前置定语'那些对……没有清晰了解的记者'"
+          },
+          {
+            "name": "词义选择",
+            "application": "see译为'想象'而非'看见'，stories译为'报道'而非'故事'"
+          },
+          {
+            "name": "语气传达",
+            "application": "it is difficult to see how...译为'很难想象……如何能……'，保留了原文的反问/否定语气"
+          }
+        ],
+        "pitfalls": [
+          "see在此不是'看见'而是'理解/想象'",
+          "stories是新闻术语'新闻报道'而非一般的'故事'",
+          "整句含有隐含否定含义，即'不能胜任'，译文需传达这一语气"
+        ]
+      }
+    },
+    {
+      "num": 50,
+      "translation": "尽管律师的评论和反应可能会提升报道的质量，但记者最好还是依靠自己对重要性的理解来做出自己的判断。",
+      "structureAnalysis": {
+        "sentencePattern": "让步状语从句 + 主句",
+        "mainClause": "it is preferable for journalists to rely on their own notions of significance and make their own judgments",
+        "subordinateClauses": [
+          {
+            "type": "让步状语从句",
+            "content": "While comment and reaction from lawyers may enhance stories",
+            "function": "表示让步，承认律师评论的价值"
+          }
+        ],
+        "modifiers": [
+          "While：引导让步状语从句，意为'尽管'",
+          "from lawyers：介词短语修饰comment and reaction",
+          "it为形式主语，真正主语是for journalists to rely...and make...",
+          "of significance：介词短语修饰notions",
+          "their own：强调'自己的'"
+        ]
+      },
+      "keyVocabulary": [
+        {
+          "word": "enhance",
+          "phonetic": "/ɪnˈhæns/",
+          "meaning": "提升，增强",
+          "usage": "指提高质量或价值"
+        },
+        {
+          "word": "preferable",
+          "phonetic": "/ˈprefərəbəl/",
+          "meaning": "更好的，更可取的",
+          "usage": "it is preferable for sb. to do sth. 对某人来说做某事更为可取"
+        },
+        {
+          "word": "rely on",
+          "phonetic": "/rɪˈlaɪ ɒn/",
+          "meaning": "依靠，依赖",
+          "usage": "rely on one's own... 依靠自己的……"
+        },
+        {
+          "word": "notions",
+          "phonetic": "/ˈnoʊʃənz/",
+          "meaning": "观念，理解",
+          "usage": "notions of significance 对重要性的理解和观念"
+        },
+        {
+          "word": "reaction",
+          "phonetic": "/riˈækʃən/",
+          "meaning": "反应，回应",
+          "usage": "指律师对新闻事件的反馈和评价"
+        }
+      ],
+      "keyGrammar": [
+        {
+          "point": "While引导的让步状语从句",
+          "explanation": "While位于句首时引导让步状语从句，意为'尽管、虽然'",
+          "inSentence": "While comment and reaction from lawyers may enhance stories = 尽管律师的评论和反应可能提升报道"
+        },
+        {
+          "point": "it作形式主语 + for sb. to do结构",
+          "explanation": "it is preferable for sb. to do sth. 是固定句型，it为形式主语，真正主语是for sb. to do",
+          "inSentence": "it is preferable for journalists to rely on... and make..."
+        },
+        {
+          "point": "并列不定式",
+          "explanation": "to rely on... and (to) make... 两个不定式由and连接，第二个省略to",
+          "inSentence": "to rely on their own notions... and make their own judgments"
+        }
+      ],
+      "translationStrategy": {
+        "segmentation": "While comment and reaction from lawyers may enhance stories, / it is preferable / for journalists to rely on their own notions of significance / and make their own judgments.",
+        "restructuring": "英文While让步从句+主句的转折关系；中文用'尽管……但……'对应。it is preferable for sb. to do译为'某人最好还是做某事'。",
+        "techniques": [
+          {
+            "name": "直译法",
+            "application": "While让步从句直译为'尽管'，保持原文逻辑关系"
+          },
+          {
+            "name": "词义选择",
+            "application": "preferable译为'最好还是'，传达建议的语气；notions译为'理解'而非'概念'"
+          },
+          {
+            "name": "增译法",
+            "application": "enhance stories增译为'提升报道的质量'，增加'质量'使含义更完整"
+          }
+        ],
+        "pitfalls": [
+          "While在此处意为'尽管'（让步）而非'当……时'（时间）",
+          "preferable表示'更可取的'，译为'最好还是'比'更喜欢'更准确",
+          "notions of significance不是'重要概念'而是'对重要性的理解/观念'"
+        ]
+      }
+    }
+  ]
+}
